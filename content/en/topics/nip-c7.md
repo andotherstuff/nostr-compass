@@ -29,6 +29,7 @@ NIP-C7 is focused on where these events should be rendered. Instead of appearing
 - [PR #2310: Restrict kind 9 to chat views](https://github.com/nostr-protocol/nips/pull/2310)
 
 **Mentioned in:**
+- [Newsletter #51: Chat messages](/en/newsletters/2026-12-02-newsletter/#nip-c7)
 - [Newsletter #18: NIP Updates](/en/newsletters/2026-04-15-newsletter/#nip-updates)
 - [Newsletter #38: Napstr](/en/newsletters/2026-09-02-newsletter/#napstr-publishes-audio-catalogues-on-nostr-and-transfers-files-over-tor)
 

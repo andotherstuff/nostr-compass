@@ -33,6 +33,8 @@ The challenge prevents replay attacks. The relay URL in the tags prevents the sa
 
 Authentication is connection-scoped. A challenge stays valid for the duration of the connection, or until the relay sends a new one. The signed event is ephemeral and must not be broadcast as a normal event.
 
+Relays that advertise `auth_required: true` in their [NIP-11 document](/en/topics/nip-11/) must send a challenge immediately after connection. Clients should wait for that challenge before sending requests or events. Relays that only protect some operations can challenge clients on demand.
+
 The spec also defines machine-readable error prefixes. `auth-required:` means the client has not authenticated yet. `restricted:` means it did authenticate, but that pubkey still lacks permission for the requested action.
 
 ## Use Cases
@@ -71,6 +73,8 @@ Combined with [NIP-11](/en/topics/nip-11/) metadata, clients can discover whethe
 - [Newsletter #50: Mail by Form* waits for relay authentication](/en/newsletters/2026-11-25-newsletter/#formstr-hq-nail)
 
 - [Newsletter #50: Trustroots and Nostroots authenticate a service identity](/en/newsletters/2026-11-25-newsletter/#trustroots-nostroots)
+
+- [Newsletter #51: NIP-42 clarifies authentication challenge timing](/en/newsletters/2026-12-02-newsletter/#nip-42-authentication-timing)
 
 **See also:**
 - [NIP-11: Relay Information Document](/en/topics/nip-11/)
