@@ -56,6 +56,7 @@ That is why follow-up work matters. [PR #2251](https://github.com/nostr-protocol
 - [Protected-event commit](https://github.com/nostr-protocol/nips/commit/ae1906ec7943a6bd756f05d2cd2fb2a041398921)
 
 **Mentioned in:**
+- [Newsletter #51: Nostream protected membership lists](/en/newsletters/2026-12-02-newsletter/#cameri-nostream)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#mattn-gleam-nostr-relay)
 - [Newsletter #46: nosfry](/en/newsletters/2026-10-28-newsletter/#nosfry)
 - [Newsletter #45](/en/newsletters/2026-10-21-newsletter/#onosendai)

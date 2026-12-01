@@ -42,6 +42,7 @@ Because the events sit in relay-controlled and user-controlled spaces at the sam
 - [PR #2267](https://github.com/nostr-protocol/nips/pull/2267) - Clarify membership state handling
 
 **Mentioned in:**
+- [Newsletter #51: Nostream membership lists](/en/newsletters/2026-12-02-newsletter/#cameri-nostream)
 - [Newsletter #46: nostream](/en/newsletters/2026-10-28-newsletter/#nostream) [Newsletter 45](/en/newsletters/2026-10-21-newsletter/#nostream),
 - [Newsletter #14: NIP Updates](/en/newsletters/2026-03-18-newsletter/#nip-updates)
 - [Newsletter #32: NIP Deep Dive](/en/newsletters/2026-07-22-newsletter/#nip-deep-dive-nip-42-and-nip-43)

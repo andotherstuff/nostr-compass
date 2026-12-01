@@ -44,6 +44,7 @@ That split lets clients implement the minimum needed for basic interoperability,
 - [Code Call 0.2.66](https://github.com/tidley/nostr-codex-phone/releases/tag/v0.2.66) - encrypted Blossom attachments for remote work sessions
 
 **Mentioned in:**
+- [Newsletter #51: Fire Wisp uploads](/en/newsletters/2026-12-02-newsletter/#mptfire-wisp)
 - [Newsletter #50: Blossom upload and mirroring methods](/en/newsletters/2026-11-25-newsletter/#hzrd149-blossom-100)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#flox1an-nostube)
 - [Newsletter #48: Route96 security fixes](/en/newsletters/2026-11-11-newsletter/#route96)
