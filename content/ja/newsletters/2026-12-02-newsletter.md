@@ -118,7 +118,7 @@ TypeScript ツールキットの Applesauce は、11月30日に npm で新しい
 
 ### few.chat、欠けているMLSグループ変更をピアが再送できるように {#941design-few-chat}
 
-few.chatはブラウザで動くMarmotクライアントです。11月30日時点の未リリースのソースでは、通常のrelay履歴に元の署名済みMLSグループ変更が残っていない場合、ピアが双方で設定済みの共通relayを通じてその変更を送れるようになりました。送信側のピアは最大5件の遷移を保持し、要求側の開始時点の状態を必要とします。[復旧コミット](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2)と[プロジェクトのchangelog](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md)の記載によると、新しいグループプロファイルには互換性のあるクライアントが必要です。また、新しいプロファイルでグループに参加すると、ダウングレードは安全ではなくなります。既存のグループは以前のプロファイルを維持します。
+few.chatはブラウザで動くMarmotクライアントです。11月30日のソース変更により、通常のrelay履歴に元の署名済みMLSグループ変更が残っていない場合、ピアが双方で設定済みの共通relayを通じてその変更を送れるようになりました。この変更はまだリリースに含まれていません。送信側のピアは最大5件の遷移を保持し、要求側の開始時点の状態を必要とします。[復旧コミット](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2)と[プロジェクトのchangelog](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md)の記載によると、新しいグループプロファイルには互換性のあるクライアントが必要です。また、新しいプロファイルでグループに参加すると、ダウングレードは安全ではなくなります。既存のグループは以前のプロファイルを維持します。
 
 ### BitPolito Hub、Marmotによるオフィス在室状況とドアベルリクエストを追加 {#giancpl-bitpolito-app}
 
@@ -136,7 +136,7 @@ AmethystのGitダッシュボードは、[Needs you受信箱](https://github.com
 
 ### Alby Hub、期限切れのウォレットリクエストを拒否 {#getalby-hub}
 
-12月1日にAlby Hubへ2つの変更がマージされました。現時点ではソースでのみ利用できます。Hubは、タイムスタンプが期限切れのNIP-47リクエストを、保存や実行の前に拒否するようになりました。relayが遅れて配信した支払いリクエストも、これで拒否されます（[リクエスト有効期限のプルリクエスト](https://github.com/getAlby/hub/pull/2755)）。また、ホールドインボイスの作成、決済、キャンセルが、通常のインボイス作成とは別のウォレット接続権限になりました（[ホールドインボイス権限のプルリクエスト](https://github.com/getAlby/hub/pull/2760)）。
+12月1日にAlby Hubへ2つの変更がマージされました。現時点ではソースでのみ利用できます。Hubは、タイムスタンプが期限切れのNIP-47リクエストを、保存や実行の前に拒否するようになりました。これにより、relay が有効期限を過ぎて配信した支払いリクエストも拒否されます（[リクエスト有効期限のプルリクエスト](https://github.com/getAlby/hub/pull/2755)）。また、ホールドインボイスの作成、決済、キャンセルが、それぞれ通常のインボイス作成とは別のウォレット接続権限になりました（[ホールドインボイス権限のプルリクエスト](https://github.com/getAlby/hub/pull/2760)）。
 
 ### diVine、再接続後にリモートサイナーのサブスクリプションを復元 {#divinevideo-divine-mobile}
 
@@ -172,15 +172,15 @@ Noscat 0.8.0 と 0.8.1 が11月29日にリリースされました。Marmot の 
 
 ### Pregonero、Mostro の注文を Telegram チャンネルにミラー {#mostrop2p-pregonero}
 
-11月30日にリリースされた Pregonero 0.1.0 は、Mostro の公開 P2P 注文を Telegram チャンネルにミラーします。relay から注文の event を読み取り、各投稿を Mostro の Web クライアントにリンクします。成立、キャンセル、または期限切れとなった注文の投稿は、Pregonero が削除します。5分ごとに relay の状態を確認し、すべての relay に到達できない場合は既存の投稿を残します。詳細は [v0.1.0 リリース](https://github.com/MostroP2P/pregonero/releases/tag/v0.1.0)に記載されています。
+11月30日にリリースされた Pregonero 0.1.0 は、Mostro の公開 P2P 注文を Telegram チャンネルにミラーします。relay から注文の event を読み取り、各投稿を Mostro の Web クライアントにリンクします。成立、キャンセル、または期限切れとなった注文の投稿は、Pregonero が削除します。5分ごとに relay の状態を確認し、どの relay にも到達できない場合は既存の投稿を残します。詳細は [v0.1.0 リリース](https://github.com/MostroP2P/pregonero/releases/tag/v0.1.0)に記載されています。
 
 ### Nmail Scheduler DVM、スケジューリングサービスを告知 {#nogringo-scheduler-dvm}
 
-Nmail の Scheduler DVM は、11月28日にソースを公開し、11月30日には署名付きの NIP-89 サービス告知を公開しました。タグ付きリリースはありません。クライアントが署名済みの event を、将来のタイムスタンプと配信先の relay を指定した暗号化済みの kind 5905 ジョブとして送信すると、サービスがその公開をキューに入れるため、クライアントはオンラインのままでいる必要がありません。固定版の README には、kind 7000 によるステータス更新と kind 5 によるキャンセルが記載されています。予約配信はまだ検証されていません（[固定版の Scheduler DVM README](https://github.com/nogringo/scheduler-dvm/blob/77a129c3b6f5c007766ad36f1fccd8d5ba3f6e85/README.md)、[署名付きハンドラー告知](https://njump.me/ab4d2611ba350a49e81f550a6afc1340e1b30195d4b4611f552852d0ffc53131)）。
+Nmail の Scheduler DVM は、11月28日にソースを公開し、11月30日には署名付きの NIP-89 サービス告知を公開しました。タグ付きリリースはありません。クライアントが署名済みの event を、将来のタイムスタンプと配信先の relay を指定した暗号化済みの kind 5905 ジョブに入れて送信すると、サービスがその公開をキューに入れるため、クライアントはオンラインのままでいる必要がありません。固定版の README には、kind 7000 によるステータス更新と kind 5 によるキャンセルが記載されています。予約配信はまだテストされていません（[固定版の Scheduler DVM README](https://github.com/nogringo/scheduler-dvm/blob/77a129c3b6f5c007766ad36f1fccd8d5ba3f6e85/README.md)、[署名付きハンドラー告知](https://njump.me/ab4d2611ba350a49e81f550a6afc1340e1b30195d4b4611f552852d0ffc53131)）。
 
 ### Plebeian Signer、書き直されたブラウザ拡張機能をリリース {#plebeianapp-plebeian-signer-v3}
 
-[書き直された Plebeian Signer](https://github.com/PlebeianApp/plebeian-signer-v3/releases/tag/v1.5.1) は、12月2日に GitHub で Chrome 版と Firefox 版のビルドを公開しました。[ソースのドキュメント](https://github.com/PlebeianApp/plebeian-signer-v3/blob/v1.5.1/README.md)には、複数の Nostr アイデンティティを保管するパスフレーズ付きの保管庫、サイトごとの署名承認、Plebeian の注文やオークションに関する通知が記載されています。元の拡張機能にある鍵と Cashu の資金は、元の拡張機能に残ったままとなります。メンテナーによると、secp256k1 実装については独立した監査を受けていません。
+[書き直された Plebeian Signer](https://github.com/PlebeianApp/plebeian-signer-v3/releases/tag/v1.5.1) は、12月2日に GitHub で Chrome 版と Firefox 版のビルドを公開しました。[ソースのドキュメント](https://github.com/PlebeianApp/plebeian-signer-v3/blob/v1.5.1/README.md)には、複数の Nostr アイデンティティを保管するパスフレーズでロックされた保管庫、サイトごとの署名承認、Plebeian の注文やオークションに関する通知が記載されています。元の拡張機能にある鍵と Cashu の資金は、元の拡張機能に残ったままとなります。メンテナーによると、secp256k1 実装については独立した監査を受けていません。
 
 ### Payrelay、relay の利用量を計測し、メンバーのフォロー先を支援 {#giszmo-payrelay}
 
@@ -238,7 +238,7 @@ Golazo は、Mostro の月次統計を、公開されている開発資金の目
 
 ### NIP-D5 が BIP 353 支払いアドレスの DNSSEC 証明を提案 {#nip-d5-dnssec-proofs}
 
-提案中の NIP-D5 は、DNSSEC で署名されたレコードを RFC 9102 形式のデータとして埋め込む kind 9364 の event を定義します。これにより、ブラウザクライアントを含む読み手は、保存されたチェーンをもとに、BIP 353 アドレスと BOLT12 オファーが過去に紐付いていたことを検証できるようになります。ただし、その検証はチェーンの有効期間の範囲内に限られます。作者は、この提案の [kind 9736 event](https://njump.me/nevent1qqstf5u0e2av5x4x0w40jqpuaxevjx2ztqvw9dncx4dwc4cqtsph8ugprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnvx0c5dd) と[署名付き証明 event](https://njump.me/nevent1qqs9phk3dc7faqw8ulfrah40629c4aa0653wqnds5p6s7ua82n5628cprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnv3p7t5h) を使ったデモ zap を公開しました。2つの Nostr 署名はどちらも検証できましたが、DNSSEC の証明と支払いの証明はまだ検証されていません。[DNSSEC event フォーマット](https://github.com/nostr-protocol/nips/pull/2560)はまだオープンのままです。
+提案中の NIP-D5 は、DNSSEC で署名されたレコードを RFC 9102 形式のデータとして埋め込む kind 9364 の event を定義します。これにより、ブラウザクライアントを含む読み手は、保存されたチェーンをもとに、BIP 353 アドレスと BOLT12 オファーが過去に紐付いていたことを検証できるようになります。ただし、検証には保存されたチェーンの有効期間による制約があります。作者は、この提案の [kind 9736 event](https://njump.me/nevent1qqstf5u0e2av5x4x0w40jqpuaxevjx2ztqvw9dncx4dwc4cqtsph8ugprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnvx0c5dd) と[署名付き証明 event](https://njump.me/nevent1qqs9phk3dc7faqw8ulfrah40629c4aa0653wqnds5p6s7ua82n5628cprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnv3p7t5h) を使ったデモ zap を公開しました。2つの Nostr 署名はいずれも検証に成功しました。DNSSEC と支払いの証明は未テストです。[DNSSEC event フォーマット](https://github.com/nostr-protocol/nips/pull/2560)はまだオープンのままです。
 
 ### NIP-5E が relay 側での SELECT 集計を提案 {#nip-5e-select}
 
@@ -287,7 +287,7 @@ Christopher David は2022年9月に NIP-28 を追加し、公開チャットル�
 
 ### NIP-C7 のチャットメッセージ {#nip-c7}
 
-Hodlbod は 2024年11月に、チャット機能を NIP-29 から切り出して NIP-C7 にしました。チャットビューは、メッセージストリームとして `kind 9` を取得します。`q` tag を使うと、親の ID、任意の relay ヒント、親の作成者の鍵を指定して親を引用できます。[チャットを NIP-C7 に分割したコミット](https://github.com/nostr-protocol/nips/commit/1e47fd75572704b84cf484ce52394fc7ea7d4067)
+Hodlbod は 2024年11月に、チャット機能を NIP-29 から切り出して NIP-C7 にしました。チャットビューは、メッセージストリームとして `kind 9` を取得します。`q` tag を使うと、親の ID と作成者の鍵を指定して親を引用でき、relay ヒントは省略できます。[チャットを NIP-C7 に分割したコミット](https://github.com/nostr-protocol/nips/commit/1e47fd75572704b84cf484ce52394fc7ea7d4067)
 
 `q` tag はルームのアドレスを持たず、親が存在することを証明することもできません。そのため、クライアントは取得した親を検証し、形式が不正な参照には分かりやすいフォールバック表示を出すべきです。NIP-29 では、`h` tag、ホストしている relay、およびその relay のグループポリシーによって、`kind 9` がグループ内に位置付けられます。NIP-C7 単体では、ルームのアドレスも読み取りアクセスも定めていません。[NIP-29 の relay ベースのグループ](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/29.md)
 

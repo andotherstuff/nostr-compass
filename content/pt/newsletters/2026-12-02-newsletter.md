@@ -36,7 +36,7 @@ O [lançamento estável do código-fonte do MDK 0.20.0](https://github.com/marmo
 
 ### O Nostream 3.17 publica uma lista de membros NIP-43 opcional {#cameri-nostream}
 
-O Nostream 3.17.0, lançado em 28 de novembro, adiciona uma lista de membros [NIP-43](/pt/topics/nip-43/) opcional (opt-in). O event `kind 13534` assinado é atualizado após adesões, saídas e pedidos de desaparecimento (vanish) aceitos, com até 10,000 registros. A tag de proteção do [NIP-70](/pt/topics/nip-70/) restringe o envio, e os leitores podem ver as chaves listadas. A versão 3.17.1 preserva o estado de admissão e de desaparecimento quando uma fatura de renovação é criada. [Implementação da lista de membros](https://github.com/cameri/nostream/pull/1199), [versão 3.17.1](https://github.com/cameri/nostream/releases/tag/nostream%403.17.1)
+O Nostream 3.17.0, lançado em 28 de novembro, adiciona uma lista de membros [NIP-43](/pt/topics/nip-43/) opcional (opt-in). O event `kind 13534` assinado é atualizado após adesões, saídas e pedidos de desaparecimento (vanish) aceitos, com até 10.000 registros. A tag de proteção do [NIP-70](/pt/topics/nip-70/) restringe o envio, e os leitores podem ver as chaves listadas. A versão 3.17.1 preserva o estado de admissão e de desaparecimento quando uma fatura de renovação é criada. [Implementação da lista de membros](https://github.com/cameri/nostream/pull/1199), [versão 3.17.1](https://github.com/cameri/nostream/releases/tag/nostream%403.17.1)
 
 ### A pré-versão 7.0.0-pre6 do Amber agrupa por app as aprovações no desktop {#greenart7c3-amber}
 
@@ -64,7 +64,7 @@ O nsite Gateway 3.8.0, lançado em 27 de novembro, armazena estatísticas de sit
 
 ### O adaptador TypeScript do Hashtree lê um arquivo assinado de events junto com os relays {#mmalmi-hashtree}
 
-O [Hashtree 0.5.3](https://github.com/mmalmi/hashtree/releases/tag/v0.5.3), lançado em 30 de novembro, agrupa em lotes as leituras do Blossom e as publicações de refs no seu helper de remote do Git, recorrendo a requisições individuais em servidores Blossom padrão. A [versão 0.5.57](https://github.com/mmalmi/hashtree/releases/tag/hashtree-ts-runtime-v0.5.57) do runtime TypeScript, de 2 de dezembro, permite que consultas e subscriptions públicas leiam o arquivo de events assinado padrão do Hashtree junto com os relays, usando filtros comuns do Nostr. A [0.5.58](https://github.com/mmalmi/hashtree/releases/tag/hashtree-ts-runtime-v0.5.58) consegue concluir a busca pela raiz do índice assinado desse arquivo sem esperar pelo relay mais lento.
+O [Hashtree 0.5.3](https://github.com/mmalmi/hashtree/releases/tag/v0.5.3), lançado em 30 de novembro, agrupa em lotes as leituras do Blossom e as publicações de refs no seu helper de remote do Git, recorrendo a requisições individuais em servidores Blossom padrão. A [versão 0.5.57](https://github.com/mmalmi/hashtree/releases/tag/hashtree-ts-runtime-v0.5.57) do runtime TypeScript, de 2 de dezembro, permite que consultas e subscriptions públicas leiam o arquivo de events assinado padrão do Hashtree junto com os relays, usando filtros comuns do Nostr. A [0.5.58](https://github.com/mmalmi/hashtree/releases/tag/hashtree-ts-runtime-v0.5.58) consegue concluir a busca pela raiz assinada do índice desse arquivo sem esperar pelo relay mais lento.
 
 ### White Noise para desktop adiciona timer padrão de mensagens temporárias e reenvio de mensagens {#marmot-protocol-whitenoise-linux}
 
@@ -118,7 +118,7 @@ O [nostr-status-lastfm v0.0.23](https://github.com/mattn/nostr-status-lastfm/rel
 
 ### few.chat permite que pares reenviem alterações de grupo MLS ausentes {#941design-few-chat}
 
-O few.chat é um cliente Marmot para navegador. O código-fonte ainda não lançado, de 30 de novembro, permite que pares enviem as alterações de grupo MLS originais e assinadas por um relay configurado e compartilhado entre eles quando o histórico normal do relay não as contém. O par que atende guarda até cinco transições e precisa do estado inicial do solicitante. Novos perfis de grupo exigem clientes compatíveis, entrar em um grupo com o novo perfil torna inseguro fazer downgrade e grupos existentes mantêm seus perfis anteriores, conforme registrado no [commit de recuperação](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2) e no [changelog do projeto](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md).
+O few.chat é um cliente Marmot para navegador. O código-fonte de 30 de novembro, ainda sem uma versão publicada, permite que os pares enviem, por um relay configurado em comum, as alterações de grupo MLS originais e assinadas quando o histórico normal do relay não as contém. O par que atende guarda até cinco transições e precisa do estado inicial do solicitante. Novos perfis de grupo exigem clientes compatíveis, entrar em um grupo com o novo perfil torna inseguro fazer downgrade e grupos existentes mantêm seus perfis anteriores, conforme registrado no [commit de recuperação](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2) e no [changelog do projeto](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md).
 
 ### BitPolito Hub adiciona presença no escritório e pedidos de campainha via Marmot {#giancpl-bitpolito-app}
 
@@ -226,7 +226,7 @@ Um segundo merge de 30 de novembro determina que o cliente de um administrador a
 
 ### NIP-42 esclarece quando os relays enviam desafios de autenticação {#nip-42-authentication-timing}
 
-Uma [atualização do NIP-42](https://github.com/nostr-protocol/nips/pull/2563) de 2 de dezembro determina que relays que anunciam `auth_required: true` devem enviar um desafio `AUTH` imediatamente após a conexão. Os clientes devem aguardá-lo antes de enviar requisições ou events. Relays que [exigem autenticação](/pt/topics/nip-42/) apenas para algumas requisições ou escritas ainda podem enviar o desafio sob demanda.
+Uma [atualização do NIP-42](https://github.com/nostr-protocol/nips/pull/2563) de 2 de dezembro determina que relays que anunciam `auth_required: true` devem enviar um desafio `AUTH` imediatamente após a conexão. Os clientes deveriam aguardá-lo antes de enviar requisições ou events. Relays que [exigem autenticação](/pt/topics/nip-42/) apenas para algumas requisições ou escritas ainda podem enviar o desafio sob demanda.
 
 ### Proposta do NIP-5A permite compressão após a verificação do blob {#nip-5a-gateway-compression}
 
@@ -260,7 +260,7 @@ Os canais do [NIP-28](/pt/topics/nip-28/) e as mensagens de chat do [NIP-C7](/pt
 
 Christopher David adicionou o NIP-28 em setembro de 2022 para dar às salas de chat públicas um formato definido. O rascunho opcional agora traz o rótulo de não recomendado e direciona os implementadores ao NIP-29. [Commit de Christopher David que adicionou o NIP-28](https://github.com/nostr-protocol/nips/commit/3423a6dfbc36c2039bb32a32e34186af875f820a)
 
-Um event `kind 40` cria um canal com metadados JSON. O ID desse event também serve como ID do canal. `kind 41` atualiza esses metadados e deve vir da mesma chave. Uma mensagem `kind 42` aponta para o `kind 40` em uma tag `e` marcada como `root`, e uma resposta acrescenta uma tag `reply` `e` para a mensagem pai, além de uma tag `p` para o autor dela. [Kinds de event da NIP-28](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md)
+Um event `kind 40` cria um canal com metadados JSON. O ID desse event também serve como ID do canal. `kind 41` atualiza esses metadados e deveria vir da mesma chave. Uma mensagem `kind 42` aponta para o `kind 40` em uma tag `e` marcada como `root`, e uma resposta acrescenta uma tag `reply` `e` para a mensagem pai, além de uma tag `p` para o autor dela. [Kinds de event da NIP-28](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md)
 
 Filtrar por `kind 42` e pelo ID do canal em `#e` restringe a consulta ao histórico. As dicas de relay sugerem onde procurar. Mensagens com referências raiz malformadas não podem ser posicionadas com segurança. `kind 43` e `kind 44` ocultam uma mensagem ou silenciam um usuário no lado do cliente, tornam-se públicos depois de transmitidos e não impõem nenhuma exigência de aplicação por parte dos relays. [Dicas de relay e moderação na NIP-28](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md)
 
@@ -289,7 +289,7 @@ A mensagem kind 42 de 1º de dezembro é texto simples público. Sua única tag 
 
 Em novembro de 2024, Hodlbod separou o chat da NIP-29 e o transformou na NIP-C7. Uma visualização de chat busca `kind 9` como seu fluxo de mensagens. Uma tag `q` pode citar uma mensagem pai informando o ID dela, uma dica de relay opcional e a chave do autor. [Commit que separa o chat na NIP-C7](https://github.com/nostr-protocol/nips/commit/1e47fd75572704b84cf484ce52394fc7ea7d4067)
 
-Uma tag `q` não contém endereço de sala nem prova que a mensagem pai existe. Por isso, os clientes devem validar toda mensagem pai que buscarem e exibir um fallback claro para referências malformadas. A NIP-29 associa `kind 9` a um grupo por meio de uma tag `h`, do relay que hospeda o grupo e da política de grupo desse relay. Sozinha, a NIP-C7 não define endereço de sala nem acesso de leitura. [Grupos baseados em relay da NIP-29](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/29.md)
+Uma tag `q` não contém endereço de sala nem prova que a mensagem pai existe. Por isso, os clientes deveriam validar toda mensagem pai que buscarem e exibir um fallback claro para referências malformadas. A NIP-29 associa `kind 9` a um grupo por meio de uma tag `h`, do relay que hospeda o grupo e da política de grupo desse relay. Sozinha, a NIP-C7 não define endereço de sala nem acesso de leitura. [Grupos baseados em relay da NIP-29](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/29.md)
 
 A resposta kind 9 de 27 de novembro responde a uma pergunta sobre notificações do Anagram no Android. A tag `a` dela aponta para uma definição de comunidade da NIP-72 (`34550:`), uma convenção de cliente para `kind 9`. A tag `q` aponta para uma mensagem pai `kind 9` que começa com `2f4dd904`, com a dica de relay `wss://relay.nostr.com/` e a chave do autor da mensagem pai. Tanto a resposta quanto a mensagem pai foram recuperadas do nos.lol e verificadas, e as duas são texto simples público. [Comunidades moderadas da NIP-72](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/72.md)
 
@@ -318,7 +318,7 @@ A resposta kind 9 de 27 de novembro responde a uma pergunta sobre notificações
 
 ### Como funcionam em conjunto {#public-channels-and-chat-messages}
 
-Um cliente que suporta as duas lê os marcadores `root` `e` em `kind 42` e as citações `q` em `kind 9`. Alterar um kind ou uma tag muda o ID e invalida a assinatura, então uma visualização combinada deve manter cada event exatamente como foi assinado, junto com a origem dele. [Especificação fixada da NIP-28](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md) e [especificação fixada da NIP-C7](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/C7.md)
+Um cliente que suporta as duas lê os marcadores `root` `e` em `kind 42` e as citações `q` em `kind 9`. Alterar um kind ou uma tag muda o ID e invalida a assinatura, então uma visualização combinada deveria manter cada event exatamente como foi assinado, junto com a origem dele. [Especificação fixada da NIP-28](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md) e [especificação fixada da NIP-C7](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/C7.md)
 
 #### Implementações
 

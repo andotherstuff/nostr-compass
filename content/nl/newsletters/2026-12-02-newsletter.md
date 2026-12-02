@@ -36,7 +36,7 @@ De [stabiele bronrelease van MDK 0.20.0](https://github.com/marmot-protocol/mdk/
 
 ### Nostream 3.17 publiceert een optionele NIP-43-ledenlijst {#cameri-nostream}
 
-Nostream 3.17.0, uitgebracht op 28 november, voegt een optionele (opt-in) [NIP-43](/nl/topics/nip-43/)-ledenlijst toe. Het ondertekende event `kind 13534` wordt bijgewerkt na toetredingen, vertrekken en geaccepteerde verzoeken om te verdwijnen (vanish), tot een maximum van 10,000 vermeldingen. De beschermingstag uit [NIP-70](/nl/topics/nip-70/) beperkt wie het event mag indienen, en lezers kunnen de vermelde sleutels zien. Versie 3.17.1 behoudt de toelatings- en vanish-status wanneer er een verlengingsfactuur wordt aangemaakt. [Implementatie van de ledenlijst](https://github.com/cameri/nostream/pull/1199), [release 3.17.1](https://github.com/cameri/nostream/releases/tag/nostream%403.17.1)
+Nostream 3.17.0, uitgebracht op 28 november, voegt een optionele (opt-in) [NIP-43](/nl/topics/nip-43/)-ledenlijst toe. Het ondertekende event `kind 13534` wordt bijgewerkt na toetredingen, vertrekken en geaccepteerde verzoeken om te verdwijnen (vanish), tot een maximum van 10.000 vermeldingen. De beschermingstag uit [NIP-70](/nl/topics/nip-70/) beperkt wie het event mag indienen, en lezers kunnen de vermelde sleutels zien. Versie 3.17.1 behoudt de toelatings- en vanish-status wanneer er een verlengingsfactuur wordt aangemaakt. [Implementatie van de ledenlijst](https://github.com/cameri/nostream/pull/1199), [release 3.17.1](https://github.com/cameri/nostream/releases/tag/nostream%403.17.1)
 
 ### Amber 7.0.0-pre6 (prerelease) groepeert goedkeuringen op desktop per app {#greenart7c3-amber}
 
@@ -44,7 +44,7 @@ Amber, een signer voor Android en desktop, publiceerde op 27 november prerelease
 
 ### Fire Wisp 1.3.7 probeert NIP-46-verzoeken opnieuw na een herverbinding {#mptfire-wisp}
 
-Fire Wisp, een Android-fork van Wisp, bracht op 1 december versie 1.3.7 uit. Na een herverbinding probeert de app lopende [NIP-46](/nl/topics/nip-46/)-verzoeken opnieuw, en race conditions bij abonnementen zijn verholpen. Daarnaast worden time-outs aangepast voor Tor en verschijnen fouten van de signer gewoon in de app. Linkvoorbeelden staan nu standaard uit in feeds en DM's; gebruikers die ze in Tor-modus inschakelen, krijgen voorbeelden die via Tor worden opgehaald. De automatische terugval op een openbare [Blossom](/nl/topics/blossom/)-server is verdwenen, zodat uploads de foutmeldingen van de geconfigureerde server tonen, aldus de [releasenotes van Fire Wisp 1.3.7](https://github.com/mptfire/wisp/releases/tag/v1.3.7).
+Fire Wisp, een Android-fork van Wisp, bracht op 1 december versie 1.3.7 uit. Na een herverbinding probeert de app lopende [NIP-46](/nl/topics/nip-46/)-verzoeken opnieuw, en race conditions bij abonnementen zijn verholpen. Daarnaast worden time-outs aangepast voor Tor en verschijnen fouten van de signer gewoon in de app. Linkvoorbeelden staan nu standaard uit in feeds en DM’s. Als gebruikers ze in Tor-modus inschakelen, houdt de app bij het ophalen rekening met Tor. De automatische terugval op een openbare [Blossom](/nl/topics/blossom/)-server is verdwenen, zodat uploads de foutmeldingen van de geconfigureerde server tonen, aldus de [releasenotes van Fire Wisp 1.3.7](https://github.com/mptfire/wisp/releases/tag/v1.3.7).
 
 ### Sidecar 1.19.4 reageert op notities die in browsertabbladen openstaan {#dmnyc-sidecar}
 
@@ -118,7 +118,7 @@ De desktopreleases van KithMoot van 2 december bieden hulp bij opgeslagen rooms 
 
 ### few.chat laat peers ontbrekende MLS-groepswijzigingen opnieuw versturen {#941design-few-chat}
 
-few.chat is een Marmot-client voor de browser. In de nog niet uitgebrachte broncode van 30 november kunnen peers de oorspronkelijke, ondertekende MLS-groepswijzigingen via een gedeelde, geconfigureerde relay versturen als die wijzigingen in de gewone relaygeschiedenis ontbreken. De peer die ze aanlevert, bewaart maximaal vijf overgangen en heeft de begintoestand van de aanvrager nodig. Volgens de [herstelcommit](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2) en de [changelog van het project](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md) vereisen nieuwe groepsprofielen compatibele clients. Wie lid wordt van een groep met het nieuwe profiel, kan daarna niet meer veilig downgraden. Bestaande groepen houden hun eerdere profielen.
+few.chat is een Marmot-client voor de browser. De wijziging van 30 november staat al in de broncode en moet nog in een release verschijnen. Daarmee kunnen peers de oorspronkelijke, ondertekende MLS-groepswijzigingen via een gedeelde, geconfigureerde relay versturen als die wijzigingen in de gewone relaygeschiedenis ontbreken. De peer die ze aanlevert, bewaart maximaal vijf overgangen en heeft de begintoestand van de aanvrager nodig. Volgens de [herstelcommit](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2) en de [changelog van het project](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md) vereisen nieuwe groepsprofielen compatibele clients. Wie lid wordt van een groep met het nieuwe profiel, kan daarna niet meer veilig downgraden. Bestaande groepen houden hun eerdere profielen.
 
 ### BitPolito Hub voegt Marmot-aanwezigheid op kantoor en deurbelverzoeken toe {#giancpl-bitpolito-app}
 
@@ -140,7 +140,7 @@ Twee wijzigingen in Alby Hub zijn op 1 december gemerged en alleen in de broncod
 
 ### diVine herstelt remote-signerabonnementen na een nieuwe verbinding {#divinevideo-divine-mobile}
 
-Op 1 december [repareerde diVine het opnieuw verbinden op mobiel](https://github.com/divinevideo/divine-mobile/pull/11711). Zodra de app is bijgewerkt, herstelt hij zijn [NIP-46](/nl/topics/nip-46/)-signerabonnement en verstuurt hij gemiste verzoeken opnieuw. Dankzij aparte [foutafhandeling](https://github.com/divinevideo/divine-mobile/pull/11709) wordt een weigering om te versleutelen nu gemeld voordat het verzoek een time-out krijgt.
+Op 1 december [repareerde diVine het opnieuw verbinden op mobiel](https://github.com/divinevideo/divine-mobile/pull/11711). De app herstelt zijn [NIP-46](/nl/topics/nip-46/)-signerabonnement en verstuurt gemiste verzoeken opnieuw zodra hij de achterstand heeft ingehaald. Dankzij aparte [foutafhandeling](https://github.com/divinevideo/divine-mobile/pull/11709) wordt een weigering om te versleutelen nu gemeld voordat het verzoek een time-out krijgt.
 
 Een [merge van 2 december](https://github.com/divinevideo/divine-mobile/pull/11732) zorgt ervoor dat een seriescherm alleen de eigen afleveringen meetelt, toont en achter elkaar afspeelt.
 
@@ -176,7 +176,7 @@ Pregonero 0.1.0 verscheen op 30 november en spiegelt openbare peer-to-peer-order
 
 ### Nmail Scheduler DVM adverteert een planningsdienst {#nogringo-scheduler-dvm}
 
-De Scheduler DVM van Nmail publiceerde zijn broncode op 28 november en een ondertekende NIP-89-advertentie voor de dienst op 30 november. Er is geen getagde release. Een client stuurt een al ondertekend event in via een versleutelde kind 5905-job, met een tijdstip in de toekomst en de relays waarop het moet verschijnen. De dienst zet de publicatie in de wachtrij, zodat de client niet online hoeft te blijven. De vastgepinde README beschrijft statusupdates via kind 7000 en annuleren via kind 5. Het ingepland afleveren is nog niet getest ([vastgepinde README van de Scheduler DVM](https://github.com/nogringo/scheduler-dvm/blob/77a129c3b6f5c007766ad36f1fccd8d5ba3f6e85/README.md), [ondertekende handler-advertentie](https://njump.me/ab4d2611ba350a49e81f550a6afc1340e1b30195d4b4611f552852d0ffc53131)).
+De Scheduler DVM van Nmail publiceerde zijn broncode op 28 november en een ondertekende NIP-89-advertentie voor de dienst op 30 november. Er is geen getagde release. Een client stopt een al ondertekend event samen met een tijdstip in de toekomst en de doelrelays in een versleutelde kind 5905-job en stuurt die in. De dienst zet de publicatie in de wachtrij, zodat de client niet online hoeft te blijven. De vastgepinde README beschrijft statusupdates via kind 7000 en annuleren via kind 5. Het ingepland afleveren is nog niet getest ([vastgepinde README van de Scheduler DVM](https://github.com/nogringo/scheduler-dvm/blob/77a129c3b6f5c007766ad36f1fccd8d5ba3f6e85/README.md), [ondertekende handler-advertentie](https://njump.me/ab4d2611ba350a49e81f550a6afc1340e1b30195d4b4611f552852d0ffc53131)).
 
 ### Plebeian Signer brengt een herschreven browserextensie uit {#plebeianapp-plebeian-signer-v3}
 
@@ -238,7 +238,7 @@ Een [update van NIP-51](https://github.com/nostr-protocol/nips/pull/2564) van 2 
 
 ### NIP-D5 stelt DNSSEC-bewijzen voor BIP 353-betaaladressen voor {#nip-d5-dnssec-proofs}
 
-Het voorgestelde NIP-D5 definieert kind 9364-events waarin DNSSEC-ondertekende records als RFC 9102-data zijn opgenomen. Lezers, ook browserclients, zouden zo aan de hand van de opgeslagen keten een historische koppeling tussen een BIP 353-adres en een BOLT12-offer kunnen verifiëren, binnen de geldigheidsduur van die keten. De auteur publiceerde een demo-zap met het [kind 9736-event](https://njump.me/nevent1qqstf5u0e2av5x4x0w40jqpuaxevjx2ztqvw9dncx4dwc4cqtsph8ugprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnvx0c5dd) uit het voorstel en een [ondertekend bewijs-event](https://njump.me/nevent1qqs9phk3dc7faqw8ulfrah40629c4aa0653wqnds5p6s7ua82n5628cprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnv3p7t5h). Beide Nostr-handtekeningen bleken geldig, maar de DNSSEC- en betalingsbewijzen zijn niet getest. Over het [formaat van het DNSSEC-event](https://github.com/nostr-protocol/nips/pull/2560) is nog geen besluit genomen.
+Het voorgestelde NIP-D5 definieert kind 9364-events waarin DNSSEC-ondertekende records als RFC 9102-data zijn opgenomen. Lezers, ook browserclients, zouden zo aan de hand van de opgeslagen keten een historische koppeling tussen een BIP 353-adres en een BOLT12-offer kunnen verifiëren. Daarbij geldt de geldigheidsduur van de opgeslagen keten. De auteur publiceerde een demo-zap met het [kind 9736-event](https://njump.me/nevent1qqstf5u0e2av5x4x0w40jqpuaxevjx2ztqvw9dncx4dwc4cqtsph8ugprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnvx0c5dd) uit het voorstel en een [ondertekend bewijs-event](https://njump.me/nevent1qqs9phk3dc7faqw8ulfrah40629c4aa0653wqnds5p6s7ua82n5628cprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnv3p7t5h). Beide Nostr-handtekeningen bleken geldig, maar de DNSSEC- en betalingsbewijzen zijn niet getest. Over het [formaat van het DNSSEC-event](https://github.com/nostr-protocol/nips/pull/2560) is nog geen besluit genomen.
 
 ### NIP-5E stelt SELECT-aggregatie aan de kant van de relay voor {#nip-5e-select}
 

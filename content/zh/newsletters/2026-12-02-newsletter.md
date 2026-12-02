@@ -44,7 +44,7 @@ Amber 是一款 Android 和桌面签名器，于 11 月 27 日发布了预发布
 
 ### Fire Wisp 1.3.7 在重连后重试 NIP-46 请求 {#mptfire-wisp}
 
-Fire Wisp 是 Wisp 的 Android 分支，于 12 月 1 日发布 1.3.7 版。重连后，它会重试仍在进行中的 [NIP-46](/zh/topics/nip-46/) 请求，并修复了订阅竞态问题。它还会在使用 Tor 时相应延长超时，并在应用流程中显示签名器故障。信息流和私信中的链接预览现在默认关闭。在 Tor 模式下开启链接预览的用户，抓取预览时会经过 Tor 适配。自动回退到公共 [Blossom](/zh/topics/blossom/) 服务器的功能已被移除，因此上传时显示的是所配置服务器的错误，详见 [Fire Wisp 1.3.7 发布说明](https://github.com/mptfire/wisp/releases/tag/v1.3.7)。
+Fire Wisp 是 Wisp 的 Android 分支，于 12 月 1 日发布 1.3.7 版。重连后，它会重试仍在进行中的 [NIP-46](/zh/topics/nip-46/) 请求，并修复了订阅竞态问题。它还会在使用 Tor 时相应延长超时，并在应用流程中显示签名器故障。信息流和私信中的链接预览现在默认关闭。在 Tor 模式下开启链接预览的用户，应用在抓取预览时会考虑 Tor 模式。自动回退到公共 [Blossom](/zh/topics/blossom/) 服务器的功能已被移除，因此上传时显示的是所配置服务器的错误，详见 [Fire Wisp 1.3.7 发布说明](https://github.com/mptfire/wisp/releases/tag/v1.3.7)。
 
 ### Sidecar 1.19.4 可回复浏览器标签页中打开的笔记 {#dmnyc-sidecar}
 
@@ -118,7 +118,7 @@ KithMoot 桌面版于 12 月 2 日发布了几个版本，为已保存房间无�
 
 ### few.chat 允许对等方重新发送缺失的 MLS 群组变更 {#941design-few-chat}
 
-few.chat 是一款浏览器端 Marmot 客户端。其 11 月 30 日尚未发布的源代码允许对等方在普通 relay 历史记录缺少原始已签名 MLS 群组变更时，通过双方共同配置的 relay 发送这些变更。提供服务的对等方最多保留五次状态转换，并且需要请求方的起始状态。根据[恢复提交](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2)和[项目变更日志](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md)的记录，新的群组配置文件需要兼容的客户端；以新配置文件加入群组后，降级将不再安全；现有群组则保留其原先的配置文件。
+few.chat 是一款浏览器端 Marmot 客户端。其 11 月 30 日的源码变更尚未随版本发布，但允许对等方在普通 relay 历史记录缺少原始已签名 MLS 群组变更时，通过双方共同配置的 relay 发送这些变更。提供服务的对等方最多保留五次状态转换，并且需要请求方的起始状态。根据[恢复提交](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2)和[项目变更日志](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md)的记录，新的群组配置文件需要兼容的客户端；以新配置文件加入群组后，降级将不再安全；现有群组则保留其原先的配置文件。
 
 ### BitPolito Hub 新增 Marmot 办公室在场状态和门铃请求 {#giancpl-bitpolito-app}
 
@@ -136,11 +136,11 @@ Amethyst 的 Git 仪表板默认打开其 [Needs you 收件箱](https://github.c
 
 ### Alby Hub 拒绝过期的钱包请求 {#getalby-hub}
 
-两项 Alby Hub 变更于 12 月 1 日合并，目前仅在源代码中提供。Hub 会在持久化或执行带有过期时间戳的 NIP-47 请求之前将其拒绝，这也涵盖了 relay 延迟送达的支付请求（[请求过期 pull request](https://github.com/getAlby/hub/pull/2755)）。此外，创建、结算和取消 hold invoice 也成为独立于标准发票创建的钱包连接权限（[hold invoice 权限 pull request](https://github.com/getAlby/hub/pull/2760)）。
+两项 Alby Hub 变更于 12 月 1 日合并，目前仅在源代码中提供。Hub 会在持久化或执行带有过期时间戳的 NIP-47 请求之前将其拒绝，这也涵盖了 relay 在时间戳过期后送达的支付请求（[请求过期 pull request](https://github.com/getAlby/hub/pull/2755)）。此外，创建、结算和取消 hold invoice 也成为独立于标准发票创建的钱包连接权限（[hold invoice 权限 pull request](https://github.com/getAlby/hub/pull/2760)）。
 
 ### diVine 在重新连接后恢复远程签名器订阅 {#divinevideo-divine-mobile}
 
-12 月 1 日，diVine [修复了移动端重新连接问题](https://github.com/divinevideo/divine-mobile/pull/11711)，使应用在追上进度后恢复其 [NIP-46](/zh/topics/nip-46/) 签名器订阅，并重新发送错过的请求。另一项[错误处理改进](https://github.com/divinevideo/divine-mobile/pull/11709)现在会在请求超时之前报告加密被拒绝。
+12 月 1 日，diVine [修复了移动端重新连接问题](https://github.com/divinevideo/divine-mobile/pull/11711)，使应用恢复其 [NIP-46](/zh/topics/nip-46/) 签名器订阅，并在追上进度后重新发送错过的请求。另一项[错误处理改进](https://github.com/divinevideo/divine-mobile/pull/11709)现在会在请求超时之前报告加密被拒绝。
 
 [12 月 2 日的一次合并](https://github.com/divinevideo/divine-mobile/pull/11732)使系列页面在显示数量、列出视频和按顺序播放时仅限于该系列自身的剧集。
 
@@ -176,13 +176,13 @@ Noscat 0.8.0 和 0.8.1 于11月29日发布。Marmot MLS 群组负责协调私有
 
 ### Nmail Scheduler DVM 发布定时发布服务公告 {#nogringo-scheduler-dvm}
 
-Nmail 的 Scheduler DVM 于11月28日公开了源代码，并于11月30日发布了经过签名的 NIP-89 服务公告，但目前尚无打 tag 的正式发布版本。客户端将一个已签名的 event 放入加密的 kind 5905 任务中提交，并附上未来的时间戳和目标 relay，服务会将其排队发布，客户端无需保持在线。固定版本的 README 记录了 kind 7000 状态更新和 kind 5 取消机制。定时投递功能仍未经测试（[固定版本的 Scheduler DVM README](https://github.com/nogringo/scheduler-dvm/blob/77a129c3b6f5c007766ad36f1fccd8d5ba3f6e85/README.md)、[签名的处理程序公告](https://njump.me/ab4d2611ba350a49e81f550a6afc1340e1b30195d4b4611f552852d0ffc53131)）。
+Nmail 的 Scheduler DVM 于11月28日公开了源代码，并于11月30日发布了经过签名的 NIP-89 服务公告，但目前尚无带 tag 的发布版本。客户端将一个已签名的 event 放入加密的 kind 5905 任务中提交，并附上未来的时间戳和目标 relay，服务会将其排队发布，客户端无需保持在线。固定版本的 README 记录了 kind 7000 状态更新和 kind 5 取消机制。定时投递功能仍未经测试（[固定版本的 Scheduler DVM README](https://github.com/nogringo/scheduler-dvm/blob/77a129c3b6f5c007766ad36f1fccd8d5ba3f6e85/README.md)、[签名的处理程序公告](https://njump.me/ab4d2611ba350a49e81f550a6afc1340e1b30195d4b4611f552852d0ffc53131)）。
 
 ### Plebeian Signer 推出重写的浏览器扩展 {#plebeianapp-plebeian-signer-v3}
 
 [重写后的 Plebeian Signer](https://github.com/PlebeianApp/plebeian-signer-v3/releases/tag/v1.5.1) 于12月2日在 GitHub 上发布了 Chrome 和 Firefox 构建版本。其[源代码文档](https://github.com/PlebeianApp/plebeian-signer-v3/blob/v1.5.1/README.md)介绍了：以密码短语锁定、可存放多个 Nostr 身份的保险库，按站点进行的签名审批，以及针对 Plebeian 订单和拍卖的提醒。原扩展中的密钥和 Cashu 资金仍保留在原扩展中。维护者表示，其 secp256k1 实现尚未经过独立审计。
 
-### Payrelay 按用量计费 relay 使用，并为会员关注的账户提供资助 {#giszmo-payrelay}
+### Payrelay 按 relay 用量计费，并为会员关注的账户提供资助 {#giszmo-payrelay}
 
 [Payrelay](https://github.com/Giszmo/payrelay/blob/2e3978278fa94f06c6e10f8bb63ee954b2b754e4/README.md) 是一个基于 Khatru 的新 relay，其源代码于11月27日公开。付费会员为账户余额充值，每次充值的一部分会进入一个单独的资金池，用于支付其所关注账户的部分 relay 使用费用。不属于这些群体的读者在 relay 有富余容量时可以读取内容。他们可以通过简短回复，以有限的方式联系付费会员。[12月2日的源代码更新](https://github.com/Giszmo/payrelay/commit/2e3978278fa94f06c6e10f8bb63ee954b2b754e4)会根据会员持续发帖时所存储 event 的增长情况，估算一次充值能维持多久。
 
@@ -216,7 +216,7 @@ Golazo 是一个进度看板，用于将 Mostro 的月度统计数据与其公�
 
 11 月 25 日合并的一项 Marmot 规范变更，将新设备的 tag 签名密钥与引入该设备的 MLS Add 绑定在一起。有了这一绑定，之后的移除操作就能识别出正确的设备叶节点。[设备密钥绑定](https://github.com/marmot-protocol/marmot/pull/521)
 
-### Marmot 公开群组设备关联的阻碍因素 {#marmot-device-link-blockers}
+### Marmot 显示群组设备关联的受阻原因 {#marmot-device-link-blockers}
 
 11 月 30 日的一项合并会向每位成员显示激活在群组层面被阻止的原因。管理员可以看到哪些账户仍在阻止激活，并且 `kind 477` 关联清单也包含已关闭的聊天。[关联清单与资格通知](https://github.com/marmot-protocol/marmot/pull/527)
 
@@ -226,15 +226,15 @@ Golazo 是一个进度看板，用于将 Mostro 的月度统计数据与其公�
 
 ### NIP-42 明确 relay 何时发送认证挑战 {#nip-42-authentication-timing}
 
-12 月 2 日的 [NIP-42 更新](https://github.com/nostr-protocol/nips/pull/2563)规定，声明支持 `auth_required: true` 的 relay 必须在连接建立后立即发送 `AUTH` 挑战。客户端应等收到该挑战后再发送请求或 event。仅对部分请求或写入[要求认证](/zh/topics/nip-42/)的 relay 仍可按需发起挑战。
+12 月 2 日的 [NIP-42 更新](https://github.com/nostr-protocol/nips/pull/2563)规定，声明 `auth_required: true` 的 relay 必须在连接建立后立即发送 `AUTH` 挑战。客户端应等收到该挑战后再发送请求或 event。仅对部分请求或写入[要求认证](/zh/topics/nip-42/)的 relay 仍可按需发起挑战。
 
 ### NIP-5A 提案允许在 blob 验证后进行压缩 {#nip-5a-gateway-compression}
 
-nsite 网关可以在检查 Blossom blob 之后协商 HTTP 压缩。签名的路径哈希仍标识原始字节，而响应长度则反映编码后的数据。[网关压缩修订](https://github.com/nostr-protocol/nips/pull/2562)
+按该提案，nsite 网关可在验证 Blossom blob 后协商 HTTP 压缩。届时，签名的路径哈希仍会标识原始字节，而响应长度会反映编码后的数据。[网关压缩修订](https://github.com/nostr-protocol/nips/pull/2562)
 
 ### NIP-51 新增可共享的屏蔽集 {#nip-51-shareable-mute-sets}
 
-12 月 2 日的 [NIP-51 更新](https://github.com/nostr-protocol/nips/pull/2564)新增了可寻址的 `kind 30029` [屏蔽集](/zh/topics/nip-51/)，适用于 pubkey、话题标签、词语和帖子串。一个可替换的 `kind 10026` 列表包含指向这些集合的 `a` tag，用户会将这些集合与个人屏蔽一同应用。策展人可以通过编辑集合来改变订阅者看到的内容。NIP-51 要求策展人说明集合会隐藏哪些内容以及条目是如何选取的。[Amethyst](#vitorpamplona-amethyst) 在其开发分支中将这两种 kind 用于词语列表。
+12 月 2 日的 [NIP-51 更新](https://github.com/nostr-protocol/nips/pull/2564)新增了可寻址的 `kind 30029` [屏蔽集](/zh/topics/nip-51/)，适用于 pubkey、话题标签、词语和帖子串。一个可替换的 `kind 10026` 列表包含指向这些集合的 `a` tag，用户会将这些集合与个人屏蔽一同应用。集合维护者可以通过编辑集合来改变订阅者看到的内容。NIP-51 请集合维护者说明集合会隐藏哪些内容以及条目是如何选取的。[Amethyst](#vitorpamplona-amethyst) 在其开发分支中将这两种 kind 用于词语列表。
 
 ### NIP-D5 提议为 BIP 353 支付地址提供 DNSSEC 证明 {#nip-d5-dnssec-proofs}
 

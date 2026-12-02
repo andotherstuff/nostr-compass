@@ -62,9 +62,9 @@ Android용 개인 relay인 Citrine이 11월 27일 3.3.5를 출시했습니다. �
 
 11월 27일 출시된 nsite Gateway 3.8.0은 사이트별·작성자별 통계를 SQLite에 저장합니다. 이 저장소는 언제든 지워도 되는 relay 캐시와 분리되어 있습니다. 마지막 디렉터리 스냅샷도 저장하므로, 재시작 후 relay 동기화가 진행되는 동안에도 디렉터리 페이지를 불러올 수 있습니다. 이제 `/health` 엔드포인트가 개수를 보고하고, `STATS_PATH`로 영구 데이터의 저장 위치를 지정할 수 있습니다. [nsite Gateway 3.8.0 릴리스 노트](https://github.com/hzrd149/nsite-gateway/releases/tag/v3.8.0)에 따르면 마이그레이션 후 다운그레이드하면 카운터 기록이 0부터 다시 시작됩니다.
 
-### Hashtree의 TypeScript 어댑터, relay와 함께 서명된 event 아카이브도 조회 {#mmalmi-hashtree}
+### Hashtree의 TypeScript 어댑터, 서명된 event 아카이브와 relay를 함께 조회 {#mmalmi-hashtree}
 
-11월 30일 출시된 [Hashtree 0.5.3](https://github.com/mmalmi/hashtree/releases/tag/v0.5.3)은 Git 원격 헬퍼에서 Blossom 읽기와 ref 게시를 일괄 처리합니다. 표준 Blossom 서버에서는 개별 요청 방식으로 되돌아갑니다. 12월 2일에 나온 TypeScript 런타임 [0.5.57 릴리스](https://github.com/mmalmi/hashtree/releases/tag/hashtree-ts-runtime-v0.5.57)에서는 공개 쿼리와 구독이 일반 Nostr 필터로 relay와 함께 서명된 기본 Hashtree event 아카이브도 읽을 수 있습니다. [0.5.58](https://github.com/mmalmi/hashtree/releases/tag/hashtree-ts-runtime-v0.5.58)은 가장 느린 relay를 기다리지 않고도 아카이브의 서명된 인덱스 루트 탐색을 마칠 수 있습니다.
+11월 30일 출시된 [Hashtree 0.5.3](https://github.com/mmalmi/hashtree/releases/tag/v0.5.3)은 Git 원격 헬퍼에서 Blossom 읽기와 ref 게시를 일괄 처리합니다. 표준 Blossom 서버에서는 개별 요청 방식으로 되돌아갑니다. 12월 2일에 나온 TypeScript 런타임 [0.5.57 릴리스](https://github.com/mmalmi/hashtree/releases/tag/hashtree-ts-runtime-v0.5.57)에서는 공개 쿼리와 구독이 일반 Nostr 필터로 서명된 기본 Hashtree event 아카이브를 relay와 함께 읽을 수 있습니다. [0.5.58](https://github.com/mmalmi/hashtree/releases/tag/hashtree-ts-runtime-v0.5.58)은 가장 느린 relay를 기다리지 않고도 아카이브의 서명된 인덱스 루트 탐색을 마칠 수 있습니다.
 
 ### White Noise 데스크톱, 기본 사라지는 메시지 타이머와 메시지 재전송 추가 {#marmot-protocol-whitenoise-linux}
 
@@ -104,7 +104,7 @@ TypeScript 툴킷 Applesauce가 11월 30일 npm 릴리스를 배포했습니다.
 
 ### My Signet 0.33.0, 원격 서명자 복구 개선 {#forgesworn-signet-app}
 
-12월 2일 출시된 [My Signet 0.33.0](https://github.com/forgesworn/signet-app/releases/tag/v0.33.0)은 다른 앱에서 넘어온 [Nostr Connect](/ko/topics/nip-46/) 링크와 QR 코드를 열 수 있습니다. [서명된 Zapstore 릴리스 노트](https://zapstore.dev/apps/app.mysignet)에 따르면, 이 앱은 더 이상 휴대폰을 인식하지 못하는 Heartwood 서명자와 동일한 신원과 로컬 데이터를 유지한 채 다시 페어링할 수 있습니다. 또한 이제 앱이 페어링 코드가 거부된 이유를 설명해 줍니다.
+12월 2일 출시된 [My Signet 0.33.0](https://github.com/forgesworn/signet-app/releases/tag/v0.33.0)은 다른 앱에서 넘어온 [Nostr Connect](/ko/topics/nip-46/) 링크와 QR 코드를 열 수 있습니다. [서명된 Zapstore 릴리스 노트](https://zapstore.dev/apps/app.mysignet)에 따르면, 이 앱은 휴대폰을 더 이상 인식하지 못하는 Heartwood 서명자와 다시 페어링하면서 기존 신원과 로컬 데이터를 그대로 유지할 수 있습니다. 또한 이제 앱이 페어링 코드가 거부된 이유를 설명해 줍니다.
 
 ### ZephCore-BitChat, MeshCore와 근처 Bitchat 휴대폰을 연결하는 브리지 {#jooray-zephcore-bitchat}
 
@@ -118,7 +118,7 @@ TypeScript 툴킷 Applesauce가 11월 30일 npm 릴리스를 배포했습니다.
 
 ### few.chat, 피어가 누락된 MLS 그룹 변경 사항을 다시 보낼 수 있도록 지원 {#941design-few-chat}
 
-few.chat은 브라우저용 Marmot 클라이언트입니다. 11월 30일자 미출시 소스에서는 일반 relay 기록에 원본 서명된 MLS 그룹 변경 사항이 없을 때, 피어가 공유로 설정된 relay를 통해 이를 보낼 수 있게 합니다. 이를 제공하는 피어는 최대 다섯 개의 전환(transition)을 보관하며, 요청자의 시작 상태가 필요합니다. 새 그룹 프로필은 호환되는 클라이언트를 필요로 하고, 새 프로필로 그룹에 참여하면 다운그레이드가 안전하지 않게 되며, 기존 그룹은 이전 프로필을 그대로 유지한다고 [복구 커밋](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2)과 [프로젝트 변경 로그](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md)에 기록되어 있습니다.
+few.chat은 브라우저용 Marmot 클라이언트입니다. 11월 30일자 소스 변경은 아직 릴리스에 포함되지 않았습니다. 일반 relay 기록에 서명된 원본 MLS 그룹 변경 사항이 없을 때, 피어가 공통으로 설정한 relay를 통해 이를 보낼 수 있게 합니다. 이를 제공하는 피어는 최대 다섯 개의 전환(transition)을 보관하며, 요청자의 시작 상태가 필요합니다. 새 그룹 프로필은 호환되는 클라이언트를 필요로 하고, 새 프로필로 그룹에 참여하면 다운그레이드가 안전하지 않게 되며, 기존 그룹은 이전 프로필을 그대로 유지한다고 [복구 커밋](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2)과 [프로젝트 변경 로그](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md)에 기록되어 있습니다.
 
 ### BitPolito Hub, Marmot 기반 사무실 재실 표시와 도어벨 요청 추가 {#giancpl-bitpolito-app}
 
@@ -136,7 +136,7 @@ Amethyst의 Git 대시보드는 [Needs you 받은편지함](https://github.com/v
 
 ### Alby Hub, 만료된 지갑 요청 거부 {#getalby-hub}
 
-12월 1일에 병합된 Alby Hub의 두 가지 변경 사항은 현재 소스에서만 사용할 수 있습니다. 허브는 타임스탬프가 만료된 NIP-47 요청을 저장하거나 실행하기 전에 거부하며, 여기에는 relay가 늦게 전달한 결제 요청도 포함됩니다([요청 만료 풀 리퀘스트](https://github.com/getAlby/hub/pull/2755)). 또한 hold invoice의 생성, 정산, 취소가 표준 인보이스 생성과는 별개의 지갑 연결 권한으로 분리됩니다([hold invoice 권한 풀 리퀘스트](https://github.com/getAlby/hub/pull/2760)).
+12월 1일에 병합된 Alby Hub의 두 가지 변경 사항은 현재 소스에서만 사용할 수 있습니다. 허브는 타임스탬프가 만료된 NIP-47 요청을 저장하거나 실행하기 전에 거부하며, 여기에는 relay가 유효 기간이 지난 뒤 전달한 결제 요청도 포함됩니다([요청 만료 풀 리퀘스트](https://github.com/getAlby/hub/pull/2755)). 또한 hold invoice의 생성, 정산, 취소가 표준 인보이스 생성과는 별개의 지갑 연결 권한으로 분리됩니다([hold invoice 권한 풀 리퀘스트](https://github.com/getAlby/hub/pull/2760)).
 
 ### diVine, 재연결 후 원격 서명자 구독 복원 {#divinevideo-divine-mobile}
 
@@ -172,11 +172,11 @@ Boris는 웹 링크를 저장하고 하이라이트와 북마크를 게시하는
 
 ### Pregonero, Mostro 주문을 Telegram 채널에 미러링 {#mostrop2p-pregonero}
 
-11월 30일 출시된 Pregonero 0.1.0은 공개된 Mostro P2P 주문을 Telegram 채널에 미러링합니다. relay에서 주문 event를 읽어 와 게시물마다 Mostro 웹 클라이언트 링크를 붙입니다. 주문이 수락되거나 취소되거나 만료되면 해당 게시물을 삭제합니다. 또 5분마다 relay 상태를 확인하는데, 모든 relay에 연결할 수 없을 때는 기존 게시물을 그대로 둡니다. 자세한 내용은 [v0.1.0 릴리스](https://github.com/MostroP2P/pregonero/releases/tag/v0.1.0)에 나와 있습니다.
+11월 30일 출시된 Pregonero 0.1.0은 공개된 Mostro P2P 주문을 Telegram 채널에 미러링합니다. relay에서 주문 event를 읽어 와 게시물마다 Mostro 웹 클라이언트 링크를 붙입니다. 주문이 수락되거나 취소되거나 만료되면 해당 게시물을 삭제합니다. 또 5분마다 relay 상태를 확인하는데, 어느 relay에도 연결할 수 없을 때는 기존 게시물을 그대로 둡니다. 자세한 내용은 [v0.1.0 릴리스](https://github.com/MostroP2P/pregonero/releases/tag/v0.1.0)에 나와 있습니다.
 
 ### Nmail Scheduler DVM, 예약 게시 서비스 공개 {#nogringo-scheduler-dvm}
 
-Nmail의 Scheduler DVM은 11월 28일 소스를 공개했고, 11월 30일에는 서명된 NIP-89 서비스 광고를 게시했습니다. tag가 붙은 릴리스는 아직 없습니다. 클라이언트가 이미 서명된 event를 미래 타임스탬프 및 대상 relay와 함께 암호화된 kind 5905 작업으로 보내면, 서비스가 게시를 대기열에 넣습니다. 그래서 클라이언트가 계속 온라인 상태일 필요가 없습니다. 고정된(pinned) README에는 kind 7000 상태 업데이트와 kind 5 취소 방식이 설명되어 있습니다. 예약 게시는 아직 테스트되지 않았습니다([고정된 Scheduler DVM README](https://github.com/nogringo/scheduler-dvm/blob/77a129c3b6f5c007766ad36f1fccd8d5ba3f6e85/README.md), [서명된 핸들러 광고](https://njump.me/ab4d2611ba350a49e81f550a6afc1340e1b30195d4b4611f552852d0ffc53131)).
+Nmail의 Scheduler DVM은 11월 28일 소스를 공개했고, 11월 30일에는 서명된 NIP-89 서비스 광고를 게시했습니다. tag가 붙은 릴리스는 아직 없습니다. 클라이언트가 이미 서명된 event와 미래 타임스탬프, 대상 relay를 암호화된 kind 5905 작업에 담아 보내면, 서비스가 게시를 대기열에 넣습니다. 그래서 클라이언트가 계속 온라인 상태일 필요가 없습니다. 고정된(pinned) README에는 kind 7000 상태 업데이트와 kind 5 취소 방식이 설명되어 있습니다. 예약 게시는 아직 테스트되지 않았습니다([고정된 Scheduler DVM README](https://github.com/nogringo/scheduler-dvm/blob/77a129c3b6f5c007766ad36f1fccd8d5ba3f6e85/README.md), [서명된 핸들러 광고](https://njump.me/ab4d2611ba350a49e81f550a6afc1340e1b30195d4b4611f552852d0ffc53131)).
 
 ### Plebeian Signer, 새로 작성한 브라우저 확장 프로그램 출시 {#plebeianapp-plebeian-signer-v3}
 
@@ -184,7 +184,7 @@ Nmail의 Scheduler DVM은 11월 28일 소스를 공개했고, 11월 30일에는 
 
 ### Payrelay, relay 사용량을 계량하고 회원이 팔로우하는 계정을 후원 {#giszmo-payrelay}
 
-[Payrelay](https://github.com/Giszmo/payrelay/blob/2e3978278fa94f06c6e10f8bb63ee954b2b754e4/README.md)는 11월 27일 소스가 공개된 Khatru 기반의 새 relay입니다. 유료 회원은 잔액을 충전하며, 충전할 때마다 그중 일부가 별도 풀에 적립됩니다. 이 풀은 회원이 팔로우하는 계정의 relay 사용량 일부를 충당합니다. 두 그룹 중 어디에도 속하지 않는 독자는 relay에 여유 용량이 있을 때 읽기만 할 수 있습니다. 이들은 짧은 답글로 유료 회원에게 제한적으로 연락할 수 있습니다. [12월 2일 소스 업데이트](https://github.com/Giszmo/payrelay/commit/2e3978278fa94f06c6e10f8bb63ee954b2b754e4)에서는 회원이 계속 게시하면서 늘어나는 저장 event 양을 바탕으로 충전 금액이 얼마나 오래 갈지 추정합니다.
+[Payrelay](https://github.com/Giszmo/payrelay/blob/2e3978278fa94f06c6e10f8bb63ee954b2b754e4/README.md)는 11월 27일 소스가 공개된 Khatru 기반의 새 relay입니다. 유료 회원은 잔액을 충전하며, 충전할 때마다 그중 일부가 별도 풀에 적립됩니다. 이 풀은 회원이 팔로우하는 계정의 relay 사용량 일부를 충당합니다. 두 그룹 중 어디에도 속하지 않는 독자는 relay에 여유 용량이 있을 때 읽을 수 있습니다. 이들은 짧은 답글로 유료 회원에게 제한적으로 연락할 수 있습니다. [12월 2일 소스 업데이트](https://github.com/Giszmo/payrelay/commit/2e3978278fa94f06c6e10f8bb63ee954b2b754e4)에서는 회원이 계속 게시하면서 늘어나는 저장 event 양을 바탕으로 충전 금액이 얼마나 오래 갈지 추정합니다.
 
 ### Nostr Business Card, 공개 프로필을 홈 화면 바로가기로 {#dmcarrington-nostr-business-card}
 
@@ -222,11 +222,11 @@ Golazo는 Mostro의 월간 통계를 공개된 개발 자금 목표와 비교해
 
 ### Marmot, 관리자 클라이언트에 자동 활성화 규칙 도입 {#marmot-device-auto-activation}
 
-11월 30일의 두 번째 병합은 모든 그룹 leaf가 지원을 알리면 관리자의 클라이언트가 account-device를 활성화하도록 규정합니다. 클라이언트는 무작위 시간 동안 기다린 뒤, 활성화하기 전에 자격을 다시 확인합니다. [자동 활성화 규칙](https://github.com/marmot-protocol/marmot/pull/528)
+11월 30일의 두 번째 병합은 모든 그룹 leaf가 지원을 알리면 관리자의 클라이언트가 account-devices를 활성화하도록 규정합니다. 클라이언트는 무작위 시간 동안 기다린 뒤, 활성화하기 전에 자격을 다시 확인합니다. [자동 활성화 규칙](https://github.com/marmot-protocol/marmot/pull/528)
 
 ### NIP-42, relay가 인증 챌린지를 보내는 시점을 명확히 함 {#nip-42-authentication-timing}
 
-12월 2일 [NIP-42 업데이트](https://github.com/nostr-protocol/nips/pull/2563)에 따르면 `auth_required: true`를 광고하는 relay는 연결 직후 곧바로 `AUTH` 챌린지를 보내야 합니다. 클라이언트는 요청이나 event를 보내기 전에 이 챌린지를 기다려야 합니다. 일부 요청이나 쓰기에만 [인증을 요구하는](/ko/topics/nip-42/) relay는 지금처럼 필요할 때 챌린지를 보낼 수 있습니다.
+12월 2일 [NIP-42 업데이트](https://github.com/nostr-protocol/nips/pull/2563)에 따르면 `auth_required: true`를 광고하는 relay는 연결 직후 곧바로 `AUTH` 챌린지를 보내야 합니다. NIP-42는 클라이언트가 요청이나 event를 보내기 전에 이 챌린지를 기다리도록 권장합니다. 일부 요청이나 쓰기에만 [인증을 요구하는](/ko/topics/nip-42/) relay는 지금처럼 필요할 때 챌린지를 보낼 수 있습니다.
 
 ### NIP-5A 제안, blob 검증 후 압축 허용 {#nip-5a-gateway-compression}
 
@@ -238,7 +238,7 @@ Golazo는 Mostro의 월간 통계를 공개된 개발 자금 목표와 비교해
 
 ### NIP-D5, BIP 353 결제 주소를 위한 DNSSEC 증명 제안 {#nip-d5-dnssec-proofs}
 
-제안된 NIP-D5는 DNSSEC 서명 레코드를 RFC 9102 데이터로 담는 kind 9364 event를 정의합니다. 이를 통해 브라우저 클라이언트를 포함한 수신 측은 저장된 체인으로 BIP 353 주소와 BOLT12 offer 사이의 과거 바인딩을 검증할 수 있게 됩니다. 다만 이 검증은 체인의 유효 기간 안에서만 성립합니다. 작성자는 제안의 [kind 9736 event](https://njump.me/nevent1qqstf5u0e2av5x4x0w40jqpuaxevjx2ztqvw9dncx4dwc4cqtsph8ugprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnvx0c5dd)와 [서명된 증명 event](https://njump.me/nevent1qqs9phk3dc7faqw8ulfrah40629c4aa0653wqnds5p6s7ua82n5628cprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnv3p7t5h)를 사용한 데모 zap을 공개했습니다. 두 Nostr 서명은 모두 검증되었지만 DNSSEC 증명과 결제 증명은 아직 테스트되지 않았습니다. [DNSSEC event 형식](https://github.com/nostr-protocol/nips/pull/2560)은 아직 열려 있는 상태입니다.
+제안된 NIP-D5는 DNSSEC 서명 레코드를 RFC 9102 데이터로 담는 kind 9364 event를 정의합니다. 이를 통해 브라우저 클라이언트를 포함한 수신 측은 저장된 체인으로 BIP 353 주소와 BOLT12 offer 사이의 과거 바인딩을 검증할 수 있게 됩니다. 다만 검증에는 저장된 체인의 유효 기간에 따른 제약이 있습니다. 작성자는 제안의 [kind 9736 event](https://njump.me/nevent1qqstf5u0e2av5x4x0w40jqpuaxevjx2ztqvw9dncx4dwc4cqtsph8ugprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnvx0c5dd)와 [서명된 증명 event](https://njump.me/nevent1qqs9phk3dc7faqw8ulfrah40629c4aa0653wqnds5p6s7ua82n5628cprpmhxue69uhkummnw3ezuumswfhhvmm0wd6zumnv3p7t5h)를 사용한 데모 zap을 공개했습니다. 두 Nostr 서명은 모두 검증되었지만 DNSSEC 증명과 결제 증명은 아직 테스트되지 않았습니다. [DNSSEC event 형식](https://github.com/nostr-protocol/nips/pull/2560)은 아직 열려 있는 상태입니다.
 
 ### NIP-5E, relay 측 SELECT 집계 제안 {#nip-5e-select}
 
@@ -260,7 +260,7 @@ Golazo는 Mostro의 월간 통계를 공개된 개발 자금 목표와 비교해
 
 Christopher David는 2022년 9월 공개 채팅방에 정해진 형식을 제공하려고 NIP-28을 추가했습니다. 이 선택적 초안에는 현재 '권장하지 않음(unrecommended)' 표시가 붙어 있으며, 구현자에게 NIP-29를 사용하도록 안내합니다. [NIP-28을 추가한 Christopher David의 커밋](https://github.com/nostr-protocol/nips/commit/3423a6dfbc36c2039bb32a32e34186af875f820a)
 
-`kind 40` event는 JSON 메타데이터로 채널을 생성합니다. 이 event의 ID는 채널 ID로도 쓰입니다. `kind 41`는 해당 메타데이터를 업데이트하며, 같은 키에서 발행되어야 합니다. `kind 42` 메시지는 `root`로 표시된 `e` tag로 `kind 40`를 가리킵니다. 답글에는 부모 메시지를 가리키는 `reply` `e` tag와 그 작성자를 가리키는 `p` tag가 추가됩니다. [NIP-28 event kind](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md)
+`kind 40` event는 JSON 메타데이터로 채널을 생성합니다. 이 event의 ID는 채널 ID로도 쓰입니다. `kind 41`는 해당 메타데이터를 업데이트하며, 같은 키로 발행하는 것이 권장됩니다. `kind 42` 메시지는 `root`로 표시된 `e` tag로 `kind 40`를 가리킵니다. 답글에는 부모 메시지를 가리키는 `reply` `e` tag와 그 작성자를 가리키는 `p` tag가 추가됩니다. [NIP-28 event kind](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md)
 
 `kind 42`와 `#e`에 넣은 채널 ID로 필터링하면 기록 조회 범위가 좁아집니다. relay 힌트는 어디를 찾아봐야 할지 알려 줍니다. root 참조가 잘못된 메시지는 어디에 속하는지 확실하게 판단할 수 없습니다. `kind 43`와 `kind 44`는 클라이언트 측에서 메시지를 숨기거나 사용자를 뮤트합니다. 이 event들은 브로드캐스트되면 공개되며, relay가 이를 강제로 적용해야 한다는 요구 사항은 없습니다. [NIP-28 relay 힌트와 모더레이션](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md)
 
@@ -289,7 +289,7 @@ Christopher David는 2022년 9월 공개 채팅방에 정해진 형식을 제공
 
 Hodlbod는 2024년 11월에 채팅 부분을 NIP-29에서 떼어 내 NIP-C7로 분리했습니다. 채팅 뷰는 `kind 9`를 가져와 메시지 스트림으로 사용합니다. `q` tag로 부모 메시지를 인용할 수 있으며, 이 tag에는 부모의 ID, 선택적인 relay 힌트, 부모 작성자의 키가 들어갑니다. [채팅을 NIP-C7로 분리한 커밋](https://github.com/nostr-protocol/nips/commit/1e47fd75572704b84cf484ce52394fc7ea7d4067)
 
-`q` tag에는 방 주소가 들어 있지 않고, 부모가 실제로 존재한다는 것도 증명하지 못합니다. 따라서 클라이언트는 가져온 부모를 하나하나 검증해야 하며, 참조가 잘못된 경우에는 이를 알 수 있는 대체 표시를 보여 줘야 합니다. NIP-29는 `h` tag와 그룹을 호스팅하는 relay, 그리고 그 relay의 그룹 정책을 통해 `kind 9`를 그룹에 배치합니다. NIP-C7만으로는 방 주소나 읽기 권한이 정해지지 않습니다. [NIP-29 relay 기반 그룹](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/29.md)
+`q` tag에는 방 주소가 들어 있지 않고, 부모가 실제로 존재한다는 것도 증명하지 못합니다. 따라서 클라이언트는 가져온 부모는 모두 검증하고, 참조가 잘못된 경우 명확한 대체 표시를 보여 주는 것이 좋습니다. NIP-29는 `h` tag와 그룹을 호스팅하는 relay, 그리고 그 relay의 그룹 정책을 통해 `kind 9`를 그룹에 배치합니다. NIP-C7만으로는 방 주소나 읽기 권한이 정해지지 않습니다. [NIP-29 relay 기반 그룹](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/29.md)
 
 11월 27일에 올라온 kind 9 답글은 Android에서 Anagram 알림이 어떻게 동작하는지 묻는 질문에 답한 것입니다. 이 답글의 `a` tag는 NIP-72 커뮤니티 정의(`34550:`)를 가리킵니다. 이는 `kind 9`에서 쓰이는 클라이언트 관례입니다. `q` tag는 `2f4dd904`로 시작하는 `kind 9` 부모를 가리키며, 이 tag에는 relay 힌트 `wss://relay.nostr.com/`와 부모 작성자의 키가 들어 있습니다. 답글과 부모 모두 nos.lol에서 복구해 검증했으며, 둘 다 공개 평문입니다. [NIP-72 모더레이션 커뮤니티](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/72.md)
 
@@ -318,7 +318,7 @@ Hodlbod는 2024년 11월에 채팅 부분을 NIP-29에서 떼어 내 NIP-C7로 �
 
 ### 함께 작동하는 방식 {#public-channels-and-chat-messages}
 
-두 방식을 모두 지원하는 클라이언트는 `kind 42`에서는 `root` `e` 마커를 읽고, `kind 9`에서는 `q` 인용을 읽습니다. kind나 tag를 수정하면 ID가 바뀌고 서명도 깨집니다. 그러므로 두 방식을 합친 뷰에서는 각 event를 서명된 원본 그대로, 출처 정보와 함께 보관해야 합니다. [고정 버전 NIP-28 명세](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md) 및 [고정 버전 NIP-C7 명세](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/C7.md)
+두 방식을 모두 지원하는 클라이언트는 `kind 42`에서는 `root` `e` 마커를 읽고, `kind 9`에서는 `q` 인용을 읽습니다. kind나 tag를 수정하면 ID가 바뀌고 서명도 깨집니다. 그러므로 두 방식을 합친 뷰에서는 각 event를 서명된 원본 그대로, 출처 정보와 함께 보관하는 것이 좋습니다. [고정 버전 NIP-28 명세](https://raw.githubusercontent.com/nostr-protocol/nips/bec0fc89e75645e77a06d145598246efca844457/28.md) 및 [고정 버전 NIP-C7 명세](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/C7.md)
 
 #### 구현
 

@@ -36,7 +36,7 @@ Das [stabile Quellcode-Release MDK 0.20.0](https://github.com/marmot-protocol/md
 
 ### Nostream 3.17 veröffentlicht eine optionale NIP-43-Mitgliederliste {#cameri-nostream}
 
-Nostream 3.17.0, veröffentlicht am 28. November, ergänzt eine optionale (Opt-in) [NIP-43](/de/topics/nip-43/)-Mitgliederliste. Das signierte `kind 13534`-Event wird nach Beitritten, Austritten und akzeptierten Vanish-Anfragen aktualisiert und umfasst bis zu 10,000 Einträge. Der [NIP-70](/de/topics/nip-70/)-Schutz-tag beschränkt das Einreichen, und Leser können die aufgeführten Schlüssel einsehen. Version 3.17.1 behält den Zulassungs- und Vanish-Status bei, wenn eine Rechnung zur Verlängerung erstellt wird. [Implementierung der Mitgliederliste](https://github.com/cameri/nostream/pull/1199), [Release 3.17.1](https://github.com/cameri/nostream/releases/tag/nostream%403.17.1)
+Nostream 3.17.0, veröffentlicht am 28. November, ergänzt eine optionale (Opt-in) [NIP-43](/de/topics/nip-43/)-Mitgliederliste. Das signierte `kind 13534`-Event wird nach Beitritten, Austritten und akzeptierten Vanish-Anfragen aktualisiert und umfasst bis zu 10.000 Einträge. Der [NIP-70](/de/topics/nip-70/)-Schutz-tag beschränkt das Einreichen, und Leser können die aufgeführten Schlüssel einsehen. Version 3.17.1 behält den Zulassungs- und Vanish-Status bei, wenn eine Rechnung zur Verlängerung erstellt wird. [Implementierung der Mitgliederliste](https://github.com/cameri/nostream/pull/1199), [Release 3.17.1](https://github.com/cameri/nostream/releases/tag/nostream%403.17.1)
 
 ### Amber 7.0.0-pre6 gruppiert Desktop-Freigaben nach App {#greenart7c3-amber}
 
@@ -88,7 +88,7 @@ Das TypeScript-Toolkit Applesauce hat am 30. November neue npm-Releases veröffe
 
 ### Pollerama ergänzt Schach mit signierten Ergebnissen {#formstr-hq-nostr-polls}
 
-Pollerama 2.5.0, veröffentlicht am 29. November, ergänzt Schach, das lokal oder über Nostr gespielt werden kann, mit signierten Ergebnissen und vom Client berechneten Elo-Wertungen. Ein Prüfer kann anhand eines einzigen signierten Ergebnisses das Brett nachspielen, um ein Schachmatt oder ein regelbasiertes Remis zu bestätigen; Aufgaben und vereinbarte Remis erfordern Signaturen beider Spieler. Private Einladungslinks können einen Schlüssel enthalten, der die Züge verschlüsselt, und das Veröffentlichen eines gewerteten Ergebnisses legt diesen Schlüssel offen, damit andere die Partie nachspielen können ([Release Pollerama v2.5.0](https://github.com/formstr-hq/nostr-polls/releases/tag/v2.5.0)).
+Pollerama 2.5.0, veröffentlicht am 29. November, ergänzt Schach, das lokal oder über Nostr gespielt werden kann, mit signierten Ergebnissen und vom Client berechneten Elo-Wertungen. Ein Prüfer kann anhand eines einzigen signierten Ergebnisses das Brett nachspielen, um ein Schachmatt oder ein regelbasiertes Remis zu bestätigen. Bei Aufgabe einer Partie und bei vereinbartem Remis sind die Signaturen beider Spieler erforderlich. Private Einladungslinks können einen Schlüssel enthalten, der die Züge verschlüsselt, und das Veröffentlichen eines gewerteten Ergebnisses legt diesen Schlüssel offen, damit andere die Partie nachspielen können ([Release Pollerama v2.5.0](https://github.com/formstr-hq/nostr-polls/releases/tag/v2.5.0)).
 
 ### Satori Android 1.4.0 prüft Zahlungen und begrenzt das automatische Laden von Medien {#letdown2491-satori-android}
 
@@ -118,7 +118,7 @@ Die KithMoot-Desktop-Releases vom 2. Dezember bieten Hilfe, wenn gespeicherte R�
 
 ### few.chat lässt Peers fehlende MLS-Gruppenänderungen erneut senden {#941design-few-chat}
 
-few.chat ist ein Marmot-Client für den Browser. Sein noch unveröffentlichter Quellcode vom 30. November ermöglicht es Peers, die ursprünglichen signierten MLS-Gruppenänderungen über ein gemeinsam konfiguriertes Relay zu senden, wenn sie im gewöhnlichen Relay-Verlauf fehlen. Der bereitstellende Peer hält bis zu fünf Übergänge vor und benötigt den Ausgangszustand des anfragenden Peers. Neue Gruppenprofile erfordern kompatible Clients, nach dem Beitritt zu einer Gruppe mit dem neuen Profil ist ein Downgrade unsicher, und bestehende Gruppen behalten ihre bisherigen Profile, wie im [Recovery-Commit](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2) und im [Projekt-Changelog](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md) festgehalten.
+few.chat ist ein Marmot-Client für den Browser. Der Quellcode vom 30. November, der noch in keinem Release enthalten ist, ermöglicht es Peers, die ursprünglichen signierten MLS-Gruppenänderungen über ein gemeinsam konfiguriertes Relay zu senden, wenn sie im gewöhnlichen Relay-Verlauf fehlen. Der bereitstellende Peer hält bis zu fünf Übergänge vor und benötigt den Ausgangszustand des anfragenden Peers. Neue Gruppenprofile erfordern kompatible Clients, nach dem Beitritt zu einer Gruppe mit dem neuen Profil ist ein Downgrade unsicher, und bestehende Gruppen behalten ihre bisherigen Profile, wie im [Recovery-Commit](https://github.com/941design/few.chat/commit/2952639623ece0ea057ff152a81da94edb4a0ab2) und im [Projekt-Changelog](https://github.com/941design/few.chat/blob/7cc6dbd2b0146cc26b3e9dc697c6431b94563907/CHANGELOG.md) festgehalten.
 
 ### BitPolito Hub ergänzt Marmot-Büro-Anwesenheit und Türklingel-Anfragen {#giancpl-bitpolito-app}
 
@@ -168,7 +168,7 @@ Boris ist eine macOS-App für Apple Silicon, mit der man Weblinks speichern sowi
 
 ### Noscat verwaltet ein privates Geräte-Mesh mit Marmot-Gruppen {#letdown2491-noscat}
 
-Noscat 0.8.0 und 0.8.1 erschienen am 29. November. Marmot-MLS-Gruppen koordinieren die Mitgliedschaft in einem privaten Geräte-Mesh, während der eigentliche Datenverkehr über separate FIPS- und QUIC-Pfade läuft. Version 0.8.0 kann ein Gerät wieder aufnehmen, das zu weit zurückgefallen ist oder einen Gruppen-Fork verloren hat. Über NIP-77 holt es auf kompatiblen Relays den Rückstand auf. Version 0.8.1 behebt Fehler bei den ersten über Relays vermittelten Verbindungen und setzt ein Update auf beiden Seiten voraus, laut dem [Release v0.8.0](https://github.com/Letdown2491/noscat/releases/tag/v0.8.0) und dem [Release v0.8.1](https://github.com/Letdown2491/noscat/releases/tag/v0.8.1).
+Noscat 0.8.0 und 0.8.1 erschienen am 29. November. Marmot-MLS-Gruppen koordinieren die Mitgliedschaft in einem privaten Geräte-Mesh, während der eigentliche Datenverkehr über separate FIPS- und QUIC-Pfade läuft. Version 0.8.0 kann ein Gerät wieder aufnehmen, das zu weit zurückgefallen ist oder einen Gruppen-Fork verloren hat. Über NIP-77 holt es auf kompatiblen Relays den Rückstand auf. Version 0.8.1 behebt Fehler bei den ersten weitergeleiteten Verbindungen und setzt ein Update auf beiden Seiten voraus, laut dem [Release v0.8.0](https://github.com/Letdown2491/noscat/releases/tag/v0.8.0) und dem [Release v0.8.1](https://github.com/Letdown2491/noscat/releases/tag/v0.8.1).
 
 ### Pregonero spiegelt Mostro-Orders in Telegram-Kanäle {#mostrop2p-pregonero}
 
@@ -291,7 +291,7 @@ Hodlbod hat den Chat im November 2024 aus NIP-29 herausgelöst und in NIP-C7 üb
 
 Ein `q`-Tag enthält keine Raumadresse und kann nicht belegen, dass die übergeordnete Nachricht existiert. Clients sollten daher jede abgerufene übergeordnete Nachricht validieren und bei fehlerhaften Referenzen einen klaren Fallback anzeigen. NIP-29 ordnet `kind 9` einer Gruppe zu, und zwar über ein `h`-Tag, das hostende Relay und dessen Gruppenrichtlinie. NIP-C7 allein legt weder eine Raumadresse noch Lesezugriff fest. [NIP-29: Relay-basierte Gruppen](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/29.md)
 
-Die kind-9-Antwort vom 27. November beantwortet eine Frage zu Anagram-Benachrichtigungen unter Android. Ihr `a`-Tag verweist auf eine NIP-72-Community-Definition (`34550:`), eine Client-Konvention für `kind 9`. Ihr `q`-Tag verweist auf ein übergeordnetes `kind 9`-Event, das mit `2f4dd904` beginnt. Es enthält den Relay-Hinweis `wss://relay.nostr.com/` und den Schlüssel des Autors des übergeordneten Events. Antwort und übergeordnetes Event wurden beide von nos.lol abgerufen und verifiziert, und beide sind öffentlicher Klartext. [NIP-72: moderierte Communities](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/72.md)
+Die kind-9-Antwort vom 27. November beantwortet eine Frage zu Anagram-Benachrichtigungen unter Android. Ihr `a`-Tag verweist auf eine NIP-72-Community-Definition (`34550:`), eine Client-Konvention für `kind 9`. Ihr `q`-Tag verweist auf ein übergeordnetes `kind 9`-Event, das mit `2f4dd904` beginnt. Das Tag enthält den Relay-Hinweis `wss://relay.nostr.com/` und den Schlüssel des Autors des übergeordneten Events. Antwort und übergeordnetes Event wurden beide von nos.lol abgerufen und verifiziert, und beide sind öffentlicher Klartext. [NIP-72: moderierte Communities](https://github.com/nostr-protocol/nips/blob/bec0fc89e75645e77a06d145598246efca844457/72.md)
 
 ```json
 {
