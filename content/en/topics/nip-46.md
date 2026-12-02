@@ -46,6 +46,8 @@ The `switch_relays` method exists so the signer can move the session to a differ
 - [swift-nostr 0.7.0](https://github.com/yysskk/swift-nostr/releases/tag/0.7.0) - remote signer API coverage
 
 **Mentioned in:**
+- [Newsletter #51: diVine restores signer subscriptions](/en/newsletters/2026-12-02-newsletter/#divinevideo-divine-mobile)
+- [Newsletter #51: White Noise remote signing](/en/newsletters/2026-12-02-newsletter/#marmot-protocol-mdk)
 - [Newsletter #50: Amber shares relay subscriptions](/en/newsletters/2026-11-25-newsletter/#greenart7c3-amber)
 - [Newsletter #50: zsp-nsd bridges a USB signer over localhost](/en/newsletters/2026-11-25-newsletter/#zsp-nsd)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#marmot-protocol-whitenoise)
@@ -76,6 +78,8 @@ The `switch_relays` method exists so the signer can move the session to a differ
 
 - [Newsletter #40: Keycast 2.0.0-rc.1 remote signer](/en/newsletters/2026-09-16-newsletter/#keycast-publishes-its-rebuilt-signer-release-candidate)
 - [Newsletter #42: Conduit remote signing](/en/newsletters/2026-09-30-newsletter/#conduit-advances-checkout-after-relay-acceptance)
+
+- [Newsletter #51: My Signet improves remote signer recovery](/en/newsletters/2026-12-02-newsletter/#forgesworn-signet-app)
 
 **See also:**
 - [NIP-55: Android Signer](/en/topics/nip-55/)

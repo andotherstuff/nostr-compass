@@ -40,8 +40,10 @@ That split lets users publish a visible list shell while hiding some entries. A 
 - **Kind 10000**: mute list for pubkeys, threads, hashtags, and muted words
 - **Kind 10003**: bookmarks for notes and addressable content
 - **Kind 10007**: preferred search relays
+- **Kind 10026**: subscriptions to shareable mute sets, alongside the personal mute list
 - **Kind 30002**: relay sets for named relay groups
 - **Kind 30006**: picture curation sets
+- **Kind 30029**: shareable mute sets for pubkeys, threads, hashtags and words
 - **Kind 39089**: starter packs for shareable follow bundles
 
 Recent spec changes moved hashtags out of generic bookmarks and into interest sets, and added kind `30006` for picture curation. Both changes reduce ambiguity in how clients interpret list contents.
@@ -56,6 +58,7 @@ A [September 2026 correction](https://github.com/nostr-protocol/nips/pull/2417) 
 - [Kind-collision renumbering PR #2417](https://github.com/nostr-protocol/nips/pull/2417)
 
 **Mentioned in:**
+- [Newsletter #51: Shareable mute sets](/en/newsletters/2026-12-02-newsletter/#nip-51-shareable-mute-sets)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#coracle-social-coracle)
 
 - [Newsletter #46 (2026-10-28): nip cd adds optional installed command lists](/en/newsletters/2026-10-28-newsletter/#nip-cd-adds-optional-installed-command-lists)
