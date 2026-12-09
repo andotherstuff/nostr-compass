@@ -45,10 +45,14 @@ NIP-66 does not create a single authoritative monitor. Multiple monitors can pub
 ---
 
 **Primary sources:**
+
 - [NIP-66 Specification](https://github.com/nostr-protocol/nips/blob/master/66.md) - Relay discovery and liveness monitoring standard
 - [PR #2240](https://github.com/nostr-protocol/nips/pull/2240) - Defensive measures and unhappy-path guidance
+- [Nostr.watch relay-monitoring napplet source merge](https://github.com/sandwichfarm/nostr-watch/pull/1000)
 
 **Mentioned in:**
+
+- [Newsletter #52: Nostr.watch](/en/newsletters/2026-12-09-newsletter/#sandwichfarm-nostr-watch)
 - [Newsletter #46: noStrudel napplet intents and synced app data](/en/newsletters/2026-10-28-newsletter/#nostrudel-napplet-intents-and-synced-app-data)
 - [Newsletter #45](/en/newsletters/2026-10-21-newsletter/#applesauce)
 - [Newsletter #44](/en/newsletters/2026-10-14-newsletter/#nostream)

@@ -29,8 +29,11 @@ Another practical issue is references. Users and apps may still hold the deleted
 
 **Primary sources:**
 - [NIP-09 Specification](https://github.com/nostr-protocol/nips/blob/master/09.md)
+- [Nosnya deletion handling](https://github.com/kojira/nosnya/commit/e9da55d31773801f07137a8bf7660e23754eeddd)
 
 **Mentioned in:**
+
+- [Newsletter #52: Nosra / Nosnya](/en/newsletters/2026-12-09-newsletter/#kojira-nosra)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#chiefmonkeyart-torii-hibiki)
 - [Newsletter #48: NIP-D9 deletion-resistant events](/en/newsletters/2026-11-11-newsletter/#nip-d9-proposes-events-that-resist-deletion)
 - [Newsletter #47: Buzz atomic deletion changes](/en/newsletters/2026-11-04-newsletter/#buzz)

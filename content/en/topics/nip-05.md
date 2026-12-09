@@ -59,6 +59,10 @@ Most major clients support NIP-05 verification:
 - [Cordn repository](https://github.com/Cordn-msg/cordn-web) - Android onboarding and NIP-05 profile links
 
 **Mentioned in:**
+- [Newsletter #52: Satori](/en/newsletters/2026-12-09-newsletter/#letdown2491-satori-android)
+- [Newsletter #52: CustID](/en/newsletters/2026-12-09-newsletter/#custid)
+- [Newsletter #52: Remedy](/en/newsletters/2026-12-09-newsletter/#derekross-remedy)
+- [Newsletter #52: lightning-identity-startos](/en/newsletters/2026-12-09-newsletter/#start9-community-lightning-identity-startos)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#zeusln-zeus)
 - [Newsletter #46: Emanator](/en/newsletters/2026-10-28-newsletter/#emanator)
 - [Newsletter #45](/en/newsletters/2026-10-21-newsletter/#zeus)

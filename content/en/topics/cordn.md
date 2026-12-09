@@ -28,6 +28,9 @@ The change is merged protocol text and does not correspond to a client release.
 
 **Mentioned in:**
 
+- [Newsletter #52: Cordn coordinator and ad-hoc CVM](/en/newsletters/2026-12-09-newsletter/#cordn-msg-cordn)
+- [Newsletter #52: Staircase](/en/newsletters/2026-12-09-newsletter/#opensauce-staircase)
+- [Newsletter #52: Hushroom](/en/newsletters/2026-12-09-newsletter/#hivetalk-hushroom)
 **See also:**
 - [MLS (Message Layer Security)](/en/topics/mls/)
 - [ContextVM](/en/topics/contextvm/)

@@ -32,14 +32,21 @@ NIP-55 keeps keys on-device, but it still depends on Android app boundaries and 
 
 For web apps on Android, NIP-55 is less ergonomic than NIP-46. Browser-based flows cannot receive direct background responses the way native Android apps can, so many implementations fall back to callback URLs, clipboard transfer, or manual paste.
 
+The [December 3 Unix socket signing proposal](https://github.com/nostr-protocol/nips/pull/2565) adopts a similar account-selection model for local desktop programs. Each request would identify its selected account, and the proposal defines ways to check a login and disconnect. This remains a separate open proposal.
+
 ---
 
 **Primary sources:**
+- [Unix socket signing proposal](https://github.com/nostr-protocol/nips/pull/2565)
 - [NIP-55 Specification](https://github.com/nostr-protocol/nips/blob/master/55.md)
 - [Hanami for Android](https://github.com/Letdown2491/hanami-android) - native signer bridge for authenticated Blossom sessions
 - [GitWorkshop July 27 release](https://primal.net/e/869e01f9a74d98f468a66f3b83865d198a82cc718c1db36324398b1b88a17c60) - Android signer login for repository collaboration
 
 **Mentioned in:**
+- [Newsletter #52: Amber](/en/newsletters/2026-12-09-newsletter/#greenart7c3-amber)
+- [Newsletter #52: Unchain](/en/newsletters/2026-12-09-newsletter/#lwb89dev-unchain)
+- [Newsletter #52: Kinko](/en/newsletters/2026-12-09-newsletter/#gitraijin-kinko)
+- [Newsletter #52: Unix Socket Signing Proposal Adds Accounts](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2565)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#greenart7c3-amber)
 - [Newsletter #48: Keep Android separates NIP-55 approvals](/en/newsletters/2026-11-11-newsletter/#keep-android)
 - [Newsletter #46: Amethyst](/en/newsletters/2026-10-28-newsletter/#amethyst)

@@ -59,3 +59,9 @@ In practice, users often need the same mint, or they need a swap or bridge betwe
 - [NIP-60: Cashu Wallet](/en/topics/nip-60/)
 - [NIP-87: Cashu Mint Recommendations](/en/topics/nip-87/)
 - [TollGate](/en/topics/tollgate/)
+
+## Mentioned in
+
+- [Newsletter #52: Hashtree](/en/newsletters/2026-12-09-newsletter/#mmalmi-hashtree)
+- [Newsletter #52: Linky](/en/newsletters/2026-12-09-newsletter/#linky-fit-linky)
+- [Newsletter #52: Mostro node, CLI and Bosstro](/en/newsletters/2026-12-09-newsletter/#mostrop2p-mostro)

@@ -35,8 +35,19 @@ The Rust implementation includes UDP transport and bloom-filter-based discovery.
 - [Design Documentation](https://github.com/jmcorgan/fips/blob/master/docs/design/fips-intro.md)
 - [fips2go 0.7.0 release](https://github.com/fr34aky/fips2go/releases/tag/v0.7.0)
 - [fips-pub-domains 0.2.1 release](https://github.com/fr34aky/fips-pub-domains/releases/tag/v0.2.1)
+- [FIPS Android initial source](https://github.com/Origami74/fips-android/commit/0be59fd6df0cbc74272df361a2aa3b806757ea7f)
+- [Vault Apple nearby FIPS source](https://github.com/btcforplebs/nostr-vault/commit/f5dbc6783b12ce5ab633c08e3eab098e129fc492)
 
 **Mentioned in:**
+
+- [Newsletter #52: Nostr Vault](/en/newsletters/2026-12-09-newsletter/#btcforplebs-nostr-vault)
+
+- [Newsletter #52: fips-android](/en/newsletters/2026-12-09-newsletter/#origami74-fips-android)
+- [Newsletter #52: fips2go](/en/newsletters/2026-12-09-newsletter/#fr34aky-fips2go)
+- [Newsletter #52: Haps](/en/newsletters/2026-12-09-newsletter/#mmalmi-haps)
+- [Newsletter #52: FIPS TypeScript and TCP libraries](/en/newsletters/2026-12-09-newsletter/#mmalmi-fips-tcp)
+- [Newsletter #52: nostr-vpn](/en/newsletters/2026-12-09-newsletter/#mmalmi-nostr-vpn)
+- [Newsletter #52: SkateSpots](/en/newsletters/2026-12-09-newsletter/#skatespots)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#mmalmi-hashtree)
 - [Newsletter #11: FIPS News](/en/newsletters/2026-02-25-newsletter/#fips-nostr-native-mesh-networking)
 - [Newsletter #12](/en/newsletters/2026-03-04-newsletter/)

@@ -56,15 +56,22 @@ Filters specify which events to retrieve, with fields including `ids`, `authors`
 
 ## Interop Notes
 
-Two details cause many implementation bugs. First, clients should treat relay responses as eventually consistent, not globally ordered, because different relays can return different subsets of history. Second, replaceable and addressable events mean "latest" is part of the protocol model, so clients need deterministic rules for picking the newest valid event when several relays disagree.
+Two details cause many implementation bugs. First, clients should expect different relays to return different subsets of history without a global ordering guarantee. Second, replaceable and addressable events mean "latest" is part of the protocol model, so clients need deterministic rules for picking the newest valid event when several relays disagree.
 
 ---
 
 **Primary sources:**
+- [Rotatable identity proposal](https://github.com/nostr-protocol/nips/pull/2566)
+- [Alternative binary protocol migration proposal](https://github.com/nostr-protocol/nips/pull/2567)
+- [Opt-in HTML note proposal](https://github.com/nostr-protocol/nips/pull/2570)
 - [NIP-01 Specification](https://github.com/nostr-protocol/nips/blob/master/01.md)
 - [Deterministic ordering commit](https://github.com/nostr-protocol/nips/commit/9c54549f1842245b842d8a66f3bade744da24189)
 
 **Mentioned in:**
+- [Newsletter #52: nostrwire](/en/newsletters/2026-12-09-newsletter/#darashi-nostrwire)
+- [Newsletter #52: Rotatable Identities Proposal Separates Root and Working Keys](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2566)
+- [Newsletter #52: Alternative Post-Quantum Proposal Uses a Migration Cutoff](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2567)
+- [Newsletter #52: Opt-In HTML for Rich Notes](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2570)
 - [Newsletter #51: GRAIN query limits](/en/newsletters/2026-12-02-newsletter/#0ceanslim-grain)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#nostr-protocol-nips-2540)
 - [Newsletter #48: relay back-off hints proposed](/en/newsletters/2026-11-11-newsletter/#nip-01-relays-can-tell-clients-how-long-to-back-off)

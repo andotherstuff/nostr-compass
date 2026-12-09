@@ -52,9 +52,26 @@ Message history uses separate drafts. [History keys and history deliveries](http
 
 [PR #480](https://github.com/marmot-protocol/marmot/pull/480) narrows compromise handling to the warning raised by a device's own-slot check. It removes the rejected-KeyPackage and anomaly event kind from earlier drafts and leaves compromise of the account signing key out of scope. The change also breaks the experimental roster encoding, so device groups built on earlier drafts must be recreated and cannot be upgraded in place.
 
+## Draft ciphersuite migration
+
+Five December 7 merges extend the Marmot specification drafts to support a provisional hybrid post-quantum MLS ciphersuite alongside the mandatory classical suite. The [multi-ciphersuite profile](https://github.com/marmot-protocol/marmot/pull/542) requires a new group's initial participants to support its selected suite. A draft [external ratchet-tree reference](https://github.com/marmot-protocol/marmot/pull/543) allows separately encrypted tree material when an invitation would exceed relay size limits and all invitees support the format.
+
+[Suite-specific KeyPackage slots](https://github.com/marmot-protocol/marmot/pull/544) let one logical device publish offers for both suites. The [device-group encoding and recovery-key revision](https://github.com/marmot-protocol/marmot/pull/545) accommodates larger hybrid-suite key and signature material while retaining the smaller classical encodings. [A ciphersuite upgrade draft](https://github.com/marmot-protocol/marmot/pull/546) moves existing ordinary chats into an MLS successor group with authenticated continuity. Device groups use reset and relinking. These are merged draft specifications; they establish neither a final IANA allocation nor released client interoperability.
+
+A separate [December 4 proposal](https://github.com/marmot-protocol/marmot/pull/541) would define a shared maximum lead for a device's own KeyPackage timestamp. It remains open.
+
 ---
 
+Three December 9 draft merges extend this work with [hybrid account-identity proofs](https://github.com/marmot-protocol/marmot/pull/554), [post-quantum Welcome envelopes](https://github.com/marmot-protocol/marmot/pull/553) within ordinary NIP-59 gift wrapping, and [push notification v2](https://github.com/marmot-protocol/marmot/pull/555) for hybrid group membership. These are specification changes; no corresponding client releases were established.
+
 **Primary sources:**
+
+- [Multi-ciphersuite draft](https://github.com/marmot-protocol/marmot/pull/542)
+- [External ratchet-tree reference draft](https://github.com/marmot-protocol/marmot/pull/543)
+- [Per-suite KeyPackage publication draft](https://github.com/marmot-protocol/marmot/pull/544)
+- [Device-group encoding and recovery-key draft](https://github.com/marmot-protocol/marmot/pull/545)
+- [Ordinary-chat ciphersuite transition draft](https://github.com/marmot-protocol/marmot/pull/546)
+- [Proposed KeyPackage clock lead](https://github.com/marmot-protocol/marmot/pull/541)
 - [Marmot Protocol Repository](https://github.com/marmot-protocol/marmot)
 - [MLS Protocol](https://messaginglayersecurity.rocks/)
 - [Marmot Development Kit (MDK)](https://github.com/marmot-protocol/mdk)
@@ -75,11 +92,33 @@ Message history uses separate drafts. [History keys and history deliveries](http
 - [Marmot PR #480](https://github.com/marmot-protocol/marmot/pull/480) - Compromise handling narrowed to the own-slot warning (draft)
 - [Marmot PR #483](https://github.com/marmot-protocol/marmot/pull/483) - History bundles with optional Blossom delivery (draft)
 - [Marmot PR #487](https://github.com/marmot-protocol/marmot/pull/487) - Writing backups (draft)
-
 - [Marmot invitation-generation and Welcome repair specification](https://github.com/marmot-protocol/marmot/pull/497)
 - [MDK heartbeat-based Welcome repair](https://github.com/marmot-protocol/mdk/pull/2936)
+- [Hybrid account-identity proofs](https://github.com/marmot-protocol/marmot/pull/554)
+- [Post-quantum Welcome envelopes](https://github.com/marmot-protocol/marmot/pull/553)
+- [Hybrid push notification v2](https://github.com/marmot-protocol/marmot/pull/555)
+- [Kannu Linux Marmot library](https://github.com/zululima/kannu/commit/c81ed99e11b26d45516535be43117b890eefbc5b)
 
 **Mentioned in:**
+
+- [Newsletter #52: Kannu](/en/newsletters/2026-12-09-newsletter/#zululima-kannu)
+
+- [Newsletter #52: Marmot Draft Updates Push Notifications for Hybrid Group Membership](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-555)
+
+- [Newsletter #52: Marmot Draft Defines Post-Quantum Welcome Envelopes](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-553)
+
+- [Newsletter #52: Marmot Draft Adds Hybrid Account-Identity Proofs](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-554)
+- [Newsletter #52: Marmot Protocol (mdk)](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-mdk)
+- [Newsletter #52: Marmot KMP](/en/newsletters/2026-12-09-newsletter/#vitorpamplona-marmot-kmp)
+- [Newsletter #52: Peoples.chat](/en/newsletters/2026-12-09-newsletter/#peoples-chat-client)
+- [Newsletter #52: Pacto](/en/newsletters/2026-12-09-newsletter/#covenant-gov-pacto-app)
+- [Newsletter #52: Hushroom](/en/newsletters/2026-12-09-newsletter/#hivetalk-hushroom)
+- [Newsletter #52: Marmot Draft Adds a Multi-Ciphersuite Profile](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-542)
+- [Newsletter #52: Marmot Draft Supports External Ratchet-Tree References](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-543)
+- [Newsletter #52: Marmot Draft Permits Per-Suite KeyPackage Publication](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-544)
+- [Newsletter #52: Marmot Draft Widens Device-Group Components and Adds Recovery Keys](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-545)
+- [Newsletter #52: Marmot Draft Specifies Ciphersuite Upgrades for Existing Chats](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-546)
+- [Newsletter #52: Marmot Draft Proposes a Defined KeyPackage Clock Lead](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-541)
 - [Newsletter #50: Marmot KMP tests app events against White Noise](/en/newsletters/2026-11-25-newsletter/#vitorpamplona-marmot-kmp)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#marmot-protocol-whitenoise)
 - [Newsletter #48: Marmot projects at bitcoin++ Seoul](/en/newsletters/2026-11-11-newsletter/#marmot-projects-at-bitcoin-seoul)

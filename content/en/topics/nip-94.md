@@ -59,6 +59,7 @@ NIP-94 works across storage backends. A file can be uploaded through [NIP-96: HT
 - [NIP-94 Specification](https://github.com/nostr-protocol/nips/blob/master/94.md)
 
 **Mentioned in:**
+- [Newsletter #52: Unchain](/en/newsletters/2026-12-09-newsletter/#lwb89dev-unchain)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#lapismd-nostr-relay)
 - [Newsletter #3: December Recap](/en/newsletters/2025-12-31-newsletter/#december-recap-five-years-of-nostr-decembers)
 - [Newsletter #14: NIP Deep Dive](/en/newsletters/2026-03-18-newsletter/#nip-deep-dive-nip-94-file-metadata)

@@ -46,13 +46,18 @@ Blossom servers use NIP-98 to authenticate file uploads and deletions, tying sto
 ---
 
 **Primary sources:**
+
 - [NIP-98 Specification](https://github.com/nostr-protocol/nips/blob/master/98.md) - HTTP Auth
 - [Hanami for Android](https://github.com/Letdown2491/hanami-android) - native kind 27235 session handshake
 - [Formstr Drive 0.0.2](https://github.com/formstr-hq/formstr-drive/releases/tag/v0.0.2) - authenticated file deletion
 - [swift-nostr 0.7.0](https://github.com/yysskk/swift-nostr/releases/tag/0.7.0) - Swift HTTP-authentication support
 - [Zap Cooking PR #599](https://github.com/zapcooking/frontend/pull/599) - scanner authentication bound to the request body
+- [rust-nostr HTTP DELETE support](https://github.com/nostrdevkit/nostr/pull/1535)
 
 **Mentioned in:**
+
+- [Newsletter #52: rust-nostr](/en/newsletters/2026-12-09-newsletter/#rust-nostr-nostr)
+- [Newsletter #52: Remedy](/en/newsletters/2026-12-09-newsletter/#derekross-remedy)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#humansinstitute-ambulando-android)
 - [Newsletter #47: Buzz agent credential routes](/en/newsletters/2026-11-04-newsletter/#buzz-defines-owner-authorized-agent-credential-routes)
 - [Newsletter #46: Nostr WoT Extension](/en/newsletters/2026-10-28-newsletter/#nostr-wot-extension)

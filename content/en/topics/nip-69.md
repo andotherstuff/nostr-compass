@@ -104,6 +104,7 @@ The order proposal that became NIP-69 was added as `xx.md` on 2024-06-27 in comm
 - [lnp2pBot events.ts at 6d91a79](https://github.com/lnp2pBot/bot/blob/6d91a794d03da0789f88331c28039e95724c3fc9/bot/modules/nostr/events.ts#L11)
 
 **Mentioned in:**
+- [Newsletter #52: Robosats](/en/newsletters/2026-12-09-newsletter/#robosats-robosats)
 - [Newsletter #1: NIP Updates](/en/newsletters/2025-12-17-newsletter/#nip-updates)
 - [Newsletter #1: Releases](/en/newsletters/2025-12-17-newsletter/#releases)
 - [Newsletter #2: News](/en/newsletters/2025-12-24-newsletter/#news)

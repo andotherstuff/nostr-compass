@@ -43,6 +43,7 @@ Docker Compose deployment mounts `master.key` into API and signer containers, ru
 - [AUDIT.md](https://github.com/marmot-protocol/keycast/blob/master/AUDIT.md) - May 2026 security audit results
 
 **Mentioned in:**
+- [Newsletter #52: diVine](/en/newsletters/2026-12-09-newsletter/#divinevideo-divine-mobile)
 - [Newsletter #23: Keycast Security Audit Complete](/en/newsletters/2026-05-21-newsletter/#keycast-security-audit-complete)
 
 **See also:**

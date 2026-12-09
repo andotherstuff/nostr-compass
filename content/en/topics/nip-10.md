@@ -72,6 +72,7 @@ Sort results by `created_at` and use `reply` markers to build the tree structure
 - [NIP-10 Specification](https://github.com/nostr-protocol/nips/blob/master/10.md)
 
 **Mentioned in:**
+- [Newsletter #52: NIP-35: torrent index entries that contain no torrent files](/en/newsletters/2026-12-09-newsletter/#nip-35)
 - [Newsletter #51: Sidecar replies from browser tabs](/en/newsletters/2026-12-02-newsletter/#dmnyc-sidecar)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#soapbox-pub-ditto)
 
