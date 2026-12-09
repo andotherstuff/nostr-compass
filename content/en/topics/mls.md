@@ -70,3 +70,14 @@ That is why Nostr projects such as Marmot add extra rules on top of MLS. The cry
 - [MIP-05: Privacy-Preserving Push Notifications](/en/topics/mip-05/)
 - [NIP-17: Private Direct Messages](/en/topics/nip-17/)
 - [NIP-44: Encrypted Payloads](/en/topics/nip-44/)
+
+## Mentioned in
+
+- [Newsletter #52: Marmot Protocol (mdk)](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-mdk)
+- [Newsletter #52: Cordn coordinator and ad-hoc CVM](/en/newsletters/2026-12-09-newsletter/#cordn-msg-cordn)
+- [Newsletter #52: mls-kmp](/en/newsletters/2026-12-09-newsletter/#vitorpamplona-mls-kmp)
+- [Newsletter #52: Quartz](/en/newsletters/2026-12-09-newsletter/#vitorpamplona-quartz)
+- [Newsletter #52: Hushroom](/en/newsletters/2026-12-09-newsletter/#hivetalk-hushroom)
+- [Newsletter #52: Marmot Draft Adds a Multi-Ciphersuite Profile](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-542)
+- [Newsletter #52: Marmot Draft Supports External Ratchet-Tree References](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-543)
+- [Newsletter #52: Marmot Draft Specifies Ciphersuite Upgrades for Existing Chats](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-546)

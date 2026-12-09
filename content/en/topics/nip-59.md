@@ -41,10 +41,14 @@ Relays may choose not to store wrapped events for long because they are not publ
 ---
 
 **Primary sources:**
+
 - [NIP-59 Specification](https://github.com/nostr-protocol/nips/blob/master/59.md)
 - [PR #2399](https://github.com/nostr-protocol/nips/pull/2399) - proposal to reject standalone seals
+- [Post-quantum Welcome envelopes](https://github.com/marmot-protocol/marmot/pull/553)
 
 **Mentioned in:**
+
+- [Newsletter #52: Marmot Draft Defines Post-Quantum Welcome Envelopes](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-553)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#formstr-hq-nail)
 - [Newsletter #47: Post-quantum signature and gift-wrap limits](/en/newsletters/2026-11-04-newsletter/#post-quantum-event-signatures-gain-exact-validation-rules)
 - [Newsletter #46: October 2025: Collaboration Updates and Private-Message Metadata](/en/newsletters/2026-10-28-newsletter/#october-2025-collaboration-updates-and-private-message-metadata)

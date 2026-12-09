@@ -60,6 +60,7 @@ Another useful distinction is scope. NIP-22 can anchor discussion to non-note re
 - [NIP-22 Specification](https://github.com/nostr-protocol/nips/blob/master/22.md)
 
 **Mentioned in:**
+- [Newsletter #52: NoorNote](/en/newsletters/2026-12-09-newsletter/#77elements-noornote)
 - [Newsletter #50: MDK counts thread comments as chat activity](/en/newsletters/2026-11-25-newsletter/#marmot-protocol-mdk)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#marmot-protocol-mdk)
 - [Newsletter #47: Comment root and parent identifiers](/en/newsletters/2026-11-04-newsletter/#what-a-shared-identifier-does-not-prove)

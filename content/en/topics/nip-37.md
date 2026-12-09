@@ -53,6 +53,7 @@ At commit [`9395544`](https://github.com/damus-io/notedeck/blob/93955445ae185392
 - [NIP-37 specification](https://github.com/nostr-protocol/nips/blob/master/37.md)
 
 ## Mentioned in
+- [Newsletter #52: NIP-35: torrent index entries that contain no torrent files](/en/newsletters/2026-12-09-newsletter/#nip-35)
 - [Newsletter #51: Satori drafts](/en/newsletters/2026-12-02-newsletter/#letdown2491-satori-desktop)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#dmnyc-sidecar)
 

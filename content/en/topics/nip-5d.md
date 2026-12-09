@@ -18,6 +18,12 @@ On a second hello, a message arriving through the window, a new load, or a port 
 
 The revision makes bootstrap privacy a conformance requirement because the browser does not guarantee it. A browser permits a reachable port to be transferred across origins, and a port can outlive the document that held it, so the bootstrap must keep the retained port unreachable from napplet code. Data already released to a napplet can still leave through a navigation URL and cannot be recalled, and the draft does not claim that a Content Security Policy blocks every exfiltration path. The existing manifest, blob hash, and source immutability mechanics are unchanged.
 
+## Intercommunication and rendezvous
+
+The December 6 [NAP-INC draft revision](https://github.com/napplet/naps/pull/162) specifies that hitting a channel resource limit closes the channel with a stated reason. It requires the delivered value to equal the sent value under the projection's value model. The web projection's value model remains unresolved.
+
+The separate [NAP-RENDEZVOUS proposal](https://github.com/napplet/naps/pull/163) would let applets in independent shells establish live sessions under shell-controlled consent and network policy. Local intercommunication stays with NAP-INC. Rendezvous is an open draft.
+
 ## Use Cases
 
 - **Interactive Nostr apps**: Build apps that read and write Nostr events without requiring users to paste their nsec
@@ -31,11 +37,26 @@ The revision makes bootstrap privacy a conformance requirement because the brows
 ---
 
 **Primary sources:**
+
+- [NAP-INC channel limits and payload semantics](https://github.com/napplet/naps/pull/162)
+- [NAP-RENDEZVOUS live-session proposal](https://github.com/napplet/naps/pull/163)
 - [NIP-5D PR #2303](https://github.com/nostr-protocol/nips/pull/2303) - Nostr Web Applets proposal
 - [NIP-5D November 1 revision](https://github.com/nostr-protocol/nips/commit/c041f84667c1781c3c1d5bfbd970943131b38cc9) - Napplet identity bound to a private document port
 - [Myco v0.7.0](https://github.com/Origami74/myco/releases/tag/v0.7.0) - Sandboxed napplet runtime and permission model
+- [Nostr.watch relay-monitoring napplet source merge](https://github.com/sandwichfarm/nostr-watch/pull/1000)
+- [KV Inspector napplet](https://github.com/hzrd149/cvm-kv/commit/e82836e19959316d3623ce2ca82fbb98e3203a1e)
 
 **Mentioned in:**
+
+- [Newsletter #52: cvm-kv](/en/newsletters/2026-12-09-newsletter/#hzrd149-cvm-kv)
+
+- [Newsletter #52: Nostr.watch](/en/newsletters/2026-12-09-newsletter/#sandwichfarm-nostr-watch)
+- [Newsletter #52: Applesauce](/en/newsletters/2026-12-09-newsletter/#hzrd149-applesauce)
+- [Newsletter #52: Napplets web packages and Kehto](/en/newsletters/2026-12-09-newsletter/#napplet-web)
+- [Newsletter #52: Nostr Event Explainer](/en/newsletters/2026-12-09-newsletter/#nostr-event-explainer)
+- [Newsletter #52: napplets.bignot.es](/en/newsletters/2026-12-09-newsletter/#sandwichfarm-napplets-bignot-es)
+- [Newsletter #52: Napplet Intercommunication Draft Makes Channel Limits Explicit](/en/newsletters/2026-12-09-newsletter/#napplet-naps-162)
+- [Newsletter #52: Napplet Rendezvous Draft Proposes Cross-Shell Live Sessions](/en/newsletters/2026-12-09-newsletter/#napplet-naps-163)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#soytec-napplet-soy)
 - [Newsletter #46 (2026-10-28): amethyst](/en/newsletters/2026-10-28-newsletter/#amethyst)
 - [Newsletter 45](/en/newsletters/2026-10-21-newsletter/#kehto---web-runtime)

@@ -20,6 +20,7 @@ The proposal remains open, and its event numbers are provisional.
 - [NIP-AC PR #2461](https://github.com/nostr-protocol/nips/pull/2461) - Current open WebRTC-signaling proposal
 
 **Mentioned in:**
+- [Newsletter #52: sip2nostr](/en/newsletters/2026-12-09-newsletter/#mkettn-sip2nostr)
 - [Newsletter #39: Nostr Implementation Possibilities](/en/newsletters/2026-09-09-newsletter/#nostr-implementation-possibilities)
 - [Nostr Compass #17 (2026-04-08)](/en/newsletters/2026-04-08-newsletter/)
 

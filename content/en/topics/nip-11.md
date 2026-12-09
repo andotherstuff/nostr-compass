@@ -26,9 +26,9 @@ Clients fetch relay information by making an HTTP GET request to the relay's Web
 
 NIP-11 is self-reported metadata. It tells you what a relay says about itself, not what it has proven in live traffic. That is still useful for discovery and UX, but clients should not treat `supported_nips` as ground truth without testing behavior.
 
-This distinction matters for relay selection. A relay may advertise NIP-50 search, authentication requirements, or a large message limit, but the real answer only appears once a client actually connects and exercises those code paths.
+A client selecting relays must test advertised behavior. A relay can claim NIP-50 search support and advertise a message limit even if live requests behave differently.
 
-## Why It Matters
+## Relay discovery
 
 - Clients can check if a relay supports required features before connecting
 - Discovery services can index relay capabilities
@@ -40,6 +40,8 @@ The specification has been trimmed over time. Older optional fields such as `sof
 
 [PR #2318](https://github.com/nostr-protocol/nips/pull/2318) proposes adding an optional `access_control` object to the relay information document, listing the relay's gating mode (open, invite, payment, allowlist) and any endpoint a client can use to request access. The field is advisory only, intended to let clients and directories filter gated relays out of public-discovery lists and show users upfront why a relay refuses writes.
 
+The [December 6 STUN proposal](https://github.com/nostr-protocol/nips/pull/2572) would let relay information documents advertise STUN services for WebRTC connection setup. A listed endpoint is a discovery hint; it does not establish connectivity. The proposal remains open.
+
 ## Implementations
 
 - [nostream PR #557](https://github.com/Cameri/nostream/pull/557) brings nostream to complete NIP-11 relay info parity.
@@ -47,6 +49,7 @@ The specification has been trimmed over time. Older optional fields such as `sof
 ---
 
 **Primary sources:**
+- [Proposed STUN advertisement](https://github.com/nostr-protocol/nips/pull/2572)
 - [NIP-11 Specification](https://github.com/nostr-protocol/nips/blob/master/11.md)
 - [PR #1764](https://github.com/nostr-protocol/nips/pull/1764) - relay identity field update
 - [PR #1946](https://github.com/nostr-protocol/nips/pull/1946) - cleanup of rarely used fields
@@ -55,6 +58,8 @@ The specification has been trimmed over time. Older optional fields such as `sof
 - [nostream PR #557](https://github.com/Cameri/nostream/pull/557) - Complete NIP-11 relay info parity
 
 **Mentioned in:**
+- [Newsletter #52: SkateSpots](/en/newsletters/2026-12-09-newsletter/#skatespots)
+- [Newsletter #52: Relay Information Documents Could Advertise STUN Services](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2572)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#rnostr-rnostr)
 - [Newsletter #47: nostream](/en/newsletters/2026-11-04-newsletter/#nostream)
 - [Newsletter #46: strfry hardening and NIP-11 proposals](/en/newsletters/2026-10-28-newsletter/#strfry-hardening-and-nip-11-proposals)

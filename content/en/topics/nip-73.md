@@ -74,12 +74,16 @@ Amethyst's [DisplayExternalId.kt at commit 553f761](https://github.com/vitorpamp
 ---
 
 **Primary sources:**
+
 - [NIP-73 Specification](https://github.com/nostr-protocol/nips/blob/master/73.md)
 - [PR #2205](https://github.com/nostr-protocol/nips/pull/2205) - Adds ISO 3166 country and subdivision codes
 - [rust-nostr nip73.rs at commit 4c8099a](https://github.com/rust-nostr/nostr/blob/4c8099aef646dca13a5c402f4d0d77cd792a8390/nostr/src/nips/nip73.rs)
 - [Amethyst DisplayExternalId.kt at commit 553f761](https://github.com/vitorpamplona/amethyst/blob/553f761f22c15e946730d3e76be9487519ebab64/commonsUI/src/commonMain/kotlin/com/vitorpamplona/amethyst/commons/ui/note/nip22Comments/DisplayExternalId.kt)
+- [rust-nostr ISO 3166 identifiers](https://github.com/nostrdevkit/nostr/pull/1536)
 
 **Mentioned in:**
+
+- [Newsletter #52: rust-nostr](/en/newsletters/2026-12-09-newsletter/#rust-nostr-nostr)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#nostr-protocol-nips-2224)
 - [Newsletter #47: NIP Deep Dive](/en/newsletters/2026-11-04-newsletter/#nip-deep-dive-nip-31-and-nip-73)
 - [Newsletter #45](/en/newsletters/2026-10-21-newsletter/#feather)

@@ -43,8 +43,16 @@ In February and March 2026, the project moved from implementation toward standar
 - [Relatr](https://github.com/ContextVM/relatr)
 - [NIP PR #2245: Ephemeral Gift Wrap](https://github.com/nostr-protocol/nips/pull/2245)
 - [NIP PR #2246: MCP JSON-RPC over Nostr](https://github.com/nostr-protocol/nips/pull/2246)
+- [ContextVM KV server initial source](https://github.com/hzrd149/cvm-kv/commit/4e5e0e0977d50bde3f9034577b423bf8b81d8909)
 
 **Mentioned in:**
+
+- [Newsletter #52: cvm-kv](/en/newsletters/2026-12-09-newsletter/#hzrd149-cvm-kv)
+- [Newsletter #52: myco](/en/newsletters/2026-12-09-newsletter/#origami74-myco)
+- [Newsletter #52: Cordn coordinator and ad-hoc CVM](/en/newsletters/2026-12-09-newsletter/#cordn-msg-cordn)
+- [Newsletter #52: ContextVM SDK](/en/newsletters/2026-12-09-newsletter/#contextvm-ts-sdk)
+- [Newsletter #52: Deadhop client-go](/en/newsletters/2026-12-09-newsletter/#deadhop-client-go)
+- [Newsletter #52: print-portal](/en/newsletters/2026-12-09-newsletter/#hzrd149-print-portal)
 - [Newsletter #43](/en/newsletters/2026-10-07-newsletter/#in-development)
 - [Newsletter #11: ContextVM News](/en/newsletters/2026-02-25-newsletter/#contextvm-mcp-over-nostr)
 - [Newsletter #12](/en/newsletters/2026-03-04-newsletter/)

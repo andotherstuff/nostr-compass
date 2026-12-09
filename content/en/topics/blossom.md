@@ -42,8 +42,21 @@ That split lets clients implement the minimum needed for basic interoperability,
 - [Hanami for Android](https://github.com/Letdown2491/hanami-android) - NIP-55 signer bridge and NIP-98 Blossom sessions
 - [Formstr Drive 0.0.2](https://github.com/formstr-hq/formstr-drive/releases/tag/v0.0.2) - chunked Blossom storage and authenticated deletion
 - [Code Call 0.2.66](https://github.com/tidley/nostr-codex-phone/releases/tag/v0.2.66) - encrypted Blossom attachments for remote work sessions
+- [flower-cache inventory snapshots](https://github.com/hzrd149/flower-cache/commit/f4045baf6d5dac0a9627c6718bc0871403b640b0)
+- [Nosnya photo posting](https://github.com/kojira/nosnya/commit/bd92d73fb474e3fda29003e5fc41780c6652953b)
 
 **Mentioned in:**
+
+- [Newsletter #52: Nosra / Nosnya](/en/newsletters/2026-12-09-newsletter/#kojira-nosra)
+
+- [Newsletter #52: flower-cache](/en/newsletters/2026-12-09-newsletter/#hzrd149-flower-cache)
+- [Newsletter #52: Citrine](/en/newsletters/2026-12-09-newsletter/#greenart7c3-citrine)
+- [Newsletter #52: Hashtree](/en/newsletters/2026-12-09-newsletter/#mmalmi-hashtree)
+- [Newsletter #52: Pages by Form](/en/newsletters/2026-12-09-newsletter/#formstr-hq-nostr-docs)
+- [Newsletter #52: Postilla](/en/newsletters/2026-12-09-newsletter/#isolabellart-postilla-android)
+- [Newsletter #52: T-Post](/en/newsletters/2026-12-09-newsletter/#toddsmith456-t-post)
+- [Newsletter #52: SkateSpots](/en/newsletters/2026-12-09-newsletter/#skatespots)
+- [Newsletter #52: Unchain](/en/newsletters/2026-12-09-newsletter/#lwb89dev-unchain)
 - [Newsletter #51: Bitchat uses compatible upload servers](/en/newsletters/2026-12-02-newsletter/#permissionlesstech-bitchat)
 - [Newsletter #51: Fire Wisp uploads](/en/newsletters/2026-12-02-newsletter/#mptfire-wisp)
 - [Newsletter #50: Blossom upload and mirroring methods](/en/newsletters/2026-11-25-newsletter/#hzrd149-blossom-100)

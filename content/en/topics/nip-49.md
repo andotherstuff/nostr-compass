@@ -56,6 +56,8 @@ The format also carries a one-byte flag describing whether the key has ever been
 - [Formstr PR #434](https://github.com/formstr-hq/nostr-forms/pull/434) - Client-side signup flow using NIP-49
 
 **Mentioned in:**
+- [Newsletter #52: Postilla](/en/newsletters/2026-12-09-newsletter/#isolabellart-postilla-android)
+- [Newsletter #52: Kinko](/en/newsletters/2026-12-09-newsletter/#gitraijin-kinko)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#zapcooking-frontend)
 
 - [Newsletter #46 (2026-10-28): ndk](/en/newsletters/2026-10-28-newsletter/#ndk)

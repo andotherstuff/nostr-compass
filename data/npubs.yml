@@ -21,6 +21,485 @@ no_dm:
 # These remain visible to validation and workflow reporting, but never become
 # mentions or outreach recipients.
 unresolved:
+  Kannu:
+    checked_at: "2026-12-09"
+    reason: Initial source and commit authorship identify the messenger, but no verified signed project or maintainer contact was obtained.
+    sources:
+    - https://github.com/zululima/kannu
+    - https://github.com/zululima
+    - https://github.com/zululima/kannu/commit/c81ed99e11b26d45516535be43117b890eefbc5b
+    - https://npub.world/
+  Scruple Talk:
+    checked_at: "2026-12-09"
+    reason: Primary repository, author and service domain were checked; no verified signed contact or NIP-05 binding was obtained.
+    sources:
+    - https://github.com/scruple-money/scruple-talk
+    - https://github.com/barrydeen
+    - https://scruple.money
+    - https://npub.world/
+  Nostr Tipbot:
+    checked_at: "2026-12-09"
+    reason: Repository and commit author identify the implementation; no distinct signed maintainer or project contact was verified. Do not inherit the organization key.
+    sources:
+    - https://github.com/lnbits/nostr-tipbot
+    - https://github.com/motorina0
+    - https://npub.world/
+  Nostra:
+    checked_at: "2026-12-09"
+    reason: The repository identifies the F# Nostr implementation but does not establish a signed project or maintainer contact. Signed-profile searches produced no verified match.
+    sources:
+    - https://github.com/lontivero/Nostra
+    - https://github.com/lontivero/Nostra/blob/master/README.md
+    - https://github.com/lontivero
+    - https://npub.world/
+  noble-ciphers:
+    checked_at: "2026-12-09"
+    reason: The repository and author site identify the cryptography library, but no verified signed Nostr identity was obtained. Omit outreach pending direct proof.
+    sources:
+    - https://github.com/paulmillr/noble-ciphers
+    - https://paulmillr.com/
+    - https://npub.world/
+  Bucket:
+    checked_at: "2026-12-09"
+    reason: Exact project repository and signed-profile search did not establish a distinct project or maintainer contact key. Same-organization identities are not inherited. Omit outreach pending direct evidence.
+    sources:
+    - https://github.com/coracle-social/bucket
+    - https://github.com/coracle-social/bucket/blob/bf5b08d8fdab14fe07782391feb16db5f28da05b/README.md
+    - https://search.nos.today
+  233chat:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/gg0st-233/233chat
+    - https://github.com/gg0st-233
+    - https://search.nos.today
+  AnonChat:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/nothingmantr/anonchat
+    - https://github.com/NothingManTR
+    - https://github.com/NothingManTR/AnonChat/blob/main/README.md
+    - https://nothingmantr.github.io/AnonChat/
+    - https://search.nos.today
+  blessings:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/barrydeen/blessings
+    - https://github.com/barrydeen
+    - https://github.com/barrydeen/blessings/blob/main/README.md
+    - https://search.nos.today
+  chain.cat:
+    checked_at: '2026-12-08'
+    reason: Primary site NIP-05 candidate returned but relay kind-0 profile could not be obtained; do not infer contact
+      identity.
+    sources:
+    - https://github.com/leog/chain.cat
+    - https://github.com/leog
+    - https://github.com/leog/chain.cat/blob/main/README.md
+    - https://chain.cat
+  dripper:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/3kz2501/dripper
+    - https://github.com/3kz2501
+    - https://github.com/3kz2501/dripper/blob/main/README.md
+    - https://search.nos.today
+  gitly:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/david-jpg123/gitly
+    - https://github.com/David-jpg123
+    - https://github.com/David-jpg123/gitly/blob/main/README.md
+    - https://search.nos.today
+  gruuv:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/hardran3/gruuv
+    - https://github.com/hardran3
+    - https://github.com/hardran3/gruuv/blob/main/README.md
+    - https://search.nos.today
+  Imemory:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/joejoh4s/imemory
+    - https://github.com/joejoh4s
+    - https://github.com/joejoh4s/Imemory/blob/main/README.md
+    - https://search.nos.today
+  kchat:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/marleys439/kchat
+    - https://github.com/MarleyS439
+    - https://github.com/MarleyS439/kchat/blob/main/README.md
+    - https://marleys439.github.io/kchat/
+    - https://search.nos.today
+  Omens / Omens Watch:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/danielasaboro/kiroween
+    - https://github.com/danielAsaboro
+    - https://github.com/danielAsaboro/kiroween/blob/main/README.md
+    - https://danielasaboro.github.io/kiroween/
+    - https://search.nos.today
+  Lab_show:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/husseinalemara/lab_show
+    - https://github.com/HusseinALEmara
+    - https://github.com/HusseinALEmara/Lab_show/blob/main/README.md
+    - https://github.com/HusseinALEmara/Lab_show/releases/latest
+    - https://search.nos.today
+  LetsAssist:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/gezza-dev/letsassist
+    - https://github.com/gezza-dev
+    - https://github.com/gezza-dev/LetsAssist/blob/main/README.md
+    - https://search.nos.today
+  lightning-identity-startos:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/start9-community/lightning-identity-startos
+    - https://github.com/Start9-Community
+    - https://github.com/Start9-Community/lightning-identity-startos/blob/master/README.md
+    - https://search.nos.today
+  nostr-radio-kit:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/smartalb/nostr-radio-kit
+    - https://github.com/SmartALB
+    - https://github.com/SmartALB/nostr-radio-kit/blob/main/README.md
+    - https://search.nos.today
+  nwc-check:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/ajaysehwal/nwc-check
+    - https://github.com/ajaysehwal
+    - https://github.com/ajaysehwal/nwc-check/blob/main/README.md
+    - https://search.nos.today
+  open-invite:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/jacksondean17/open-invite
+    - https://github.com/jacksondean17
+    - https://github.com/jacksondean17/open-invite/blob/main/README.md
+    - https://jacksondean.space/open-invite/
+    - https://search.nos.today
+  openfrost:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/open-frost/openfrost
+    - https://github.com/Open-FROST
+    - https://github.com/Open-FROST/openfrost/blob/main/README.md
+    - https://search.nos.today
+  our-nostr-chat:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/fernandodeoliveiramd/our-nostr-chat
+    - https://github.com/fernandodeoliveiramd
+    - https://github.com/fernandodeoliveiramd/our-nostr-chat/blob/main/README.md
+    - https://search.nos.today
+  phantombot:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/phantomyard/phantombot
+    - https://github.com/phantomyard
+    - https://github.com/phantomyard/phantombot/blob/main/README.md
+    - https://phantombot.bot/
+    - https://search.nos.today
+  Plexus:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/fixbt703-arch/plexus
+    - https://github.com/fixbt703-arch
+    - https://github.com/fixbt703-arch/Plexus/blob/main/README.md
+    - https://github.com/fixbt703-arch/Plexus/releases
+    - https://search.nos.today
+  pocket:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/bitoslabs/pocket
+    - https://github.com/bitoslabs
+    - https://github.com/bitoslabs/pocket/blob/main/README.md
+    - https://pocket.bitos.space
+    - https://search.nos.today
+  quiet-evidence-garden:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/bryanmatthewsimonson/quiet-evidence-garden
+    - https://github.com/bryanmatthewsimonson
+    - https://github.com/bryanmatthewsimonson/quiet-evidence-garden/blob/main/README.md
+    - https://getreceipts.work
+    - https://search.nos.today
+  respchat:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/juancamp7777/respchat
+    - https://github.com/juancamp7777
+    - https://github.com/juancamp7777/respchat/blob/main/README.md
+    - https://search.nos.today
+  satnam-v0.2:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/ov1-kenobi/satnam-v0.2
+    - https://github.com/OV1-Kenobi
+    - https://github.com/OV1-Kenobi/satnam-v0.2/blob/master/README.md
+    - https://search.nos.today
+  sip2nostr:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/mkettn/sip2nostr
+    - https://github.com/mkettn
+    - https://github.com/mkettn/sip2nostr/blob/master/README.md
+    - https://search.nos.today
+  umbra:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/deymosh/umbra
+    - https://github.com/deymosh
+    - https://github.com/deymosh/umbra/blob/master/README.md
+    - https://search.nos.today
+  Veilchat:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/zunawetsidsdiky-boop/veilchat
+    - https://github.com/zunawetsidsdiky-boop
+    - https://github.com/zunawetsidsdiky-boop/Veilchat/blob/main/README.md
+    - https://search.nos.today
+  yawmiya:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/nostrnative/yawmiya
+    - https://github.com/nostrnative
+    - https://github.com/nostrnative/yawmiya/blob/main/README.md
+    - https://search.nos.today
+  kernl web:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof. Prior unresolved
+      entry retained.
+    sources:
+    - https://github.com/kernlize/web
+    - https://github.com/kernlize
+    - https://github.com/kernlize/web/blob/main/README.md
+    - https://kernl.run
+    - https://search.nos.today
+  few.chat:
+    checked_at: '2026-12-08'
+    reason: GitHub owner explicitly states npub, but signed kind-0 not retrieved on queried relays; hold pending signed
+      profile evidence.
+    sources:
+    - https://github.com/941design/few.chat
+    - https://github.com/941design
+  a3web:
+    checked_at: '2026-12-08'
+    reason: NIP-34 author’s signed profile is explicitly an automated coding agent; no actual project contact or human
+      maintainer mapping proved.
+    sources:
+    - https://relay.ngit.dev/npub1agyp009nwnge5uyx7wgy0tvrd62m42lpazclnzspjctqkn7kmnrqddeady/a3web.git
+  Maestro:
+    checked_at: '2026-12-08'
+    reason: NIP-34 repo key is bound to source, but no signed profile was retrieved; monitored human/project identity
+      not established.
+    sources:
+    - https://relay.ngit.dev/npub1ptp9s2c7rkzkcvgmgg8dtj4qyxurle02jr7lcxpqzphrex8mxzhqlrdr2t/maestro.git
+  Nostr Repo Watch and Friends Watch:
+    checked_at: '2026-12-08'
+    reason: Native repo key identifies itself as sudoCarlos’s automated agent, not a review recipient; no separately
+      verified human maintainer contact.
+    sources:
+    - https://gitworkshop.dev/npub1xsy99x408tfekjac59zc25ye9jv5lt7lyex94y450qvv0nzs3alsjqaewu/relay.ngit.dev/nostr-repo-watch
+  Lightning.Pub:
+    checked_at: '2026-12-08'
+    reason: SHOCKNET owns source; existing shockwallet identity is explicitly outreach:false and belongs to another
+      project. No actual Lightning.Pub or maintainer contact established.
+    sources:
+    - https://github.com/shocknet/Lightning.Pub
+    - https://github.com/shocknet
+    - https://github.com/shocknet/Lightning.Pub/blob/master/README.md
+    - https://shock.network
+    - https://search.nos.today
+  mesh-llm:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/michaelneale/mesh-llm
+    - https://github.com/michaelneale
+    - https://github.com/Mesh-LLM/mesh-llm/blob/main/README.md
+    - https://search.nos.today
+  Brezn:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/DaBena/Brezn
+    - https://github.com/DaBena
+    - https://github.com/DaBena/Brezn/blob/main/README.md
+    - https://dabena.github.io/Brezn/
+    - https://search.nos.today
+  Saint Stream:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://search.nos.today
+  Certified Handmade:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/cert0handmade/certified-handmade-provenance
+    - https://github.com/cert0handmade
+    - https://github.com/cert0handmade/certified-handmade-provenance/blob/main/README.md
+    - https://www.certified-handmade.com/
+    - https://search.nos.today
+  Farlo Messenger:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/mohamd420/farlo-messenger
+    - https://github.com/mohamd420
+    - https://github.com/mohamd420/farlo-messenger/blob/main/README.md
+    - https://search.nos.today
+  Vastgoed Network:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/s7nc/vastgoed-network
+    - https://github.com/S7NC
+    - https://github.com/S7NC/Vastgoed-Network/blob/main/README.md
+    - https://search.nos.today
+  Haven-App:
+    checked_at: '2026-12-08'
+    reason: Distinct Android Haven-App; existing HAVEN relay or Wisp alias does not establish role here. No project
+      or maintainer npub with signed profile and primary source binding verified.
+    sources:
+    - https://github.com/mehmetefeumit/Haven-App
+    - https://github.com/mehmetefeumit
+    - https://github.com/mehmetefeumit/Haven-App/blob/main/README.md
+    - https://search.nos.today
+  Napplets web packages and Kehto:
+    checked_at: '2026-12-08'
+    reason: Previously researched Napplets web packages and Kehto have no new exact project-to-contact binding; existing
+      family identities do not prove both projects. Leave untagged and omit outreach.
+    sources:
+    - https://github.com/napplet/web
+    - https://github.com/kehto/web
+    - https://search.nos.today
+  BlueNostr:
+    checked_at: '2026-12-08'
+    reason: This issue covers silicology1/bluenostr; current primary and signed-profile research did not establish
+      an identity. The previous same-name repository was also unresolved, and its research sources remain below. Omit
+      mention and outreach.
+    sources:
+    - https://github.com/silicology1/bluenostr
+    - https://github.com/silicology1
+    - https://github.com/silicology1/bluenostr/blob/main/README.md
+    - https://search.nos.today
+    - https://raw.githubusercontent.com/littlebitstudios/bluenostr/72662c24dcb1ea5a97a23de54434b8b6803971fe/README.md
+    - https://github.com/littlebitstudios
+    - https://npub.world/?/search
+    - https://relay.nostr.band
+  nostr-verify:
+    checked_at: '2026-12-08'
+    reason: This issue covers snowcait/nostr-verify; current primary and signed-profile research did not establish
+      an identity. The previous same-name repository was also unresolved, and its research sources remain below. Omit
+      mention and outreach.
+    sources:
+    - https://github.com/snowcait/nostr-verify
+    - https://github.com/SnowCait
+    - https://github.com/SnowCait/nostr-verify/blob/main/README.md
+    - https://www.npmjs.com/package/@nostter/nostr-verify
+    - https://search.nos.today
+    - https://raw.githubusercontent.com/VectorPrivacy/nostr-verify/af9672bfbcae18ee30c2d7646a54682d6c4f2e9c/README.md
+    - https://github.com/vectorprivacy
+    - https://npub.world/?/search
+    - https://relay.nostr.band
+  Omens:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/danielasaboro/kiroween
+    - https://github.com/danielAsaboro
+    - https://github.com/danielAsaboro/kiroween/blob/main/README.md
+    - https://danielasaboro.github.io/kiroween/
+    - https://search.nos.today
+  Omens Watch:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/danielasaboro/kiroween
+    - https://github.com/danielAsaboro
+    - https://github.com/danielAsaboro/kiroween/blob/main/README.md
+    - https://danielasaboro.github.io/kiroween/
+    - https://search.nos.today
+  Nostr Radio Kit:
+    checked_at: '2026-12-08'
+    reason: Primary repo and GitHub owner profile/social accounts/README or retained native source did not establish
+      a project or maintainer npub with signed-profile evidence; omit outreach pending direct proof.
+    sources:
+    - https://github.com/smartalb/nostr-radio-kit
+    - https://github.com/SmartALB
+    - https://github.com/SmartALB/nostr-radio-kit/blob/main/README.md
+    - https://search.nos.today
   BlackIce:
     checked_at: '2026-11-11'
     reason: Primary repository README (Marmot/Nostr usage, "exchange npubs") and GitHub owner
@@ -421,13 +900,6 @@ unresolved:
       - https://github.com/DavidGershony/Scramble
       - https://github.com/DavidGershony/Scramble/blob/main/bot-npub.txt
       - https://github.com/DavidGershony
-  Armada:
-    checked_at: 2026-09-23
-    reason: Canonical project and signed app release identify the application, but no public project or maintainer notification npub is bound by its site or repository. A release signer alone is not a verified monitored inbox.
-    sources:
-      - https://armada.buzz/
-      - https://github.com/soapbox-pub/armada
-      - https://primal.net/e/122a06dbab02d207b3aa793b0fedd06fd59d36178a7b9ae5971cfc3b7f3eb6ce
   XM Arcade:
     checked_at: 2026-09-23
     reason: The NIP-34 repository and signed release do not designate the release key as a monitored project or maintainer mention target.
@@ -1046,15 +1518,6 @@ unresolved:
     - https://npub.world/?/search
     - https://search.nos.today
     - https://relay.nostr.band
-  BlueNostr:
-    checked_at: '2026-11-03'
-    reason: Exact project repository/readme and owner or source-reference evidence did not establish a defensible project or maintainer contact key. The bounded npub.world directory search completed, and the signature-verified NIP-50 search on search.nos.today returned 0 profile candidates; name or directory matches alone were not accepted as ownership proof. relay.nostr.band was unavailable during its bounded connection attempt. This is not proof that no identity exists. Keep untagged and omit outreach pending a primary-bound identity.
-    sources:
-    - https://raw.githubusercontent.com/littlebitstudios/bluenostr/72662c24dcb1ea5a97a23de54434b8b6803971fe/README.md
-    - https://github.com/littlebitstudios
-    - https://npub.world/?/search
-    - https://search.nos.today
-    - https://relay.nostr.band
   CDK:
     checked_at: '2026-11-03'
     reason: Exact project repository/readme and owner or source-reference evidence did not establish a defensible project or maintainer contact key. The bounded npub.world directory search completed, and the signature-verified NIP-50 search on search.nos.today returned 20 profile candidates; name or directory matches alone were not accepted as ownership proof. relay.nostr.band was unavailable during its bounded connection attempt. This is not proof that no identity exists. Keep untagged and omit outreach pending a primary-bound identity.
@@ -1166,15 +1629,6 @@ unresolved:
     - https://npub.world/?/search
     - https://search.nos.today
     - https://relay.nostr.band
-  Satori:
-    checked_at: '2026-11-03'
-    reason: Exact project repository/readme and owner or source-reference evidence did not establish a defensible project or maintainer contact key. The bounded npub.world directory search completed, and the signature-verified NIP-50 search on search.nos.today returned 9 profile candidates; name or directory matches alone were not accepted as ownership proof. relay.nostr.band was unavailable during its bounded connection attempt. This is not proof that no identity exists. Keep untagged and omit outreach pending a primary-bound identity.
-    sources:
-    - https://raw.githubusercontent.com/Letdown2491/satori-desktop/68223574242b84e1b62fd2c727293be1c2bdadca/README.md
-    - https://github.com/letdown2491
-    - https://npub.world/?/search
-    - https://search.nos.today
-    - https://relay.nostr.band
   Torii Teams:
     checked_at: '2026-11-03'
     reason: Exact project repository/readme and owner or source-reference evidence did not establish a defensible project or maintainer contact key. The bounded npub.world directory search completed, and the signature-verified NIP-50 search on search.nos.today returned 0 profile candidates; name or directory matches alone were not accepted as ownership proof. relay.nostr.band was unavailable during its bounded connection attempt. This is not proof that no identity exists. Keep untagged and omit outreach pending a primary-bound identity.
@@ -1241,15 +1695,6 @@ unresolved:
     - https://npub.world/?/search
     - https://search.nos.today
     - https://relay.nostr.band
-  nostr-verify:
-    checked_at: '2026-11-03'
-    reason: Exact project repository/readme and owner or source-reference evidence did not establish a defensible project or maintainer contact key. The bounded npub.world directory search completed, and the signature-verified NIP-50 search on search.nos.today returned 0 profile candidates; name or directory matches alone were not accepted as ownership proof. relay.nostr.band was unavailable during its bounded connection attempt. This is not proof that no identity exists. Keep untagged and omit outreach pending a primary-bound identity.
-    sources:
-    - https://raw.githubusercontent.com/VectorPrivacy/nostr-verify/af9672bfbcae18ee30c2d7646a54682d6c4f2e9c/README.md
-    - https://github.com/vectorprivacy
-    - https://npub.world/?/search
-    - https://search.nos.today
-    - https://relay.nostr.band
   ptxttr:
     checked_at: '2026-11-03'
     reason: Exact project repository/readme and owner or source-reference evidence did not establish a defensible project or maintainer contact key. The bounded npub.world directory search completed, and the signature-verified NIP-50 search on search.nos.today returned 0 profile candidates; name or directory matches alone were not accepted as ownership proof. relay.nostr.band was unavailable during its bounded connection attempt. This is not proof that no identity exists. Keep untagged and omit outreach pending a primary-bound identity.
@@ -1269,14 +1714,6 @@ unresolved:
     - https://search.nos.today
     - https://relay.nostr.band
 
-  Pacto:
-    checked_at: '2026-11-04'
-    reason: Exact primary repository/readme and available owner or package-role evidence did not establish a defensible project or maintainer contact key. The bounded npub.world name search and signature-verified NIP-50 search did not supply a primary-bound role. Existing similarly named or same-owner identities were not inherited. Keep untagged and omit outreach pending primary project/maintainer binding; this is not evidence no identity exists.
-    sources:
-    - https://github.com/covenant-gov/pacto-app
-    - https://github.com/covenant-gov
-    - https://npub.world/?/search
-    - https://search.nos.today
   Paravel (Welshman):
     checked_at: '2026-11-04'
     reason: Exact primary repository/readme and available owner or package-role evidence did not establish a defensible project or maintainer contact key. The bounded npub.world name search and signature-verified NIP-50 search did not supply a primary-bound role. Existing similarly named or same-owner identities were not inherited. Keep untagged and omit outreach pending primary project/maintainer binding; this is not evidence no identity exists.
@@ -1754,7 +2191,13 @@ strfry:
 TENEX:
   npub: npub1l2vyh47mk2p0qlsku7hg0vn29faehy9hy34ygaclpn66ukqp3afqutajft
   mention_only: true
-Zap Cooking: npub1xxdd8eusvdxmaph3fkuu9x2mymhrcc3ghe2l38zv0l4f4nqp659qskkt7a
+Zap Cooking:
+  npub: npub1xxdd8eusvdxmaph3fkuu9x2mymhrcc3ghe2l38zv0l4f4nqp659qskkt7a
+  identity_type: project
+  evidence:
+    - https://github.com/zapcooking/frontend
+    - https://zap.cooking/.well-known/nostr.json?name=_
+    - https://njump.me/cc29440f02939572e75094ca7b059813a903367a3d30dc97be9aca8e0b8786fb
 Grimoire: npub1eras6w483zu6ee8kewfdm97n72fdkfd4e8ujgch0d3jfycfflwhsytskz0
 # [dev:nostr.watch operator]
 nostr.watch:
@@ -2078,9 +2521,11 @@ tidley:
 myco:
   npub: npub1hw6amg8p24ne08c9gdq8hhpqx0t0pwanpae9z25crn7m9uy7yarse465gr
   mention_only: true
+  outreach: false
 Origami74:
   npub: npub1hw6amg8p24ne08c9gdq8hhpqx0t0pwanpae9z25crn7m9uy7yarse465gr
   mention_only: true
+  outreach: false
 
 Coop Mobile:
   npub: npub1zfss807aer0j26mwp2la0ume0jqde3823rmu97ra6sgyyg956e0s6xw445
@@ -3730,3 +4175,725 @@ Quiet Ledger:
   - https://github.com/murdawkmedia/quiet-ledger
   - https://gitworkshop.dev/npub17j3f7cuhcvjqnf7d80x6rt9hmkkhdguwg4l2th0h4qnhqketr63s6xakwv/git.shakespeare.diy/quiet-ledger
   checked_at: '2026-11-11'
+
+# Newsletter #52: reviewed project/maintainer aliases (2026-12-08).
+avestruz:
+  npub: npub1c09t5gp382u2g37e4tjs73002pdgg4x9wj8kpcxwqy65r7qwyreq42tecr
+  identity_type: maintainer
+  person: Gustavo
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/glima/avestruz
+  - https://api.github.com/users/glima/social_accounts
+  - https://njump.me/f1c9467f09f758025e0cf5d5f915685f122d19d7482a61f88359fe57530ba9ae
+Conduit Commerce:
+  npub: npub10xvczstpwsljy7gqd2cselvrh5e6mlerep09m8gff87avru0ryqsg2g437
+  identity_type: maintainer
+  person: Eric FJ
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/conduit-btc/commerce-demo
+  - https://api.github.com/users/conduit-btc/social_accounts
+  - https://njump.me/c881e469768b3b05cf294df58c0cbef42417dcd5ae0c63f823de245612e95c0c
+ekho:
+  npub: npub1jj3h8jyj4crlkpd9g2g9a0gkf6wqesceaqw3cma3m3smppjdtdesw8he6q
+  identity_type: maintainer
+  person: Argutus
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/nerdtyler/ekho
+  - https://api.github.com/users/nerdtyler/social_accounts
+  - https://njump.me/b1473abb31735843d2db7b58f6c83b08e14609bca18ea80ee408a6d8910f7393
+getupcha:
+  npub: npub1k0jrarx8um0lyw3nmysn50539ky4k8p7gfgzgrsvn8d7lccx3d0s38dczd
+  identity_type: maintainer
+  person: kojira
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/kojira/getupcha
+  - https://kojira.io/.well-known/nostr.json?name=_
+  - https://njump.me/fb139b975b8352192f82d44bb3875b9db0172c6209be5486e2a82aa5d3235d0f
+hushroom:
+  npub: npub1z0lcg9p2v5nzg5fycxq0k56ze6snp42clmrafzqpn5w6u74v5x9q708ldk
+  identity_type: organization
+  outreach: true
+  evidence:
+  - https://github.com/hivetalk/hushroom
+  display_name: HiveTalk
+keyboard:
+  npub: npub12ucpp6c0g070cffu9z2c9rfsha5nnvzk8p8ze3ny3aqqj6k2aa8q0c52sm
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/unsigned-labs/keyboard
+  - https://njump.me/a54042fbb4b5e23ffacaf541d700906b15a94190fdf0e5db0eef2d02479c58f8
+  - https://njump.me/c64637ed4a5c5ab9bbee80c2942d0378c9b66e1138b2eca7e5b70fe257d38e2f
+Lava89 / Lava89lib:
+  npub: npub1qs9t6gqqltrd36vkdycxfmdcn4vwzvklu4fa990rdhlc985jevuqpgmk4m
+  identity_type: maintainer
+  person: lkjsxc
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/lkjsxc/lava89
+  - https://lkjsxc.com/.well-known/nostr.json?name=lkjsxc
+  - https://njump.me/442efdf2671944068d18e0d04298932a04ee7f12b659da62dc86f4a93dc97948
+marmot_flutter:
+  npub: npub1qwu282azy4q5qvkkqkxguxc8crqpl04vcrugnwy06aa9aka2znhq23dmjg
+  identity_type: maintainer
+  person: Codeswot
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/codeswot/marmot_flutter
+  - https://github.com/codeswot
+  - https://njump.me/d4d2e85f539edd2e182a4953db631e35040876a11c1de4fd148ea3a125f5116f
+napplets.bignot.es:
+  npub: npub1uac67zc9er54ln0kl6e4qp2y6ta3enfcg7ywnayshvlw9r5w6ehsqq99rx
+  identity_type: maintainer
+  person: sandwich.farm
+  mention_only: true
+  evidence:
+  - https://github.com/sandwichfarm/evil-napps
+  - https://github.com/sandwichfarm
+  - https://github.com/sandwichfarm/napplets.bignot.es
+  outreach: false
+ngit-mcp:
+  npub: npub1626pdpr8gw0s86m7pccta9qj6k3f6pg243maccx78h9e730ervrstr3hde
+  identity_type: maintainer
+  person: welliv
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/welliv/ngit-mcp
+  - https://api.github.com/users/welliv/social_accounts
+  - https://njump.me/4a5db5b5235504e1c536f1514c7eb91ee6b8772508c05e5c9eecf5ab95b3fd91
+  - https://njump.me/65d31288bb53e74e45c4d060a3d2cc3db1983dc927ad9c2de8be4e416f4b28ac
+nosra:
+  npub: npub1k0jrarx8um0lyw3nmysn50539ky4k8p7gfgzgrsvn8d7lccx3d0s38dczd
+  identity_type: maintainer
+  person: kojira
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/kojira/nosra
+  - https://kojira.io/.well-known/nostr.json?name=_
+  - https://njump.me/fb139b975b8352192f82d44bb3875b9db0172c6209be5486e2a82aa5d3235d0f
+nostr-bunker-relay:
+  npub: npub1kg4sdvz3l4fr99n2jdz2vdxe2mpacva87hkdetv76ywacsfq5leqquw5te
+  identity_type: maintainer
+  person: Russell
+  outreach: true
+  evidence:
+  - https://github.com/nogringo
+  - https://github.com/nogringo/submarine
+  - https://github.com/nogringo/nostr-bunker-relay
+nostr-dm-backup-delete:
+  npub: npub1937vv2nf06360qn9y8el6d8sevnndy7tuh5nzre4gj05xc32tnwqauhaj6
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/mattn/nostr-dm-backup-delete
+  person: mattn
+  mention_only: true
+nostr-push:
+  npub: npub1kurad0nlm8xfuxhws05pcwv5z4k0ea6da4dsjygexr77a666pssqsftsm7
+  identity_type: maintainer
+  person: αυγοτάραχο σολωμου
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/ikuradon/nostr-push
+  - https://ikuradon.id/.well-known/nostr.json?name=_
+  - https://njump.me/7b7f25d667071534c21d73c4807689a57baa7f112d23d340bc511f2ca0328ae8
+nostrkey.server.relay.source-code:
+  npub: npub1lgnshv2yzas82jpdnsl4zh6e4220ywattncyuyy828eexs70yv7q2s5qrw
+  identity_type: organization
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/humanjavaenterprises/nostrkey.server.relay.source-code
+  - https://humanjava.com/.well-known/nostr.json?name=_
+  - https://njump.me/dfe63625e1cd03e4a59f71a582a8282b0ac617a6b7494f6e03b7355131968d95
+  display_name: Humanjava Enterprises
+nostrwire:
+  npub: npub1q7qyk7rvdga5qzmmyrvmlj29qd0n45snmfuhkrzsj4rk0sm4c4psvqwt9c
+  identity_type: maintainer
+  person: darashi
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/darashi/nostrwire
+  - https://darashi.net/.well-known/nostr.json?name=_
+  - https://njump.me/09ed0565ff30ed04a2e06f68456da51c0a22bd531d259a66a240472145c635f1
+Omarchy Nostr Sync:
+  npub: npub1khf5amw8mrupe649a5mhkk3d2d8wjj06urz6kwawpftk4f68tjlstdmd3q
+  identity_type: maintainer
+  person: lostcause (imattau)
+  evidence:
+  - https://github.com/imattau/Mangatsu
+  - https://raw.githubusercontent.com/imattau/Mangatsu/master/README.md
+  - https://github.com/imattau
+  - https://github.com/imattau/npack-omarchy-nostr-sync
+  outreach: true
+nwc-telegram-paywall:
+  npub: npub1zk6u7mxlflguqteghn8q7xtu47hyerruv6379c36l8lxzzr4x90q0gl6ef
+  identity_type: maintainer
+  person: Roland
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/rolznz/nwc-telegram-paywall
+  - https://github.com/rolznz
+  - https://getalby.com/.well-known/nostr.json?name=rolznz
+  - https://njump.me/af9ff55df2979819826f84dc3fdf4743b5ac0b032329f43622526f285f49d86f
+ona:
+  npub: npub10eheqxxs4dp3ka0jcmqj80lveadslxznvqmuucdre5pctf4mhnjsmhpuxm
+  identity_type: maintainer
+  person: Galetaire
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/galetaire/ona
+  - https://github.com/galetaire
+  - https://api.github.com/repos/galetaire/ona/contributors
+  - https://galetaire.github.io/hnsguides
+  - https://njump.me/40d14f9958a309b8b3527fb97df0f205e8a0bcfde1ad953b09efa2dfc82d86bd
+payrelay:
+  npub: npub1gm7tuvr9atc6u7q3gevjfeyfyvmrlul4y67k7u7hcxztz67ceexs078rf6
+  identity_type: maintainer
+  person: Leo Wandersleb
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/giszmo/payrelay
+  - https://api.github.com/users/giszmo/social_accounts
+  - https://njump.me/cd9a3ee8af4c475782e3cde88ec700fcd6a652ed195770864e84490d81f610c1
+post:
+  npub: npub1khf5amw8mrupe649a5mhkk3d2d8wjj06urz6kwawpftk4f68tjlstdmd3q
+  identity_type: maintainer
+  person: lostcause (imattau)
+  evidence:
+  - https://github.com/imattau/Mangatsu
+  - https://raw.githubusercontent.com/imattau/Mangatsu/master/README.md
+  - https://github.com/imattau
+  - https://github.com/imattau/post
+  outreach: true
+print-portal:
+  npub: npub1ye5ptcxfyyxl5vjvdjar2ua3f0hynkjzpx552mu5snj3qmx5pzjscpknpr
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/hzrd149/print-portal
+  person: hzrd149
+  mention_only: true
+shirasu:
+  npub: npub1kurad0nlm8xfuxhws05pcwv5z4k0ea6da4dsjygexr77a666pssqsftsm7
+  identity_type: maintainer
+  person: αυγοτάραχο σολωμου
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/ikuradon/shirasu
+  - https://ikuradon.id/.well-known/nostr.json?name=_
+  - https://njump.me/7b7f25d667071534c21d73c4807689a57baa7f112d23d340bc511f2ca0328ae8
+tipgram:
+  npub: npub10efcj7x65z2ak6vd69xr8f2hvqwuaqrhlygl3yqa4y63hfvc02mqwzaeh3
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/lnbits/lnbits
+  - https://lnbits.com
+  - https://njump.me/npub10efcj7x65z2ak6vd69xr8f2hvqwuaqrhlygl3yqa4y63hfvc02mqwzaeh3
+  - https://github.com/lnbits/tipgram
+torii:
+  npub: npub1m2jphmdkskgnvwl5gplksl9e0zwv2sldqf9mwlpz6tyymz84g9fsqr3wgu
+  identity_type: maintainer
+  person: Letdown2491
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/Letdown2491
+  - https://primal.net/geek
+  - https://primal.net/.well-known/nostr.json?name=geek
+  - https://github.com/Letdown2491/backchat
+  - https://github.com/letdown2491/torii
+window.nostrdb.js:
+  npub: npub1ye5ptcxfyyxl5vjvdjar2ua3f0hynkjzpx552mu5snj3qmx5pzjscpknpr
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/hzrd149/window.nostrdb.js
+  person: hzrd149
+  mention_only: true
+wubl:
+  npub: npub1uac67zc9er54ln0kl6e4qp2y6ta3enfcg7ywnayshvlw9r5w6ehsqq99rx
+  identity_type: maintainer
+  person: sandwich.farm
+  mention_only: true
+  evidence:
+  - https://github.com/sandwichfarm/evil-napps
+  - https://github.com/sandwichfarm
+  - https://github.com/sandwichfarm/wubl
+  outreach: false
+Groundhog:
+  npub: npub1ehhfg09mr8z34wz85ek46a6rww4f7c7jsujxhdvmpqnl5hnrwsqq2szjqv
+  identity_type: maintainer
+  person: Biz
+  outreach: true
+  evidence:
+  - https://github.com/chebizarro
+  - https://github.com/chebizarro/nostrc
+Marmot KMP:
+  npub: npub1gcxzte5zlkncx26j68ez60fzkvtkm9e0vrwdcvsjakxf9mu9qewqlfnj5z
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/vitorpamplona/marmot-kmp
+  person: Vitor Pamplona
+  mention_only: true
+Peoples.chat:
+  npub: npub1pl8xrfgqemhrepeydv5x5hk9g4vmfyluv3ldcjnc73qnt4px3vtq5q0gwl
+  identity_type: maintainer
+  person: Brian Pedersen
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/peoples-chat/client
+  - https://github.com/fuldstak
+  - https://api.github.com/repos/peoples-chat/client/contributors
+  - https://njump.me/026fc7c69350acba5b4c03e2a1803e3d223b251c0f867adcec25068d43d82b60
+Peridot:
+  npub: npub1kg4sdvz3l4fr99n2jdz2vdxe2mpacva87hkdetv76ywacsfq5leqquw5te
+  identity_type: maintainer
+  person: Russell
+  outreach: true
+  evidence:
+  - https://github.com/nogringo
+  - https://github.com/nogringo/submarine
+  - https://github.com/nogringo/peridot
+Fire Wisp:
+  npub: npub1zsyt45zfh2u28zuhvp66lljp8s6jrwlw7ckvfn34255e7jt37t9qx0xwsm
+  identity_type: maintainer
+  person: 𝕞ptf
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/mptfire/wisp
+  - https://njump.me/7f7633d70823feca9010ea2f66f057ce65987bc2a0f465c4c1148a3b1bfa3319
+  - https://njump.me/nevent1qqsp0psj9rtram46zyeewpcmkvpz44aqv36eewq6m99ukmldylk5flgprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgspgz966pym4w9r3wtkqad0leqncdfph0h0vtxyec6422vlf9cl9js4t3wwg
+  - https://njump.me/2a3170fc7dfb10dd5ea49d33a2f883990d55c80e0f9968641a96691c021a047c
+  - https://github.com/mptfire/firewisp-web#readme
+  - https://firewisp.de/.well-known/nostr.json?name=steve
+nsite Gateway:
+  npub: npub1ye5ptcxfyyxl5vjvdjar2ua3f0hynkjzpx552mu5snj3qmx5pzjscpknpr
+  evidence:
+  - https://github.com/hzrd149/nsite-gateway
+  - https://github.com/hzrd149
+  identity_type: maintainer
+  mention_only: true
+  person: hzrd149
+  outreach: true
+lnurl-rune and zap-faucet:
+  npub: npub1v25jqj332n630klwtqeqxgyrjl4alw4phmluhu2x6lcxzwy9m03suqexw3
+  identity_type: maintainer
+  person: Sjors Provoost
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://git.sprovoost.nl/lnurl-rune
+  - https://njump.me/8ce4329d2d8da5d6929bdeb3e0ff4808c9aa619292fe63d7d5914b9f1daf06bf
+  - https://njump.me/b06d0398337054a12c8c0c9f1eac22e63c94d0966a17c9559132927410bd0a15
+FreeGossip:
+  npub: npub1wvjwqk55d3n20qv06rq2e2qtvra3a90auv340mc6yzrnq0wsrp0qkdmy82
+  identity_type: maintainer
+  person: rafftyl
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://relay.ngit.dev/npub1wvjwqk55d3n20qv06rq2e2qtvra3a90auv340mc6yzrnq0wsrp0qkdmy82/free-gossip-chrome.git
+  - https://njump.me/546cfd84ba5c02b53ed77a584425a76eb40b5dd2ed6e6a74cc0ed27d80d210e9
+  - https://njump.me/e0f9509551cfa4e422dce57d6b7b902b5130fcb32614dafb78c446293e816528
+Nostr Event Explainer:
+  npub: npub1t6jxfqz9hv0lygn9thwndekuahwyxkgvycyscjrtauuw73gd5k7sqvksrw
+  identity_type: maintainer
+  person: Constant
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://npub128zea0283qrjw8hnpwnsfddc5eu06ewmvk8dewz6zzee8tcdp47see458q.nsite.lol/
+  - https://njump.me/d0cd849bff781303f3a7af8055f88ef4f3b37c6f10b5c337b4c6bdf09630630a
+  - https://njump.me/ded4e923fc76b8fe7d424635f855eee6b1b654ee0dc07bce8ad8b1aa46b3ea03
+sigport:
+  npub: npub1uac67zc9er54ln0kl6e4qp2y6ta3enfcg7ywnayshvlw9r5w6ehsqq99rx
+  identity_type: maintainer
+  person: sandwich.farm
+  mention_only: true
+  evidence:
+  - https://github.com/sandwichfarm/evil-napps
+  - https://github.com/sandwichfarm
+  - https://github.com/sandwichfarm/sigport
+  outreach: false
+Plebeian Signer:
+  npub: npub1market6g3zl4mxwx5ugw56hfg0f7dy7jnnw8t380788mvdyrnwuqgep7hd
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/PlebeianApp/plebeian-signer-v3
+  - https://api.github.com/users/PlebeianApp/social_accounts
+  - https://njump.me/bb7c7a55f7d1db79dbff054587f1d2cadd669d535f020ac5615cb0b0f372c242
+Plebeian Arena Auctions:
+  npub: npub1market6g3zl4mxwx5ugw56hfg0f7dy7jnnw8t380788mvdyrnwuqgep7hd
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/PlebeianApp/plebeian-arena-auctions
+  - https://api.github.com/users/PlebeianApp/social_accounts
+  - https://njump.me/bb7c7a55f7d1db79dbff054587f1d2cadd669d535f020ac5615cb0b0f372c242
+Iris Drive:
+  npub: npub1wnwwcv0a8wx0m9stck34ajlwhzuua68ts8mw3kjvspn42dcfyjxs4n95l8
+  identity_type: project
+  outreach: true
+  evidence:
+  - https://github.com/mmalmi/iris-drive
+Equinox:
+  npub: npub1ulnyqfnj66hwf7vucyf39ucv4jqzv45kl4cla3f4zst9nvkh6xaqgce07u
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/newrizen/equinox
+  - https://njump.me/nevent1qqsd98tl26zqjgu0gmy6nankyl5y3r4tnnymh5dvwz5tafpaau2cylcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsw0ejqyeeddthylxwvzycj7vx2eqpx26t06u07c563g9jekttarwsgecpqy
+  - https://njump.me/6ad32a03938785a568c46b11985b3d77baa36bc530ac318c193d609e92a2c71e
+nSTR:
+  npub: npub1gkp4cdh5rktehjqjnqc09awey4302dpadlka6mes4fu5spes7fhqfsppqk
+  identity_type: maintainer
+  person: nomadshiba | XBT
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://gitworkshop.dev/nomadshiba.me/nstr-app
+  - https://njump.me/nevent1qqst6tpapxses9yqzsxmdzuaksgg3fwkspgjn9lghderrvyxe42ddugprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsytq6uxm6pm9umeqffsv8j7hvj2ch4xs7klmwaduc2572gquc0ymsc0uj5k
+  - https://njump.me/ba56ffc2af7449bc4142c67e900dcaba6dabd2bf2a306afb20b2bd2c054abf48
+Camelus Maps:
+  npub: npub1camelhq7t54m7hkata58sklug2vm83masprf2lx8n0zdykke6vcqxl9339
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/camelus-hq/maps
+  - https://camelus.app/.well-known/nostr.json?name=_
+  - https://njump.me/476e129ff09f1e2446347ae60d111fda413c544c8745ca23f5210e169ec8de1d
+Postilla:
+  npub: npub13tuks0zcdp6fesazvxswqphn75lyh6s24q0nru8syltgfelscryqvkcd0r
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/isolabellart/postilla-android
+  - https://njump.me/nevent1qqs0q8g04qdquqlrg9g67666z0pls7a6sh2s3728fzh278tgv64f4ccprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsg47tg83vxsayucw3xrg8qqmel20jtag92s8e37rcz045yulcvpjqg7pqze
+  - https://njump.me/aec1ef3d0fe7c32cd9543c67abc6274638e577b889c9ea48d723a37fc7bdb66a
+LibreTag:
+  npub: npub1m2mvvpjugwdehtaskrcl7ksvdqnnhnjur9v6g9v266nss504q7mqvlr8p9
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/jooray/libretag
+  person: Juraj
+  mention_only: true
+Nostr Navigator:
+  npub: npub1khf5amw8mrupe649a5mhkk3d2d8wjj06urz6kwawpftk4f68tjlstdmd3q
+  identity_type: maintainer
+  person: lostcause (imattau)
+  evidence:
+  - https://github.com/imattau/Mangatsu
+  - https://raw.githubusercontent.com/imattau/Mangatsu/master/README.md
+  - https://github.com/imattau
+  - https://github.com/imattau/ncc-browser
+  outreach: true
+Fujin Air:
+  npub: npub1vu0cdglzl5l40gcyg5wlfgup4c5zfgp39kaydmzjs5vmrwpz6m3sucjhpf
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/gitraijin/fujin-air
+  - https://njump.me/nevent1qqsrhcreyd56wfj72sqxc2z0w9pxxp4qqkkc0kne0u80qxqsmu55e3qprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsxw8ux5030606h5vzy28055wq6u2py5qcjmwjxa3fg2xd3hq3ddcckd26tk
+  - https://raijinhub.com/.well-known/nostr.json?name=_
+  - https://njump.me/fe0cf4c2dc333003e8992485de416316ddd5eef051399b372bdb2068ae22c0ac
+Unchain:
+  npub: npub1vjxq75czca0nswp2f5kgtfyzhynuccdjs29q098rd3kv09k7s6nq39hh7v
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/Lwb89dev/outkast
+  - https://github.com/Lwb89dev
+  - https://github.com/lwb89dev/unchain
+  person: LWB
+  mention_only: true
+Kinko:
+  npub: npub1vu0cdglzl5l40gcyg5wlfgup4c5zfgp39kaydmzjs5vmrwpz6m3sucjhpf
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/gitraijin/kinko
+  - https://njump.me/nevent1qqs8cw25n9egy9lj3y38nms72r6etcefclsza7evhe9veygkjd5wujsprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsxw8ux5030606h5vzy28055wq6u2py5qcjmwjxa3fg2xd3hq3ddccq4v6cw
+  - https://raijinhub.com/.well-known/nostr.json?name=_
+  - https://njump.me/fe0cf4c2dc333003e8992485de416316ddd5eef051399b372bdb2068ae22c0ac
+NOSTRAS:
+  npub: npub1pks6z6dyu6zdpv9vrgmssu2hte9c70zkezn5zxul7le846nvjrnsncuyds
+  identity_type: maintainer
+  person: MMO 🇨🇭
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/nostras-app/nostras
+  - https://njump.me/nevent1qqstzpzqtxm9z9r3c9dhfewe6xt80p6jdxwxdzf4uzgfqaka5n88adgprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsqmgdpdxjwdpxskzkp5dcgw9t4uju083tv3f6prw0l0un6afkfpec04w0dh
+  - https://njump.me/7226abf4ba419a1c6d4f171125b193b688c34fb76ab6aa8e518b0a5290c39923
+Wormstr:
+  npub: npub1yrffsyxk5hujkpz6mcpwhwkujqmdwswvdp4sqs2ug26zxmly45hsfpn8p0
+  identity_type: maintainer
+  person: negr0
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/negr087/worms
+  - https://njump.me/nevent1qqs2e57q23daq0hqyjr37cd8rlsegc0aand8a7aayhsr2rk9xv2kxgsprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgszp55czrt2t7ftq3dduqhthtwfqdkhg8xxs6cqg9wy9dprdlj26tc2zs9ah
+  - https://njump.me/62d850b3ead5ecea3e9ec64985a7bf760a14ed98fcdf95e860b290f3e483c609
+T-Post:
+  npub: npub13c0ralhk2zdealz98kp4jz2qkmn92uc86k9cn40hpa8c237vdcyszpe8s8
+  identity_type: maintainer
+  person: 𝕋ℍ𝔼 𝕋𝕆𝔻𝔻𝕊𝕋ℝ
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/toddsmith456/t-post
+  - https://njump.me/nevent1qqsfgtx9uh5sgxxvjttwgnr0h9dk2vj29lw9vj9p6s0ecn0cnwfnkqqprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsgu837lmm9pxu7l3znmq6ep9qtdej4wvratzuf6hms7nu9glxxuzgxd062n
+  - https://njump.me/2e3986e831583148085fd5994d1c75806b172b370fe45e9467a339193a941a38
+'Cladonia: Nostr Notifications':
+  npub: npub1kg4sdvz3l4fr99n2jdz2vdxe2mpacva87hkdetv76ywacsfq5leqquw5te
+  identity_type: maintainer
+  person: Russell
+  outreach: true
+  evidence:
+  - https://github.com/nogringo
+  - https://github.com/nogringo/submarine
+  - https://github.com/nogringo/cladonia-app
+Allod:
+  npub: npub1md8jahxf2u9fh2mlufaa3kjhshn96wm8eqyck7y99fmyd76jwynq99sxe7
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://gitworkshop.dev/npub1md8jahxf2u9fh2mlufaa3kjhshn96wm8eqyck7y99fmyd76jwynq99sxe7/relay.ngit.dev/allod
+  - https://njump.me/nevent1qqs2vwv70ev2ch4qmk225tar2ssje8vp5mnq5kmmcya93yydezaeqvqprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsdknewmny4wz5m4dl7y77cmftcteja8dnuszvt0zzj5ajxldf8zfseam0lh
+  - https://njump.me/e034cca40353b6bf5e6822a211cfdb87f5ad48d11e0c55c225304cbe92e39cdd
+Noscat:
+  npub: npub1m2jphmdkskgnvwl5gplksl9e0zwv2sldqf9mwlpz6tyymz84g9fsqr3wgu
+  identity_type: maintainer
+  person: Letdown2491
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/Letdown2491
+  - https://primal.net/geek
+  - https://primal.net/.well-known/nostr.json?name=geek
+  - https://github.com/Letdown2491/backchat
+  - https://github.com/letdown2491/noscat-android
+Budabit:
+  npub: npub1p28vhfyx3sf7r6zvch943spvrlggsrv7tgj62pgwa94d3gtx6lyqqkhpp3
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://grasp.budabit.club/npub16p8v7varqwjes5hak6q7mz6pygqm4pwc6gve4mrned3xs8tz42gq7kfhdw/budabit-mobile.git
+  - https://njump.me/nevent1qqstwxer4avn2q95s9w4kyucu3z3dgw5hnxktm8g87f9xnhxaarp3cqprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsq4rkt5jrgcylpapxvtj6ccqkpl5ygpk095fd9q58wj6kc59nd0jq9c6r0l
+  - https://njump.me/a99164ca1f9a889e7a57b7d62e133eeb7041f4a88caf18bd49a467bccb7dc739
+Outlink:
+  npub: npub1xrq7fckwyp98fu6lgq5x9n8zyfeuka3an4xfsn2h4dls062yc87sjuhm90
+  identity_type: maintainer
+  person: hsoc
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/hsoc/outlink
+  - https://njump.me/nevent1qqszgsfhmzgj5z4ex5np3uc36cp24gncepz8vymdcdsah2l6q6wwtmcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsrps0yut8zqjn57d05q2rzen3zyu7twc7e6nycf4t6klc8a9zvrlgag6e09
+  - https://njump.me/946fc8b622d4f32c934c14a883a2dae02b2dab48b25c260c79e379f93db8b7c0
+Iris Market:
+  npub: npub1wnwwcv0a8wx0m9stck34ajlwhzuua68ts8mw3kjvspn42dcfyjxs4n95l8
+  identity_type: project
+  outreach: true
+  evidence:
+  - https://github.com/irislib/iris-market
+Circolo 40:
+  npub: npub1vjxq75czca0nswp2f5kgtfyzhynuccdjs29q098rd3kv09k7s6nq39hh7v
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/Lwb89dev/outkast
+  - https://github.com/Lwb89dev
+  - https://github.com/lwb89dev/circolo
+  person: LWB
+  mention_only: true
+Robosats:
+  npub: npub1gdfr0r0an32jalqryqlvpn3gsef2hu832wv6kp5p2gt2aqa2n8yqd42ffw
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/RoboSats/robosats
+  - https://github.com/RoboSats/robosats/blob/main/README.md
+  - https://njump.me/f498cbd3a9059ce9e826d9ef149e191da0ad64d4451a8b8e20f99bc185a97d43
+Remedy:
+  npub: npub1derek7jkw86c57jaqnkwmvqvzdzm3yv2378zwrwgqlwm9qvdhg5qama4zl
+  identity_type: maintainer
+  person: Derek Ross
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://github.com/derekross/remedy
+  - https://github.com/derekross
+  - https://derekross.me/.well-known/nostr.json?name=_
+  - https://njump.me/d25bfb62efde54d98e46225826ea2054be84cb2bdd28dc815e4d84446f77b38f
+iris-kit:
+  npub: npub1g53mukxnjkcmr94fhryzkqutdz2ukq4ks0gvy5af25rgmwsl4ngq43drvk
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/mmalmi/iris-kit
+  person: Martti Malmi
+  mention_only: true
+mls-kmp:
+  npub: npub1gcxzte5zlkncx26j68ez60fzkvtkm9e0vrwdcvsjakxf9mu9qewqlfnj5z
+  mention_only: true
+  evidence:
+  - https://github.com/vitorpamplona/mls-kmp
+  - https://github.com/vitorpamplona
+  identity_type: maintainer
+  person: Vitor Pamplona
+  outreach: true
+nostr-notification-server:
+  npub: npub1g53mukxnjkcmr94fhryzkqutdz2ukq4ks0gvy5af25rgmwsl4ngq43drvk
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/mmalmi/nostr-notification-server
+  person: Martti Malmi
+  mention_only: true
+Deadhop client-go:
+  npub: npub1dedh0p3cjjuw0nt8jgc5q6rytnntdfq4ggythc009wasnq0kwz3qn05vth
+  identity_type: project
+  outreach: true
+  mention_only: false
+  evidence:
+  - https://github.com/deadhop/client-go
+  - https://deadhop.run/.well-known/nostr.json?name=_
+  - https://njump.me/3cb45133fb3244c68366becb3c78ec661f5e56a0aa42ae34e26b981ce9e68345
+Kanban by Formstr:
+  npub: npub1qu7dsd44275lms4x9snnwvnnmgx926nsppmr7lcw9dlj36n4fltqgs7p98
+  identity_type: project
+  outreach: false
+  evidence:
+  - https://github.com/formstr-hq/kanban
+  - https://github.com/formstr-hq
+FIPS TypeScript and TCP libraries:
+  npub: npub1g53mukxnjkcmr94fhryzkqutdz2ukq4ks0gvy5af25rgmwsl4ngq43drvk
+  identity_type: maintainer
+  outreach: true
+  evidence:
+  - https://github.com/mmalmi/fips-tcp
+  person: Martti Malmi
+  mention_only: true
+Pacto:
+  npub: npub17mfu73mgy8fm9jn5jyepekedqph2y9pf9rf8g4gvg6ftqpxsy24q5mzhwj
+  identity_type: maintainer
+  person: daopunk
+  mention_only: true
+  outreach: true
+  evidence:
+  - https://github.com/covenant-gov/pacto-app
+  - https://github.com/daopunk
+  - https://api.github.com/repos/covenant-gov/pacto-app/contributors
+  - https://njump.me/27c61043ee0a0e25b2cfa54323b1efb0ee9bb07ea4ac85233f192e145d470d9e
+Satori:
+  npub: npub1m2jphmdkskgnvwl5gplksl9e0zwv2sldqf9mwlpz6tyymz84g9fsqr3wgu
+  identity_type: maintainer
+  person: Letdown2491
+  mention_only: true
+  outreach: true
+  evidence:
+  - https://github.com/Letdown2491/satori-android
+  - https://github.com/Letdown2491
+  - https://primal.net/geek
+  - https://primal.net/.well-known/nostr.json?name=geek
+  - https://github.com/Letdown2491/backchat
+Armada:
+  npub: npub10qdp2fc9ta6vraczxrcs8prqnv69fru2k6s2dj48gqjcylulmtjsg9arpj
+  identity_type: organization
+  display_name: Team Soapbox
+  outreach: false
+  evidence:
+  - https://github.com/soapbox-pub/armada
+  - https://njump.me/4e2e354bd2fb492de2ee65c2c4537ea406a4f4ec53413cbe4d16b61aa090d8c6
+  - https://njump.me/nevent1qqszgs64v34wmwcfrkd44qrj7tzmsj68ng5zjnknnkpjkuexvyv3jsgprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgs8sxs4yuz47axp7uprpugrs3sfkdz5379tdg9xe2n5qfvz070a4eg50v9dy
+
+Satslodeon:
+  npub: npub1k8jvsg4aqujwkfeahwex4zvvjlafwy2xq2rlrd5688qpegvprd0qdxum79
+  identity_type: project
+  outreach: true
+  evidence:
+  - https://njump.me/6161cc8893c32f427d28c45d29747206979a3bc85b216a5a270c82da511e6b31
+  - https://njump.me/aa634ad889b2a59c08a613393b270d98cda58c677297ccf56e243158e280dcbc
+  - https://njump.me/f2c9088f5ccb1907a0988aec42c0141804f0e5fc864a17ac94f8c28180149c76
+
+Postiz Nostr:
+  npub: npub1cn670f663n3ks02jnnlsvd5y88zjnefy8343ykaxs7y3nzzketrsrjwt8a
+  identity_type: maintainer
+  person: Nathan Day
+  outreach: true
+  mention_only: true
+  evidence:
+  - https://njump.me/18d1bd7fe8f8e517cb02ad1936f3bceafda744ffa2536b96988a3c7db8a5717c
+  - https://njump.me/2548cd43b22108492a8835009cf79e30bd47ac0fdf90b1190f9273df39c95ec4
+  - https://day.ag/.well-known/nostr.json?name=nathan
+
+
+fips-android:
+  npub: npub1hw6amg8p24ne08c9gdq8hhpqx0t0pwanpae9z25crn7m9uy7yarse465gr
+  identity_type: maintainer
+  person: Arjen
+  evidence:
+  - https://github.com/Origami74/fips-android/commit/0be59fd6df0cbc74272df361a2aa3b806757ea7f
+  - https://github.com/Origami74/fips-android/commit/5c5eda010c516b42b6aa44148447056fe47559c9
+  - https://njump.me/acd3a773d2503c7f2f016859056b4472f0b34878f7c1154c53115f78b13c9ec4
+  mention_only: true
+  outreach: false
+
+cvm-kv:
+  npub: npub1ye5ptcxfyyxl5vjvdjar2ua3f0hynkjzpx552mu5snj3qmx5pzjscpknpr
+  identity_type: maintainer
+  person: hzrd149
+  evidence:
+  - https://github.com/hzrd149/cvm-kv/commit/4e5e0e0977d50bde3f9034577b423bf8b81d8909
+  - https://github.com/hzrd149
+  - https://njump.me/2f1240fbb31a21d999075752057b4abdcdef56bf31243499d15158f3a08e120d
+  mention_only: true
+
+flower-cache:
+  npub: npub1ye5ptcxfyyxl5vjvdjar2ua3f0hynkjzpx552mu5snj3qmx5pzjscpknpr
+  identity_type: maintainer
+  person: hzrd149
+  evidence:
+  - https://github.com/hzrd149/flower-cache/commit/f4045baf6d5dac0a9627c6718bc0871403b640b0
+  - https://github.com/hzrd149
+  - https://njump.me/2f1240fbb31a21d999075752057b4abdcdef56bf31243499d15158f3a08e120d
+  mention_only: true

@@ -60,6 +60,7 @@ NIP-44 revision 3 was merged in December 2023 following an independent Cure53 se
 ---
 
 **Primary sources:**
+
 - [NIP-44 Specification](https://github.com/nostr-protocol/nips/blob/master/44.md)
 - [NIP-44 Reference Implementations](https://github.com/paulmillr/nip44)
 - [Cure53 Audit Report](https://cure53.de/audit-report_nip44-implementations.pdf)
@@ -67,8 +68,11 @@ NIP-44 revision 3 was merged in December 2023 following an independent Cure53 se
 - [pakstr 0.3.1](https://git.nostrdev.com/stuff/pakstr/releases/tag/v0.3.1) - Android encryption support
 - [Device pairing PR #2328](https://github.com/nostr-protocol/nips/pull/2328) - encrypted one-time device transfer channel
 - [Private location PR #2309](https://github.com/nostr-protocol/nips/pull/2309) - recipient-specific encrypted location payloads
+- [noble-ciphers 2.5.0](https://github.com/paulmillr/noble-ciphers/releases/tag/2.5.0)
 
 **Mentioned in:**
+
+- [Newsletter #52: noble-ciphers](/en/newsletters/2026-12-09-newsletter/#paulmillr-noble-ciphers)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#dmnyc-sidecar)
 - [Newsletter #47: Post-quantum signature and encryption limits](/en/newsletters/2026-11-04-newsletter/#post-quantum-event-signatures-gain-exact-validation-rules)
 - [Newsletter #46: Conduit](/en/newsletters/2026-10-28-newsletter/#conduit)

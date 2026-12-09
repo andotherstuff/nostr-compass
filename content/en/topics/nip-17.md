@@ -58,6 +58,15 @@ NIP-17 also defines inbox relay lists for private messaging. Clients can publish
 - [Code Call 0.2.66](https://github.com/tidley/nostr-codex-phone/releases/tag/v0.2.66) - encrypted remote-work requests and replies
 
 **Mentioned in:**
+- [Newsletter #52: Equinox](/en/newsletters/2026-12-09-newsletter/#newrizen-equinox)
+- [Newsletter #52: Cladonia: Nostr Notifications](/en/newsletters/2026-12-09-newsletter/#nogringo-cladonia-app)
+- [Newsletter #52: Mialuna](/en/newsletters/2026-12-09-newsletter/#lwb89dev-mialuna)
+- [Newsletter #52: SkateSpots](/en/newsletters/2026-12-09-newsletter/#skatespots)
+- [Newsletter #52: post](/en/newsletters/2026-12-09-newsletter/#imattau-post)
+- [Newsletter #52: Fujin Air](/en/newsletters/2026-12-09-newsletter/#gitraijin-fujin-air)
+- [Newsletter #52: nostr-dm-backup-delete](/en/newsletters/2026-12-09-newsletter/#mattn-nostr-dm-backup-delete)
+- [Newsletter #52: nostr-radio-kit](/en/newsletters/2026-12-09-newsletter/#smartalb-nostr-radio-kit)
+- [Newsletter #52: ona](/en/newsletters/2026-12-09-newsletter/#galetaire-ona)
 - [Newsletter #51: Local assistant bridge](/en/newsletters/2026-12-02-newsletter/#smartalb-nostr-agent-bridge)
 - [Newsletter #51: Bitchat direct messages](/en/newsletters/2026-12-02-newsletter/#permissionlesstech-bitchat)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#77elements-noornote)

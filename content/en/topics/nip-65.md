@@ -35,7 +35,7 @@ The `content` field is empty for relay list events.
 
 ## The Outbox Model
 
-NIP-65 enables a decentralized content distribution pattern called the "outbox model." Rather than everyone publishing to and reading from the same central relays, users publish to their own preferred relays and clients dynamically discover where to find each user's content.
+NIP-65 enables a decentralized content distribution pattern called the "outbox model." Users publish to their preferred relays and clients discover where to read each user's content.
 
 When Alice wants to find Bob's posts, her client first fetches Bob's kind 10002 event from any relay that has it. She then extracts the relays Bob marked for `write` since those are where he publishes. Her client subscribes to those relays for Bob's events. When Alice wants to send Bob a direct message, her client looks for his `read` relays instead and publishes the message there.
 
@@ -43,9 +43,9 @@ Clients following the outbox model maintain connections to relays listed in thei
 
 This architecture improves censorship resistance because no single relay needs to store or serve everyone's content. If one relay goes offline or blocks a user, their content remains available on their other listed relays.
 
-## Why It Matters
+## Routing behavior
 
-NIP-65 changes relay selection from a hardcoded client default into user-published routing metadata. That lets clients adapt to each account's actual publishing and reading habits instead of assuming everyone uses the same relay set.
+NIP-65 changes relay selection from a hardcoded client default into user-published routing metadata. Clients adapt to each account's published read and write preferences.
 
 It also shifts complexity to clients. To use the outbox model well, a client needs relay caching, retry logic, and fallback behavior when a relay list is missing or stale. The spec improves discoverability, but it does not remove the need for good relay selection heuristics.
 
@@ -54,6 +54,10 @@ It also shifts complexity to clients. To use the outbox model well, a client nee
 NIP-65 complements the relay hints found throughout other NIPs. When you tag someone with `["p", "pubkey", "wss://hint.relay"]`, the hint tells clients where to look for that specific reference. NIP-65 provides the authoritative, user-controlled list of preferred relays, while hints offer shortcuts embedded in individual events for faster discovery.
 
 For private messaging, NIP-65 is not the whole story. Public content routing uses kind 10002, but modern private messaging stacks often rely on separate inbox metadata such as [NIP-17](/en/topics/nip-17/) relay lists so users can keep DM routing distinct from public posting relays.
+
+## Proposed public archive relays
+
+The [December 6 archive relay list proposal](https://github.com/nostr-protocol/nips/pull/2573) lets authors opt in to advertising public relays that retain their history, independently of their read and write relay lists. It is a proposed separate event type; the kind assignment is tentative and the list does not guarantee complete history.
 
 ## Best Practices
 
@@ -70,10 +74,13 @@ Mix general-purpose relays with any specialized relays you use. For instance, yo
 ---
 
 **Primary sources:**
+- [Proposed public author archive relay list](https://github.com/nostr-protocol/nips/pull/2573)
 - [NIP-65 Specification](https://github.com/nostr-protocol/nips/blob/master/65.md)
 - [Nostrology relay observatory](https://dev.nostrolo.gy/relays) - Aggregated kind `10002` relay-list adoption and role counts
 
 **Mentioned in:**
+- [Newsletter #52: CustID](/en/newsletters/2026-12-09-newsletter/#custid)
+- [Newsletter #52: Author Archive Relay List Separates Public History From Outbox](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2573)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#imattau-ncc-browser)
 - [Newsletter #48: Streets separates outbox relay budgets](/en/newsletters/2026-11-11-newsletter/#streets)
 - [Newsletter #46: Linky](/en/newsletters/2026-10-28-newsletter/#linky)

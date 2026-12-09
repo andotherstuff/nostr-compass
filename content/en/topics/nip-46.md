@@ -44,8 +44,15 @@ The `switch_relays` method exists so the signer can move the session to a differ
 **Primary sources:**
 - [NIP-46 Specification](https://github.com/nostr-protocol/nips/blob/master/46.md)
 - [swift-nostr 0.7.0](https://github.com/yysskk/swift-nostr/releases/tag/0.7.0) - remote signer API coverage
+- [Nosnya remote-signer source](https://github.com/kojira/nosnya/commit/dc2c481383d3e9431d6b45823e91240a17bd2b4e)
 
 **Mentioned in:**
+
+- [Newsletter #52: Nosra / Nosnya](/en/newsletters/2026-12-09-newsletter/#kojira-nosra)
+- [Newsletter #52: sigport](/en/newsletters/2026-12-09-newsletter/#sandwichfarm-sigport)
+- [Newsletter #52: Unchain](/en/newsletters/2026-12-09-newsletter/#lwb89dev-unchain)
+- [Newsletter #52: Kinko](/en/newsletters/2026-12-09-newsletter/#gitraijin-kinko)
+- [Newsletter #52: nostr-bunker-relay](/en/newsletters/2026-12-09-newsletter/#nogringo-nostr-bunker-relay)
 - [Newsletter #51: diVine restores signer subscriptions](/en/newsletters/2026-12-02-newsletter/#divinevideo-divine-mobile)
 - [Newsletter #51: White Noise remote signing](/en/newsletters/2026-12-02-newsletter/#marmot-protocol-mdk)
 - [Newsletter #50: Amber shares relay subscriptions](/en/newsletters/2026-11-25-newsletter/#greenart7c3-amber)

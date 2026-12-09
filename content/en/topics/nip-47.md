@@ -40,8 +40,17 @@ NIP-44 is now the preferred encryption mode. The spec still documents NIP-04 fal
 - [NIP-44 negotiation commit](https://github.com/nostr-protocol/nips/commit/f30a43bd37e08516923b96dd0d860122c9ffe04e)
 - [Transaction-state commit](https://github.com/nostr-protocol/nips/commit/0595d438aaa163dd33ed00748026698a411a0861)
 - [LaWallet NWC 2.0.0](https://github.com/lawalletio/lawallet-nwc/releases/tag/v2.0.0) - passkey-derived Nostr keys and a standalone NWC relay bridge
+- [Nosnya NWC support](https://github.com/kojira/nosnya/commit/ea13c572b20e9e2f31116d9c009bab1b215781f5)
 
 **Mentioned in:**
+
+- [Newsletter #52: Nosra / Nosnya](/en/newsletters/2026-12-09-newsletter/#kojira-nosra)
+- [Newsletter #52: Alby Hub](/en/newsletters/2026-12-09-newsletter/#getalby-hub)
+- [Newsletter #52: Equinox](/en/newsletters/2026-12-09-newsletter/#newrizen-equinox)
+- [Newsletter #52: Allod](/en/newsletters/2026-12-09-newsletter/#allod)
+- [Newsletter #52: nwc-check](/en/newsletters/2026-12-09-newsletter/#ajaysehwal-nwc-check)
+- [Newsletter #52: lightning-identity-startos](/en/newsletters/2026-12-09-newsletter/#start9-community-lightning-identity-startos)
+- [Newsletter #52: nwc-telegram-paywall](/en/newsletters/2026-12-09-newsletter/#rolznz-nwc-telegram-paywall)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#zeusln-zeus)
 - [Newsletter #47: Alby Hub wallet app migration and notifications](/en/newsletters/2026-11-04-newsletter/#alby-hub)
 - [Newsletter #46: swift-nostr](/en/newsletters/2026-10-28-newsletter/#swift-nostr)
