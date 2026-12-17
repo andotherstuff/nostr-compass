@@ -79,6 +79,8 @@ Mix general-purpose relays with any specialized relays you use. For instance, yo
 - [Nostrology relay observatory](https://dev.nostrolo.gy/relays) - Aggregated kind `10002` relay-list adoption and role counts
 
 **Mentioned in:**
+
+- [Newsletter #53: T-Post 0.8.15](/en/newsletters/2026-12-16-newsletter/#toddsmith456-t-post)
 - [Newsletter #52: CustID](/en/newsletters/2026-12-09-newsletter/#custid)
 - [Newsletter #52: Author Archive Relay List Separates Public History From Outbox](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2573)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#imattau-ncc-browser)

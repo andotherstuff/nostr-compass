@@ -50,6 +50,8 @@ Combined with [NIP-11](/en/topics/nip-11/) metadata, clients can discover whethe
 - [algia 0.0.133](https://github.com/mattn/algia/releases/tag/v0.0.133) - relay pre-authentication
 
 **Mentioned in:**
+
+- [Newsletter #53: Fire Wisp 1.3.14](/en/newsletters/2026-12-16-newsletter/#mptfire-wisp)
 - [Newsletter #52: Nostr Vault](/en/newsletters/2026-12-09-newsletter/#btcforplebs-nostr-vault)
 - [Newsletter #52: SkateSpots](/en/newsletters/2026-12-09-newsletter/#skatespots)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#dmnyc-sidecar)

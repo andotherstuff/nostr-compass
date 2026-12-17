@@ -58,6 +58,8 @@ The [December 6 STUN proposal](https://github.com/nostr-protocol/nips/pull/2572)
 - [nostream PR #557](https://github.com/Cameri/nostream/pull/557) - Complete NIP-11 relay info parity
 
 **Mentioned in:**
+
+- [Newsletter #53: LNbits Multirelay](/en/newsletters/2026-12-16-newsletter/#lnbits-multirelay)
 - [Newsletter #52: SkateSpots](/en/newsletters/2026-12-09-newsletter/#skatespots)
 - [Newsletter #52: Relay Information Documents Could Advertise STUN Services](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2572)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#rnostr-rnostr)

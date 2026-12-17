@@ -101,6 +101,8 @@ Three December 9 draft merges extend this work with [hybrid account-identity pro
 
 **Mentioned in:**
 
+- [Newsletter #53: Transponder 0.3.0](/en/newsletters/2026-12-16-newsletter/#transponder)
+
 - [Newsletter #52: Kannu](/en/newsletters/2026-12-09-newsletter/#zululima-kannu)
 
 - [Newsletter #52: Marmot Draft Updates Push Notifications for Hybrid Group Membership](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-555)

@@ -28,6 +28,7 @@ An empty conditions string adds no constraints. Timestamp clauses constrain a fi
 
 **Mentioned in:**
 
+- [Newsletter #53: Buzz adds owner-signed grants](/en/newsletters/2026-12-16-newsletter/#block-buzz)
 
 - [Newsletter #47: Buzz defines owner-authorized agent credential routes](/en/newsletters/2026-11-04-newsletter/#buzz-defines-owner-authorized-agent-credential-routes)
 

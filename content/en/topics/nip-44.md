@@ -14,7 +14,7 @@ NIP-44 defines a versioned encryption standard for Nostr payloads, replacing the
 
 NIP-44 version 2 uses a multi-step encryption process:
 
-1. **Key Agreement**: ECDH (secp256k1) between sender and recipient public keys produces a shared secret
+1. **Key Agreement**: Each party uses their own private key and the peer's public key in secp256k1 ECDH to derive the same shared secret
 2. **Key Derivation**: HKDF-extract with SHA256 and salt `nip44-v2` creates a conversation key
 3. **Per-Message Keys**: HKDF-expand derives ChaCha key, nonce, and HMAC key from a random nonce
 4. **Padding**: Content is padded to hide message length
@@ -41,7 +41,7 @@ The output is a versioned base64 payload that goes inside a normal signed Nostr 
 
 NIP-44 is not a drop-in replacement for NIP-04 payloads. It defines an encryption format, not a direct-message event kind. Protocols such as [NIP-17](/en/topics/nip-17/) and [NIP-59](/en/topics/nip-59/) define how encrypted payloads are used in actual message flows.
 
-The plaintext input is UTF-8 text with a length from 1 to 65535 bytes. That is a real constraint for implementers: if your application needs to encrypt arbitrary binary blobs, you need an additional encoding or a different container format.
+The [version 2 plaintext format](https://github.com/nostr-protocol/nips/blob/adf7c72659a9b4e61231bbf042b9af31e66bd082/44.md) accepts UTF-8 text from 1 to 4,294,967,295 bytes. Lengths below 65,536 bytes use a two-byte prefix. Larger inputs use a six-byte prefix. Applications can set smaller resource limits. Arbitrary binary data needs an encoding or a different container format.
 
 ## Limitations
 
@@ -72,6 +72,7 @@ NIP-44 revision 3 was merged in December 2023 following an independent Cure53 se
 
 **Mentioned in:**
 
+- [Newsletter #53: NIP-82 asset declarations](/en/newsletters/2026-12-16-newsletter/#nip-deep-dive-nip-82)
 - [Newsletter #52: noble-ciphers](/en/newsletters/2026-12-09-newsletter/#paulmillr-noble-ciphers)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#dmnyc-sidecar)
 - [Newsletter #47: Post-quantum signature and encryption limits](/en/newsletters/2026-11-04-newsletter/#post-quantum-event-signatures-gain-exact-validation-rules)

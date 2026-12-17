@@ -104,6 +104,8 @@ NIP-34 splits discovery from transport. The repository data can still live on or
 - [GitWorkshop July 27 release](https://primal.net/e/869e01f9a74d98f468a66f3b83865d198a82cc718c1db36324398b1b88a17c60) - maintainer coordination and independent repository synchronization
 
 **Mentioned in:**
+
+- [Newsletter #53: Gittr](/en/newsletters/2026-12-16-newsletter/#arbadacarbayk-gittr)
 - [Newsletter #52: Hashtree](/en/newsletters/2026-12-09-newsletter/#mmalmi-hashtree)
 - [Newsletter #52: Omarchy Nostr Sync](/en/newsletters/2026-12-09-newsletter/#imattau-npack-omarchy-nostr-sync)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#vitorpamplona-amethyst)

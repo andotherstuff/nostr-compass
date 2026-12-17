@@ -54,4 +54,6 @@ In Mostr's [`transmute.ts`](https://gitlab.com/soapbox-pub/mostr/-/blob/99e94a76
 
 ## Mentioned in
 
+- [Newsletter #53: T-Post 0.8.15](/en/newsletters/2026-12-16-newsletter/#toddsmith456-t-post)
+
 - [Newsletter #45: NIP-37 and NIP-48](/en/newsletters/2026-10-21-newsletter/#nip-deep-dive-nip-37-and-nip-48)

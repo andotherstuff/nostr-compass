@@ -27,6 +27,9 @@ The [current NIP-35 text](https://github.com/nostr-protocol/nips/blob/master/35.
 - [nostr-protocol/nips commit 48674e5 (2024 renumbering)](https://github.com/nostr-protocol/nips/commit/48674e563865b1cb7bb3c5c7869d20055446f408)
 
 ## Mentioned in
+
+- [Newsletter #53: NostrFace model listing](/en/newsletters/2026-12-16-newsletter/#nostrface-nip35-model)
+- [Newsletter #53: Jumble displays BitTorrent posts](/en/newsletters/2026-12-16-newsletter/#codytseng-jumble)
 - [Newsletter #52: Torrent Peer Discovery Proposal Differs From Indexing](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2574)
 - [Newsletter #52: NIP Deep Dive: Media metadata outside relays: NIP-68 and NIP-35](/en/newsletters/2026-12-09-newsletter/#media-metadata-outside-relays)
 - [Newsletter #52: NIP-35: torrent index entries that contain no torrent files](/en/newsletters/2026-12-09-newsletter/#nip-35)

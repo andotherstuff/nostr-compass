@@ -81,6 +81,8 @@ NIP-52 does more than describe a meeting. It separates event definition, calenda
 - [PR #1752: Day-Granularity Timestamp Tag](https://github.com/nostr-protocol/nips/pull/1752)
 
 **Mentioned in:**
+
+- [Newsletter #53: Echoes Calendar](/en/newsletters/2026-12-16-newsletter/#echoes-calendar)
 - [Newsletter #52: Yawmiya](/en/newsletters/2026-12-09-newsletter/#nostrnative-yawmiya)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#cordn-msg-cordn-web)
 

@@ -68,6 +68,8 @@ Two details cause many implementation bugs. First, clients should expect differe
 - [Deterministic ordering commit](https://github.com/nostr-protocol/nips/commit/9c54549f1842245b842d8a66f3bade744da24189)
 
 **Mentioned in:**
+
+- [Newsletter #53: Granary hashes NIP-01 event IDs over compact JSON](/en/newsletters/2026-12-16-newsletter/#snarfed-granary)
 - [Newsletter #52: nostrwire](/en/newsletters/2026-12-09-newsletter/#darashi-nostrwire)
 - [Newsletter #52: Rotatable Identities Proposal Separates Root and Working Keys](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2566)
 - [Newsletter #52: Alternative Post-Quantum Proposal Uses a Migration Cutoff](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2567)

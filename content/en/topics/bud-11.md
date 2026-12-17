@@ -13,6 +13,8 @@ The owner revokes a delegation with a marker blob under their direct control. Wh
 - [Blossom PR #118: BUD-11 delegation](https://github.com/hzrd149/blossom/pull/118)
 
 **Mentioned in:**
+
+- [Newsletter #53: Fire Wisp 1.3.14](/en/newsletters/2026-12-16-newsletter/#mptfire-wisp)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#hzrd149-blossom-118)
 
 **See also:**

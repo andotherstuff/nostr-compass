@@ -62,6 +62,8 @@ In practice, users often need the same mint, or they need a swap or bridge betwe
 
 ## Mentioned in
 
+- [Newsletter #53: diVine](/en/newsletters/2026-12-16-newsletter/#divinevideo-divine-mobile)
+
 - [Newsletter #52: Hashtree](/en/newsletters/2026-12-09-newsletter/#mmalmi-hashtree)
 - [Newsletter #52: Linky](/en/newsletters/2026-12-09-newsletter/#linky-fit-linky)
 - [Newsletter #52: Mostro node, CLI and Bosstro](/en/newsletters/2026-12-09-newsletter/#mostrop2p-mostro)

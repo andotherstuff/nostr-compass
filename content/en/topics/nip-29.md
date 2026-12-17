@@ -67,6 +67,8 @@ That makes migration and forking possible, but not automatic. The same group id 
 - [Mosaico 0.1.2](https://github.com/pablof7z/mosaico/releases/tag/v0.1.2) - shared-awareness fabric for coding-agent sessions
 
 **Mentioned in:**
+
+- [Newsletter #53: Groundhog](/en/newsletters/2026-12-16-newsletter/#chebizarro-nostrc)
 - [Newsletter #52: Nostr Vault](/en/newsletters/2026-12-09-newsletter/#btcforplebs-nostr-vault)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#purrgrammer-grimoire)
 - [Newsletter #46: Mosaico](/en/newsletters/2026-10-28-newsletter/#mosaico)

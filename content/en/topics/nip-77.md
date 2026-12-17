@@ -38,6 +38,8 @@ This is especially useful for:
 - [Amethyst PR #3747](https://github.com/vitorpamplona/amethyst/pull/3747) - closes a refusal-stalled reconciliation path
 
 **Mentioned in:**
+
+- [Newsletter #53: Bigbrotr](/en/newsletters/2026-12-16-newsletter/#bigbrotr-bigbrotr)
 - [Newsletter #52: SkateSpots](/en/newsletters/2026-12-09-newsletter/#skatespots)
 - [Newsletter #52: Yawmiya](/en/newsletters/2026-12-09-newsletter/#nostrnative-yawmiya)
 - [Newsletter #50: Quartz splits weekly score reconciliation by event count](/en/newsletters/2026-11-25-newsletter/#vitorpamplona-quartz)

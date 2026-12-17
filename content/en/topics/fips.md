@@ -40,6 +40,8 @@ The Rust implementation includes UDP transport and bloom-filter-based discovery.
 
 **Mentioned in:**
 
+- [Newsletter #53: nostr-pubsub](/en/newsletters/2026-12-16-newsletter/#mmalmi-nostr-pubsub)
+
 - [Newsletter #52: Nostr Vault](/en/newsletters/2026-12-09-newsletter/#btcforplebs-nostr-vault)
 
 - [Newsletter #52: fips-android](/en/newsletters/2026-12-09-newsletter/#origami74-fips-android)

@@ -63,6 +63,8 @@ The same caution applies to relay hints and petnames. They are optional fields, 
 - [NIP-02 Specification](https://github.com/nostr-protocol/nips/blob/master/02.md)
 
 **Mentioned in:**
+
+- [Newsletter #53: Nosnya](/en/newsletters/2026-12-16-newsletter/#kojira-nosnya)
 - [Newsletter #2: NIP Deep Dive](/en/newsletters/2025-12-24-newsletter/#nip-02-follow-list)
 - [Newsletter #41: Petname clarification](/en/newsletters/2026-09-23-newsletter/#nip-02-clarifies-petnames-in-follow-lists)
 

@@ -59,6 +59,8 @@ Most major clients support NIP-05 verification:
 - [Cordn repository](https://github.com/Cordn-msg/cordn-web) - Android onboarding and NIP-05 profile links
 
 **Mentioned in:**
+
+- [Newsletter #53: LaWallet](/en/newsletters/2026-12-16-newsletter/#lawalletio-lawallet-nwc)
 - [Newsletter #52: Satori](/en/newsletters/2026-12-09-newsletter/#letdown2491-satori-android)
 - [Newsletter #52: CustID](/en/newsletters/2026-12-09-newsletter/#custid)
 - [Newsletter #52: Remedy](/en/newsletters/2026-12-09-newsletter/#derekross-remedy)

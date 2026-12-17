@@ -14,6 +14,8 @@ The ContextVM SDK carries MCP traffic over Nostr. Its open proposal [#120](https
 - [ContextVM SDK PR #120: CEP-8 conformance and failure qualification](https://github.com/ContextVM/sdk/pull/120)
 
 **Mentioned in:**
+
+- [Newsletter #53: Shopstr hides listings from search and protects escrow identities](/en/newsletters/2026-12-16-newsletter/#shopstr-eng-shopstr)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#forgesworn-bray)
 
 **See also:**
