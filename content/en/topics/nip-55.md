@@ -43,6 +43,9 @@ The [December 3 Unix socket signing proposal](https://github.com/nostr-protocol/
 - [GitWorkshop July 27 release](https://primal.net/e/869e01f9a74d98f468a66f3b83865d198a82cc718c1db36324398b1b88a17c60) - Android signer login for repository collaboration
 
 **Mentioned in:**
+
+- [Newsletter #53: NIP-82 asset declarations](/en/newsletters/2026-12-16-newsletter/#nip-deep-dive-nip-82)
+
 - [Newsletter #52: Amber](/en/newsletters/2026-12-09-newsletter/#greenart7c3-amber)
 - [Newsletter #52: Unchain](/en/newsletters/2026-12-09-newsletter/#lwb89dev-unchain)
 - [Newsletter #52: Kinko](/en/newsletters/2026-12-09-newsletter/#gitraijin-kinko)

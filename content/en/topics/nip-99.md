@@ -66,6 +66,8 @@ That flexibility also explains why current marketplace projects favor it. The sp
 
 **Mentioned in:**
 
+- [Newsletter #53: Iris Market](/en/newsletters/2026-12-16-newsletter/#irislib-iris-market)
+
 - [Newsletter #46 (2026-10-28): conduit](/en/newsletters/2026-10-28-newsletter/#conduit)
 - [Newsletter #45](/en/newsletters/2026-10-21-newsletter/#zap-cooking)
 - [Newsletter #37: Shopstr keeps remote-signer and wallet secrets out of browser storage](/en/newsletters/2026-08-26-newsletter/#shopstr-keeps-remote-signer-and-wallet-secrets-out-of-browser-storage)

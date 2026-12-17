@@ -7,7 +7,7 @@ categories:
   - Protocol
 ---
 
-NIP-91 adds AND filter semantics for tag arrays in Nostr relay subscriptions. It merged on 2026-03-03 after implementations appeared in multiple relays.
+The [open NIP-91 proposal](https://github.com/nostr-protocol/nips/pull/2252) adds AND matching for tag values in Nostr relay subscriptions. An earlier version merged on March 3, 2026, and the repository reverted it the following day.
 
 ## The Problem
 
@@ -27,7 +27,7 @@ AND filters make relay-side indexes more useful. Clients can ask a relay for a s
 
 ## Interop Notes
 
-At the time of merge, working implementations existed in nostr-rs-relay, satellite-node, worker-relay, and applesauce. The proposal was formerly numbered NIP-119 before renumbering.
+The [earlier proposal](https://github.com/nostr-protocol/nips/pull/1365) was numbered NIP-119 before renumbering. Implementations were reported in nostr-rs-relay, satellite-node, worker-relay and Applesauce. [Applesauce's current source implementation](https://github.com/hzrd149/applesauce/pull/127) identifies the open proposal when describing its compatibility path.
 
 Clients should still expect mixed support while relay adoption catches up. A practical fallback is to keep the old client-side intersection path for relays that have not implemented the new semantics yet.
 
@@ -35,8 +35,13 @@ Clients should still expect mixed support while relay adoption catches up. A pra
 
 **Primary sources:**
 - [PR #1365](https://github.com/nostr-protocol/nips/pull/1365)
+- [March 4 revert](https://github.com/nostr-protocol/nips/commit/c0398b4)
+- [Open NIP-91 proposal](https://github.com/nostr-protocol/nips/pull/2252)
+- [Applesauce AND-filter compatibility](https://github.com/hzrd149/applesauce/pull/127)
 
 **Mentioned in:**
+
+- [Newsletter #53: Applesauce](/en/newsletters/2026-12-16-newsletter/#hzrd149-applesauce)
 - [Newsletter #12: NIP Updates](/en/newsletters/2026-03-04-newsletter/#nip-updates)
 - [Newsletter #13: NIP Updates](/en/newsletters/2026-03-11-newsletter/#nip-updates)
 

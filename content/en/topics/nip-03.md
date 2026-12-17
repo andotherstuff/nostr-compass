@@ -37,6 +37,8 @@ An [October 11, 2023 commit](https://github.com/nostr-protocol/nips/commit/09ffb
 
 ## Mentioned in Newsletters
 
+- [Newsletter #53: NIP-03 timestamp draft aligns its digest with Inkan](/en/newsletters/2026-12-16-newsletter/#nostr-protocol-nips-2569)
+
 - [Newsletter #52: Bitcoin Block-Height Timestamps Proposal](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2568)
 - [Newsletter #52: OpenTimestamps Attestation Binding Revision](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2569)
 - [Newsletter #46 (2026-10-28): October 2023, events carry evidence and requests for work](/en/newsletters/2026-10-28-newsletter/#october-2023-events-carry-evidence-and-requests-for-work)

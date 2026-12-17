@@ -47,6 +47,8 @@ In February and March 2026, the project moved from implementation toward standar
 
 **Mentioned in:**
 
+- [Newsletter #53: Myco](/en/newsletters/2026-12-16-newsletter/#origami74-myco)
+
 - [Newsletter #52: cvm-kv](/en/newsletters/2026-12-09-newsletter/#hzrd149-cvm-kv)
 - [Newsletter #52: myco](/en/newsletters/2026-12-09-newsletter/#origami74-myco)
 - [Newsletter #52: Cordn coordinator and ad-hoc CVM](/en/newsletters/2026-12-09-newsletter/#cordn-msg-cordn)

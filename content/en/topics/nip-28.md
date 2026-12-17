@@ -22,6 +22,8 @@ The [September 2022 specification change](https://github.com/nostr-protocol/nips
 - [September 2022 public-chat change](https://github.com/nostr-protocol/nips/commit/3423a6dfb)
 
 **Mentioned in:**
+
+- [Newsletter #53: strfry](/en/newsletters/2026-12-16-newsletter/#hoytech-strfry)
 - [Newsletter #52: nosra](/en/newsletters/2026-12-09-newsletter/#kojira-nosra)
 - [Newsletter #51: Public channels](/en/newsletters/2026-12-02-newsletter/#nip-28)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#covenant-gov-pacto-app)

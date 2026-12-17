@@ -56,6 +56,8 @@ Blossom servers use NIP-98 to authenticate file uploads and deletions, tying sto
 
 **Mentioned in:**
 
+- [Newsletter #53: Nostream 3.18.0](/en/newsletters/2026-12-16-newsletter/#cameri-nostream)
+
 - [Newsletter #52: rust-nostr](/en/newsletters/2026-12-09-newsletter/#rust-nostr-nostr)
 - [Newsletter #52: Remedy](/en/newsletters/2026-12-09-newsletter/#derekross-remedy)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#humansinstitute-ambulando-android)

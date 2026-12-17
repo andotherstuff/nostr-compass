@@ -40,6 +40,8 @@ Expiration is a retention hint, not a revocation system. It helps align relay be
 - [NIP-40 Specification](https://github.com/nostr-protocol/nips/blob/master/40.md)
 
 **Mentioned in:**
+
+- [Newsletter #53: Getupcha lists public audio and video rooms](/en/newsletters/2026-12-16-newsletter/#kojira-getupcha)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#nbd-wtf-nostr-tools)
 - [Newsletter #48: NoorNote expiring notes](/en/newsletters/2026-11-11-newsletter/#noornote)
 - [Newsletter #46: nosfry](/en/newsletters/2026-10-28-newsletter/#nosfry)

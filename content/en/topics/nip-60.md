@@ -53,6 +53,8 @@ The spec also requires the wallet private key to stay separate from the user's N
 - [NIP-60 Specification](https://github.com/nostr-protocol/nips/blob/master/60.md)
 
 **Mentioned in:**
+
+- [Newsletter #53: rust-nostr restores Cashu and LMDB interoperability](/en/newsletters/2026-12-16-newsletter/#rust-nostr-nostr)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#soytec-napplet-soy)
 - [Newsletter #46: napplet-soy](/en/newsletters/2026-10-28-newsletter/#napplet-soy)
 - [Newsletter #3: December Recap](/en/newsletters/2025-12-31-newsletter/#december-recap-five-years-of-nostr-decembers)

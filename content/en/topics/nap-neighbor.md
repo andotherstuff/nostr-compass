@@ -14,6 +14,8 @@ A neighborhood has no membership list and no privacy boundary. Any peer can pass
 - [napplet/naps PR #147: registry change](https://github.com/napplet/naps/pull/147)
 
 **Mentioned in:**
+
+- [Newsletter #53: NAP-NEIGHBOR: add neighborhoods and addresses](/en/newsletters/2026-12-16-newsletter/#napplet-naps-146)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#napplet-naps-146)
 
 **See also:**

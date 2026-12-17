@@ -58,6 +58,8 @@ NIP-17 also defines inbox relay lists for private messaging. Clients can publish
 - [Code Call 0.2.66](https://github.com/tidley/nostr-codex-phone/releases/tag/v0.2.66) - encrypted remote-work requests and replies
 
 **Mentioned in:**
+
+- [Newsletter #53: LNbits Multirelay](/en/newsletters/2026-12-16-newsletter/#lnbits-multirelay)
 - [Newsletter #52: Equinox](/en/newsletters/2026-12-09-newsletter/#newrizen-equinox)
 - [Newsletter #52: Cladonia: Nostr Notifications](/en/newsletters/2026-12-09-newsletter/#nogringo-cladonia-app)
 - [Newsletter #52: Mialuna](/en/newsletters/2026-12-09-newsletter/#lwb89dev-mialuna)

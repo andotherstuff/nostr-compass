@@ -48,6 +48,8 @@ The `switch_relays` method exists so the signer can move the session to a differ
 
 **Mentioned in:**
 
+- [Newsletter #53: NIP-82 asset declarations](/en/newsletters/2026-12-16-newsletter/#nip-deep-dive-nip-82)
+
 - [Newsletter #52: Nosra / Nosnya](/en/newsletters/2026-12-09-newsletter/#kojira-nosra)
 - [Newsletter #52: sigport](/en/newsletters/2026-12-09-newsletter/#sandwichfarm-sigport)
 - [Newsletter #52: Unchain](/en/newsletters/2026-12-09-newsletter/#lwb89dev-unchain)

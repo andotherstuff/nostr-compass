@@ -13,6 +13,8 @@ Merged [#106](https://github.com/napplet/naps/pull/106) on `master` combines two
 - [napplet/naps PR #106](https://github.com/napplet/naps/pull/106)
 
 **Mentioned in:**
+
+- [Newsletter #53: NAP-LAUNCH: Add user-confirmed launch of a named napplet](/en/newsletters/2026-12-16-newsletter/#napplet-naps-165)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#origami74-myco)
 
 **See also:**

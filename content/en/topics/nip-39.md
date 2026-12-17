@@ -54,6 +54,8 @@ As of the current spec, identity claims live in dedicated kind 10011 events inst
 - [NIP-39 September 2026 proof update](https://github.com/nostr-protocol/nips/pull/2486)
 
 **Mentioned in:**
+
+- [Newsletter #53: LaWallet](/en/newsletters/2026-12-16-newsletter/#lawalletio-lawallet-nwc)
 - [Newsletter #47: What a shared identifier does not prove](/en/newsletters/2026-11-04-newsletter/#what-a-shared-identifier-does-not-prove)
 - [Newsletter #46: xmradar](/en/newsletters/2026-10-28-newsletter/#xmradar)
 - [Newsletter #9: NIP Updates](/en/newsletters/2026-02-11-newsletter/#nip-updates)

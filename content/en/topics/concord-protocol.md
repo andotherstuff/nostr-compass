@@ -50,6 +50,8 @@ Vector's own [v0.4.0 release notes](https://github.com/VectorPrivacy/Vector/rele
 - [Amethyst PR #3566](https://github.com/vitorpamplona/amethyst/pull/3566)
 
 **Mentioned in:**
+
+- [Newsletter #53: applesauce-concord](/en/newsletters/2026-12-16-newsletter/#hzrd149-applesauce-concord)
 - [Newsletter #50: Quartz tests Concord fixtures against Armada](/en/newsletters/2026-11-25-newsletter/#vitorpamplona-quartz)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#vectorprivacy-vector)
 - [Newsletter #39: Plektos makes private events one encrypted channel](/en/newsletters/2026-09-09-newsletter/#plektos-makes-private-events-one-encrypted-channel)

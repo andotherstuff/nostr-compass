@@ -73,6 +73,8 @@ That is why Nostr projects such as Marmot add extra rules on top of MLS. The cry
 
 ## Mentioned in
 
+- [Newsletter #53: Cordn Hermes plugin](/en/newsletters/2026-12-16-newsletter/#cordn-hermes-plugin)
+
 - [Newsletter #52: Marmot Protocol (mdk)](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-mdk)
 - [Newsletter #52: Cordn coordinator and ad-hoc CVM](/en/newsletters/2026-12-09-newsletter/#cordn-msg-cordn)
 - [Newsletter #52: mls-kmp](/en/newsletters/2026-12-09-newsletter/#vitorpamplona-mls-kmp)

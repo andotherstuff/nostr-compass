@@ -44,8 +44,11 @@ That split lets clients implement the minimum needed for basic interoperability,
 - [Code Call 0.2.66](https://github.com/tidley/nostr-codex-phone/releases/tag/v0.2.66) - encrypted Blossom attachments for remote work sessions
 - [flower-cache inventory snapshots](https://github.com/hzrd149/flower-cache/commit/f4045baf6d5dac0a9627c6718bc0871403b640b0)
 - [Nosnya photo posting](https://github.com/kojira/nosnya/commit/bd92d73fb474e3fda29003e5fc41780c6652953b)
+- [NIP-B7: Blossom URLs](https://github.com/nostr-protocol/nips/blob/adf7c72659a9b4e61231bbf042b9af31e66bd082/B7.md)
 
 **Mentioned in:**
+
+- [Newsletter #53: NIP-B7 and Blossom fallback](/en/newsletters/2026-12-16-newsletter/#nip-deep-dive-nip-b7)
 
 - [Newsletter #52: Nosra / Nosnya](/en/newsletters/2026-12-09-newsletter/#kojira-nosra)
 

@@ -37,6 +37,8 @@ Additional classification can be added with NIP-32 `l` and `L` tags, which is us
 - [NIP-56 Specification](https://github.com/nostr-protocol/nips/blob/master/56.md)
 
 **Mentioned in:**
+
+- [Newsletter #53: iris-kit shares polls, reports, articles and a Cashu wallet bridge](/en/newsletters/2026-12-16-newsletter/#mmalmi-iris-kit)
 - [Newsletter #52: Postilla](/en/newsletters/2026-12-09-newsletter/#isolabellart-postilla-android)
 - [Newsletter #52: Cladonia: Nostr Notifications](/en/newsletters/2026-12-09-newsletter/#nogringo-cladonia-app)
 - [Newsletter #46: nostream](/en/newsletters/2026-10-28-newsletter/#nostream) [Newsletter 45](/en/newsletters/2026-10-21-newsletter/#nostube),
