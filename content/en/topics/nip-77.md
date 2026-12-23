@@ -39,6 +39,8 @@ This is especially useful for:
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#0ceanslim-grain)
+
 - [Newsletter #53: Bigbrotr](/en/newsletters/2026-12-16-newsletter/#bigbrotr-bigbrotr)
 - [Newsletter #52: SkateSpots](/en/newsletters/2026-12-09-newsletter/#skatespots)
 - [Newsletter #52: Yawmiya](/en/newsletters/2026-12-09-newsletter/#nostrnative-yawmiya)

@@ -100,6 +100,8 @@ Three December 9 draft merges extend this work with [hybrid account-identity pro
 - [Kannu Linux Marmot library](https://github.com/zululima/kannu/commit/c81ed99e11b26d45516535be43117b890eefbc5b)
 
 **Mentioned in:**
+- [Newsletter #54: MiniPod 2.0 for iPhone](/en/newsletters/2026-12-23-newsletter/#minipodnet-minipod)
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#jooray-nostrautica)
 
 - [Newsletter #53: Transponder 0.3.0](/en/newsletters/2026-12-16-newsletter/#transponder)
 

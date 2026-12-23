@@ -56,6 +56,16 @@ describe("publish identity insertion", () => {
 });
 
 describe("publish mention extraction", () => {
+  test("finds project stories grouped in one paragraph", () => {
+    const body = `## Tagged Releases
+
+<a id="mosaico" data-project="Mosaico"></a>Mosaico ships a fix. <a id="amethyst" data-project="Amethyst"></a>Amethyst fixes replies.
+`;
+    const mentions = extractMentions(body, npubs);
+    expect(mentions.found.map(({ npub }) => npub).sort()).toEqual(["npub1amethyst", "npub1mosaico"]);
+    expect(mentions.missing).toEqual([]);
+  });
+
   test("treats only application-section H3 headings as projects", () => {
     const body = `## Top Stories
 

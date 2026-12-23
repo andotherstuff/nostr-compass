@@ -32,6 +32,8 @@ The retrieval guidance is also practical: when a client extracts a blob hash fro
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#mmalmi-iris-kit)
+
 - [Newsletter #53: Hashtree discovers Blossom servers and fixes repository visibility](/en/newsletters/2026-12-16-newsletter/#mmalmi-hashtree)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#humansinstitute-canopy)
 - [Newsletter #1: News](/en/newsletters/2025-12-17-newsletter/#news)

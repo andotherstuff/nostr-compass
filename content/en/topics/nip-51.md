@@ -58,6 +58,8 @@ A [September 2026 correction](https://github.com/nostr-protocol/nips/pull/2417) 
 - [Kind-collision renumbering PR #2417](https://github.com/nostr-protocol/nips/pull/2417)
 
 **Mentioned in:**
+
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#com-librenostr-android)
 - [Newsletter #51: Shareable mute sets](/en/newsletters/2026-12-02-newsletter/#nip-51-shareable-mute-sets)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#coracle-social-coracle)
 

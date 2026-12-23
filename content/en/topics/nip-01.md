@@ -69,6 +69,8 @@ Two details cause many implementation bugs. First, clients should expect differe
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#sandwichfarm-nostr-watch)
+
 - [Newsletter #53: Granary hashes NIP-01 event IDs over compact JSON](/en/newsletters/2026-12-16-newsletter/#snarfed-granary)
 - [Newsletter #52: nostrwire](/en/newsletters/2026-12-09-newsletter/#darashi-nostrwire)
 - [Newsletter #52: Rotatable Identities Proposal Separates Root and Working Keys](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2566)

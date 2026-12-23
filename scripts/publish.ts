@@ -40,6 +40,30 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
 const BASE_URL = "https://nostrcompass.org";
+const PROJECT_STORY_ANCHOR = /<a id="([\w-]+)" data-project="([^"<>\n]+)"><\/a>/g;
+
+function projectStoryLabel(value: string): string {
+  return value.replace(/&(amp|quot|lt|gt);/g, (entity) => {
+    switch (entity) {
+      case "&amp;": return "&";
+      case "&quot;": return '"';
+      case "&lt;": return "<";
+      case "&gt;": return ">";
+      default: return entity;
+    }
+  });
+}
+
+function formatInlineStories(body: string, date: string): string {
+  const anchors = new Set(Array.from(body.matchAll(PROJECT_STORY_ANCHOR), (match) => match[1]));
+  if (!anchors.size) return body;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error("Inline story links require a newsletter date.");
+  const issueUrl = `${BASE_URL}/en/newsletters/${date}-newsletter/`;
+  return body.replace(PROJECT_STORY_ANCHOR, "").replace(
+    /\]\(#([\w-]+)\)/g,
+    (link, anchor) => anchors.has(anchor) ? `](${issueUrl}#${anchor})` : link,
+  );
+}
 const NEWSLETTERS_DIR = resolve(__dirname, "../content/en/newsletters");
 const NPUBS_FILE = resolve(__dirname, "../data/npubs.yml");
 const BANNER_IMAGE =
@@ -251,8 +275,14 @@ export function extractMentions(
   // 3. Extract project names from H3 section headers, but only inside
   // application sections. Protocol/deep-dive H3s are subjects or chronology
   // labels (for example "Merged" and "July 2026"), not project mentions.
+  // Inline story anchors carry the same labels as project headings while
+  // allowing several stories to share one paragraph.
+  const storyHeadings = body.replace(
+    PROJECT_STORY_ANCHOR,
+    (_, _anchor, label) => `\n### ${projectStoryLabel(label)}\n`,
+  );
   let currentSection = "";
-  for (const line of body.split("\n")) {
+  for (const line of storyHeadings.split("\n")) {
     const h2 = line.match(/^##\s+(.+)$/);
     if (h2) {
       currentSection = h2[1].trim().toLocaleLowerCase();
@@ -546,6 +576,7 @@ function main() {
   const unresolvedIdentities = loadUnresolvedIdentities();
   const noDm = loadNoDmNpubs();
   const mentions = extractMentions(body, npubs, unresolvedIdentities, noDm);
+  body = formatInlineStories(body, frontmatter.date);
 
   // Inject nostr:npub tags into body text (NIP-27: after first link per project)
   if (!noInject) {

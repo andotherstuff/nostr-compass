@@ -80,6 +80,8 @@ Mix general-purpose relays with any specialized relays you use. For instance, yo
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#nip34-discovery-26-nostrauction-prototype)
+
 - [Newsletter #53: T-Post 0.8.15](/en/newsletters/2026-12-16-newsletter/#toddsmith456-t-post)
 - [Newsletter #52: CustID](/en/newsletters/2026-12-09-newsletter/#custid)
 - [Newsletter #52: Author Archive Relay List Separates Public History From Outbox](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2573)

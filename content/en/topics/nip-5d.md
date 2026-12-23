@@ -48,6 +48,8 @@ The separate [NAP-RENDEZVOUS proposal](https://github.com/napplet/naps/pull/163)
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#de-rtard-wisp)
+
 - [Newsletter #53: Kehto blocks network navigation before a napplet starts](/en/newsletters/2026-12-16-newsletter/#kehto-web)
 
 - [Newsletter #52: cvm-kv](/en/newsletters/2026-12-09-newsletter/#hzrd149-cvm-kv)

@@ -31,6 +31,7 @@ A long-form event uses kind `30023` with a `d` tag as a unique identifier, allow
 - [NIP-23 specification](https://github.com/nostr-protocol/nips/blob/master/23.md)
 
 **Mentioned in:**
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#rinbal-my-editor)
 
 - [Newsletter #53: iris-kit shares polls, reports, articles and a Cashu wallet bridge](/en/newsletters/2026-12-16-newsletter/#mmalmi-iris-kit)
 - [Newsletter #52: Fujin Air](/en/newsletters/2026-12-09-newsletter/#gitraijin-fujin-air)

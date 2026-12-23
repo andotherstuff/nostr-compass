@@ -105,6 +105,8 @@ NIP-34 splits discovery from transport. The repository data can still live on or
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#com-greenart7c3-malachite)
+
 - [Newsletter #53: Gittr](/en/newsletters/2026-12-16-newsletter/#arbadacarbayk-gittr)
 - [Newsletter #52: Hashtree](/en/newsletters/2026-12-09-newsletter/#mmalmi-hashtree)
 - [Newsletter #52: Omarchy Nostr Sync](/en/newsletters/2026-12-09-newsletter/#imattau-npack-omarchy-nostr-sync)

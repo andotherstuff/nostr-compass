@@ -94,6 +94,8 @@ The Nostr live-activity surface is intentionally thin: NIP-53 advertises the act
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#glima-avestruz)
+
 - [Newsletter #53: lava89 releases live event and calendar sources](/en/newsletters/2026-12-16-newsletter/#lkjsxc-lava89)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#zapcooking-frontend)
 

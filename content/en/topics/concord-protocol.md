@@ -51,6 +51,8 @@ Vector's own [v0.4.0 release notes](https://github.com/VectorPrivacy/Vector/rele
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#vitorpamplona-marmot-kmp)
+
 - [Newsletter #53: applesauce-concord](/en/newsletters/2026-12-16-newsletter/#hzrd149-applesauce-concord)
 - [Newsletter #50: Quartz tests Concord fixtures against Armada](/en/newsletters/2026-11-25-newsletter/#vitorpamplona-quartz)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#vectorprivacy-vector)

@@ -47,6 +47,9 @@ That split lets clients implement the minimum needed for basic interoperability,
 - [NIP-B7: Blossom URLs](https://github.com/nostr-protocol/nips/blob/adf7c72659a9b4e61231bbf042b9af31e66bd082/B7.md)
 
 **Mentioned in:**
+- [Newsletter #54: NIP-5A proposes directory tree roots](/en/newsletters/2026-12-23-newsletter/#nostr-protocol-nips-2588)
+
+- [Newsletter #54: Nostrcheck Server adds blob-report review](/en/newsletters/2026-12-23-newsletter/#quentintaranpino-nostrcheck-server)
 
 - [Newsletter #53: NIP-B7 and Blossom fallback](/en/newsletters/2026-12-16-newsletter/#nip-deep-dive-nip-b7)
 

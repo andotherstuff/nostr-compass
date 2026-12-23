@@ -37,6 +37,8 @@ Attribution tags are more important than they look. A `p` tag with an `author` o
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#coracle-social-coracle)
+
 - [Newsletter #53: White Noise](/en/newsletters/2026-12-16-newsletter/#marmot-protocol-whitenoise-android)
 - [Newsletter #45](/en/newsletters/2026-10-21-newsletter/#yakihonne)
 - [Newsletter #43](/en/newsletters/2026-10-07-newsletter/#tagged-releases)

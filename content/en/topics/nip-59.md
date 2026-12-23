@@ -48,6 +48,8 @@ Relays may choose not to store wrapped events for long because they are not publ
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#fiatjaf-relayer)
+
 - [Newsletter #52: Marmot Draft Defines Post-Quantum Welcome Envelopes](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-553)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#formstr-hq-nail)
 - [Newsletter #47: Post-quantum signature and gift-wrap limits](/en/newsletters/2026-11-04-newsletter/#post-quantum-event-signatures-gain-exact-validation-rules)

@@ -32,6 +32,8 @@ A [September 2026 merge](https://github.com/nostr-protocol/nips/pull/2408) added
 
 **Mentioned in:**
 
+- [Newsletter #54: Nostream adds event moderation](/en/newsletters/2026-12-23-newsletter/#cameri-nostream)
+
 - [Newsletter #53: Nostream 3.18.0](/en/newsletters/2026-12-16-newsletter/#cameri-nostream)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#vaalrl-cinderous-sdk)
 - [Newsletter #46: nosfry](/en/newsletters/2026-10-28-newsletter/#nosfry)

@@ -48,6 +48,8 @@ Another practical distinction is stability. `note` points to one immutable event
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#macos-node-nid)
+
 - [Newsletter #53: Amethyst](/en/newsletters/2026-12-16-newsletter/#vitorpamplona-amethyst)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#purrgrammer-grimoire)
 - [Newsletter #47: Post-quantum identity encoding limits](/en/newsletters/2026-11-04-newsletter/#post-quantum-event-signatures-gain-exact-validation-rules)

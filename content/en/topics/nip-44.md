@@ -72,6 +72,7 @@ NIP-44 revision 3 was merged in December 2023 following an independent Cure53 se
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#forgesworn-kithmoot)
 - [Newsletter #53: NIP-82 asset declarations](/en/newsletters/2026-12-16-newsletter/#nip-deep-dive-nip-82)
 - [Newsletter #52: noble-ciphers](/en/newsletters/2026-12-09-newsletter/#paulmillr-noble-ciphers)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#dmnyc-sidecar)
