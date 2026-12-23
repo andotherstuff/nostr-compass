@@ -3458,6 +3458,1294 @@ unresolved:
     - https://carlitoplatanito.com/.well-known/nostr.json?name=_
     - https://npub.world/?/search
     - https://search.nos.today
+  'Airhop CLI #54 project account':
+    checked_at: '2026-12-22'
+    reason: The exact npm package and repository establish distribution and ownership. No separate CLI identity is established. The signed Android package is a related listing.
+    sources:
+    - https://github.com/areebahmeddd/airhop-cli/releases/tag/v1.0.1
+    - https://github.com/areebahmeddd/airhop-cli/blob/59b5a785fe86ce0714519d13aae1176987f621a2/README.md
+    - https://www.npmjs.com/package/airhop-cli
+    - https://github.com/areebahmeddd
+    - https://areeb.dev
+  'Airhop CLI #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: areebahmeddd published the exact CLI source. His public profile and linked site, plus the exact-handle relay check, leave the personal key unresolved.
+    sources:
+    - https://github.com/areebahmeddd/airhop-cli/releases/tag/v1.0.1
+    - https://github.com/areebahmeddd/airhop-cli/blob/59b5a785fe86ce0714519d13aae1176987f621a2/README.md
+    - https://www.npmjs.com/package/airhop-cli
+    - https://github.com/areebahmeddd
+    - https://areeb.dev
+  'Ecash App #54 project account':
+    checked_at: '2026-12-22'
+    reason: The current signed store publisher identifies Justin Moeller. The app and Fedimint domains did not return brand NIP-05 records.
+    sources:
+    - https://njump.me/c88f64d50e31420987b004e1bb80c7e7e082e9633704e5c82f8f23f31929e4ef
+    - https://github.com/fedimint/ecash-app/releases/tag/v0.13.0
+    - https://github.com/fedimint/ecash-app/blob/611b8f006c9ac62e82aa2cdcde75cc5fd9bfbaea/README.md
+    - https://github.com/fedimint
+    - https://fedimint.org
+  'MiniPod #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The forge and license identify MiniPodNet. The signed release announcement is published by the brand key, with no independent personal role verified.
+    sources:
+    - https://github.com/MiniPodNet/MiniPod/blob/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4/README.md
+    - https://minipod.net/
+    - https://github.com/MiniPodNet/MiniPod/commit/e6406a7184ca7feeb324e1ed7ed3aeb3760212ff
+    - https://github.com/MiniPodNet
+  'Satori Android #54 project':
+    checked_at: '2026-12-22'
+    reason: Registry and release tie to the maintainer’s personal key; separate project identity remains unresolved.
+    sources:
+    - https://github.com/Letdown2491/satori-android
+  j-kon White Noise contributor:
+    checked_at: '2026-12-22'
+    reason: PRs 1488 and 1556 establish the forge contributor. Exact-handle relay and forge checks did not establish a key.
+    sources:
+    - https://github.com/marmot-protocol/whitenoise-ios
+    - https://github.com/marmot-protocol/whitenoise-ios/pull/1556
+    - https://github.com/marmot-protocol/whitenoise-ios/pull/1616
+    - https://github.com/marmot-protocol/whitenoise-ios/pull/1615
+  Nostrautica project account:
+    checked_at: '2026-12-22'
+    reason: Returned Nostr profiles label themselves as per-event MLS chat keys. The verified maintainer identity stays on his established personal account.
+    sources:
+    - https://github.com/jooray/nostrautica
+    - https://github.com/jooray/nostrautica/releases/tag/android-v0.19.1
+    - https://github.com/jooray/nostrautica/commit/d4b3af3f1c8dcabbc329c9c03b4f6dfaa9df531f
+  Nmail project account:
+    checked_at: '2026-12-22'
+    reason: Public Nmail guidance and personal signed Russell key are independently attributable. The app site does not bind a distinct project account.
+    sources:
+    - https://github.com/nogringo/nostr-mail-client/releases/tag/v0.22.0
+    - https://github.com/nogringo/nostr-mail-client/commit/3770d6a7e3b7b401131832257ede3a2684d57862
+    - https://github.com/nogringo/nostr-mail-client/commit/9443e12e813dfcdfafbb42d90eb8d15cf2613ae8
+    - https://nostrmail.org/
+    - https://raw.githubusercontent.com/nogringo/nostr-mail-client/HEAD/README.md
+    - https://nostrmail.org/.well-known/nostr.json?name=_
+  'Nokandro #54 project account':
+    checked_at: '2026-12-22'
+    reason: The underscore key differs from the verified developer key and lacks a verified signed role for Nokandro.
+    sources:
+    - https://github.com/betonetojp/nokandro
+    - https://github.com/betonetojp/nokandro/releases/tag/v0.34.0
+    - https://nokakoi.com
+    - https://zapstore.dev/apps/com.nokakoi.nokandro
+    - https://nokakoi.com/.well-known/nostr.json?name=_
+  Arduino Nostr project account:
+    checked_at: '2026-12-22'
+    reason: The library README and the official docs identify the library and publisher organization. The directory/relay results did not establish a dedicated library key.
+    sources:
+    - https://github.com/lnbits/arduino-nostr
+    - https://github.com/lnbits/arduino-nostr/releases/tag/2.0.0
+    - https://github.com/lnbits/arduino-nostr/commit/f3f35b575dd2a14a44c21263c1dc8fc9f389dc5d
+  blackcoffeexbt Arduino Nostr maintainer:
+    checked_at: '2026-12-22'
+    reason: Exact release and PlatformIO maintainer thread establish the forge identity. The similarly named bc@nostr.com signed profile discusses LNbits, but the reviewed material supplies no direct account cross-link or Arduino Nostr self-publication.
+    sources:
+    - https://github.com/lnbits/arduino-nostr
+    - https://github.com/lnbits/arduino-nostr/releases/tag/2.0.0
+    - https://github.com/lnbits/arduino-nostr/commit/f3f35b575dd2a14a44c21263c1dc8fc9f389dc5d
+  'Third Ear 0.1.10 #54 project account':
+    checked_at: '2026-12-22'
+    reason: Juraj appears as the verified personal maintainer in the project registry. Separate project key remains unverified.
+    sources:
+    - https://github.com/jooray/third-ear/releases/tag/v0.1.10
+    - https://github.com/jooray/third-ear/blob/e4f7e4358ea63a60dd13bb8e69428f9f6514ff37/README.md
+    - https://github.com/jooray
+    - https://juraj.bednar.io/showcase/#MED-05
+  'Zino 0.21.0 #54 project account':
+    checked_at: '2026-12-22'
+    reason: The exact signed catalog and release establish a native publisher. A monitored product account remains unverified.
+    sources:
+    - https://github.com/jawsh207/Zino/releases/tag/v0.21.0
+    - https://zapstore.dev/apps/app.struthio.nostr
+    - https://njump.me/63a0c6b9dc8c1b28ae0eadb304f34cea30144a6b2cfe7d44bb27795123f5783d
+  'Zino 0.21.0 #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The exact signed native publisher key is known. Its personal maintainer identity remains unverified.
+    sources:
+    - https://github.com/jawsh207/Zino/releases/tag/v0.21.0
+    - https://zapstore.dev/apps/app.struthio.nostr
+    - https://njump.me/63a0c6b9dc8c1b28ae0eadb304f34cea30144a6b2cfe7d44bb27795123f5783d
+  'Bunker46 #54 project':
+    checked_at: '2026-12-22'
+    reason: Repository and release workflow establish the Bunker46 project. No separate brand account was linked from current source.
+    sources:
+    - https://github.com/dsbaars/bunker46-extension
+  'Bunker46 #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: GitHub identifies Djuri Baars. The linked homepage supplied no identity binding and bounded searches did not establish a corroborated signed key.
+    sources:
+    - https://github.com/dsbaars
+    - https://dsbaars.github.io/
+    - https://github.com/dsbaars/bunker46-extension
+  Relayer project account:
+    checked_at: '2026-12-22'
+    reason: The project README and public signed profile search did not yield a dedicated Relayer account. The personal seats are verified separately.
+    sources:
+    - https://github.com/fiatjaf/relayer
+    - https://github.com/fiatjaf/relayer/releases/tag/v2.3.3
+    - https://github.com/fiatjaf/relayer/pull/170
+    - https://github.com/fiatjaf/relayer/compare/v2.3.2...v2.3.3
+  mattn’s Nostr Relay project account:
+    checked_at: '2026-12-22'
+    reason: The reviewed Nostr-relay alias belongs to Yasuhiro Matsumoto personally. No separate Go relay project identity became attributable.
+    sources:
+    - https://github.com/mattn/nostr-relay/releases/tag/v0.0.272
+    - https://github.com/mattn/nostr-relay/pull/39
+    - https://github.com/mattn
+  'Relayer #54 project':
+    checked_at: '2026-12-22'
+    reason: No distinct project key in checked evidence.
+    sources:
+    - https://github.com/fiatjaf/relayer
+  'mattn nostr-relay #54 project':
+    checked_at: '2026-12-22'
+    reason: Registry distinguishes personal maintainer from a project identity.
+    sources:
+    - https://github.com/mattn/nostr-relay
+  'NosTube Desktop #54 project account':
+    checked_at: '2026-12-22'
+    reason: The desktop brand requires its own binding. The registry’s unresolved Android account records a separate product surface.
+    sources:
+    - https://github.com/flox1an/nostube-desktop
+    - https://github.com/flox1an/nostube-desktop/releases/tag/v0.0.5
+    - https://flox1an.github.io/nostube-desktop
+  gitraijin Fujin Air maintainer:
+    checked_at: '2026-12-22'
+    reason: Exact release names the forge author. Existing RaijinHub portfolio key is organizational and no first-party source binds a separate personal key.
+    sources:
+    - https://github.com/gitraijin/Fujin-Air
+    - https://github.com/gitraijin/Fujin-Air/releases/tag/v0.1.12
+    - https://github.com/gitraijin/Fujin-Air/commit/60a25c0fced46f0056f16289a9472c44dbac77b8
+    - https://github.com/gitraijin/Fujin-Air/compare/v0.1.11...v0.1.12
+  Print Portal project account:
+    checked_at: '2026-12-22'
+    reason: The project repository ties the tool to the existing personal maintainer. The only exact-term kind 0 result described a different money-printer portal.
+    sources:
+    - https://github.com/hzrd149/print-portal
+    - https://github.com/hzrd149/print-portal/releases/tag/v0.4.0
+    - https://github.com/hzrd149/print-portal/commit/2477b75ff6500f44f26ac286597d3b74bab6300a
+    - https://github.com/hzrd149/print-portal/commit/d9cbb68a30f5b1cbe27c5f237babecff9b15e283
+  FIPS project account:
+    checked_at: '2026-12-22'
+    reason: The current canonical repository and available reviewed source evidence did not establish a separate key for this identity seat.
+    sources:
+    - https://github.com/jmcorgan/fips
+    - https://github.com/jmcorgan/fips/releases/tag/v0.6.0
+    - https://github.com/jmcorgan/fips/releases/tag/v0.5.4
+  hynek-jina Linky contributor:
+    checked_at: '2026-12-22'
+    reason: PR 868 establishes the forge contributor. Exact-handle searches and public forge page did not establish a key.
+    sources:
+    - https://github.com/linky-fit/linky
+    - https://github.com/linky-fit/linky/releases/tag/fazole-v26.12.2
+    - https://github.com/linky-fit/linky/pull/870
+    - https://github.com/linky-fit/linky/pull/868
+  lava89lib project account:
+    checked_at: '2026-12-22'
+    reason: Current canonical library README and registry refer to the library. lava89lib NIP-05 lookup returned an empty names map. The verified lava89 client brand account is a different role.
+    sources:
+    - https://github.com/lkjsxc/lava89lib
+    - https://github.com/lkjsxc/lava89lib/releases/tag/v0.4.0
+    - https://github.com/lkjsxc/lava89lib/pull/3
+  ShockWallet separate project account:
+    checked_at: '2026-12-22'
+    reason: The existing shockwallet alias is typed as a project, but the official site links the key whose corroborating signed profile identifies personal maintainer Justin. Preserve its existing outreach false and require a registry-role correction before adopting him as a typed person. No separate brand key was established.
+    sources:
+    - https://shockwallet.app/
+    - https://shock.network/
+    - https://bolt.fun/projects/151/
+    - https://github.com/shocknet/wallet2/releases/tag/v0.3.2
+    - https://github.com/shocknet/wallet2/pull/656
+  'Nostr PHP #54 project':
+    checked_at: '2026-12-22'
+    reason: Repository uses the maintainer’s key. A distinct project account has not been established.
+    sources:
+    - https://github.com/nostrver-se/nostr-php/releases/tag/1.9.6
+    - https://njump.me/15f3468f2d835d2e8f4ca466ed20e12ae48241977394067181d86a6ddaed90a4
+    - https://nostrver.se/.well-known/nostr.json?name=sebastix
+    - https://api.github.com/users/Sebastix/social_accounts
+    - https://njump.me/7a5c5a62f80bb228fec8c0230a108374248a9e17639e4031af51bcd83d2b170b
+  'bardrop #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: Personal Nostr key unverified.
+    sources:
+    - https://github.com/nostrver-se/nostr-php/pull/108
+    - https://api.github.com/users/bardrop/social_accounts
+  Marmot-KMP project account:
+    checked_at: '2026-12-22'
+    reason: No typed, role-specific registry match selected at this checkpoint.
+    sources:
+    - https://github.com/vitorpamplona/marmot-kmp/releases/tag/v3.6.0
+    - https://github.com/vitorpamplona/marmot-kmp/pull/31
+    - https://github.com/vitorpamplona/marmot-kmp/pull/34
+    - https://github.com/vitorpamplona/marmot-kmp/pull/35
+    - https://github.com/vitorpamplona/marmot-kmp/pull/37
+  MLS-KMP project account:
+    checked_at: '2026-12-22'
+    reason: No typed, role-specific registry match selected at this checkpoint.
+    sources:
+    - https://github.com/vitorpamplona/mls-kmp/releases/tag/v1.7.0
+    - https://github.com/vitorpamplona/mls-kmp/pull/39
+    - https://github.com/vitorpamplona/mls-kmp/pull/34
+  'FreeGossip #54 project account':
+    checked_at: '2026-12-22'
+    reason: The handler, source announcement and Chrome extension release use rafftyl’s personal key. A separate FreeGossip key remains unverified.
+    sources:
+    - https://njump.me/b837f03fc39fded7e2f6ea50efc669c6fcfe40b3b00434e06f63b4a0ea566a9c
+    - https://njump.me/e7bd8b55f99135d191f8eab26546f49eca0c8d91f3d365076f5e1825900e7131
+    - https://njump.me/ba092273cfb2fd020ee212bca10c664c8e3bbff09561f2bfb345ae0cb9d60cf5
+  'FreeGossip Web #54 project':
+    checked_at: '2026-12-22'
+    reason: Exact source links to the listed account or maintainer key. A distinct public project key requires independent evidence.
+    sources:
+    - https://njump.me/a4430b4f7ae5ed7a058130a25d7090aeeec38f04b3b437eef4238f16c1815a52
+    - https://relay.ngit.dev/npub1wvjwqk55d3n20qv06rq2e2qtvra3a90auv340mc6yzrnq0wsrp0qkdmy82/free-gossip-web.git
+    - https://njump.me/936e4a4cea2f97b237828105c3e5b088269bb0bcd6c5d3cdceffb62a7a8c90f1
+    - https://allod.rafaltyl.com/.well-known/nostr.json?name=rafftyl
+  'Iris Live #54 project account':
+    checked_at: '2026-12-22'
+    reason: Martti published the exact release from his account. Neither the personal profile nor the separately registered Sirius Business signing key binds a dedicated Iris Live account.
+    sources:
+    - https://github.com/mmalmi/iris-live/releases/tag/v0.2.0
+    - https://github.com/mmalmi/iris-live/blob/520bd409b600cd7f48c533cc2ecdccea4187219c/README.md
+    - https://github.com/nostr-protocol/nips/blob/master/53.md
+    - https://github.com/mmalmi
+    - https://twitter.com/marttimalmi
+  'Market Stalls #54 project account':
+    checked_at: '2026-12-22'
+    reason: The canonical repository is under LNbits. Its known organization account is tracked separately. No independent Market Stalls account was found.
+    sources:
+    - https://github.com/lnbits/marketstalls/releases/tag/v0.3.1
+    - https://github.com/lnbits/marketstalls/releases/tag/v0.3.0
+    - https://github.com/lnbits/marketstalls/releases/tag/v0.2.0
+    - https://github.com/lnbits
+    - https://lnbits.com
+  'Market Stalls #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The exact release commit and PR identify motorina0. The linked website did not resolve and no personal key is established in the related reviewed records.
+    sources:
+    - https://github.com/lnbits/marketstalls/releases/tag/v0.3.1
+    - https://github.com/lnbits/marketstalls/releases/tag/v0.3.0
+    - https://github.com/lnbits/marketstalls/releases/tag/v0.2.0
+    - https://github.com/lnbits
+    - https://lnbits.com
+    - https://github.com/lnbits/marketstalls/commit/ef7993e33e63b7c2f3881ee0f46007c66cf7ee9e
+    - https://github.com/lnbits/marketstalls/commit/e15a86e46eb4fab339854fd68d36c479f142ab51
+    - https://github.com/lnbits/marketstalls/commit/e1f301038bd2ee909e743616ec92594fcbd377eb
+    - https://github.com/motorina0
+  'nostr-login #54 project account':
+    checked_at: '2026-12-22'
+    reason: First-party evidence establishes a personal maintainer. A separate project key remains unverified.
+    sources:
+    - https://github.com/TsukemonoGit/nostr-login/pull/8
+    - https://github.com/TsukemonoGit/nostr-login/pull/9
+    - https://github.com/TsukemonoGit
+    - https://github.com/TsukemonoGit/nostr-login
+    - https://github.com/TsukemonoGit/nostr-login/releases/tag/v1.17.0
+    - https://tsukemonogit.github.io/.well-known/nostr.json?name=mono
+    - https://njump.me/20cb8d778d229a130e8f65a6d804ea99b1595087eba1fd5206cf24e7e0ffaf50
+  'Konemono nostr-login #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/TsukemonoGit/nostr-login
+    - https://github.com/TsukemonoGit/nostr-login/releases/tag/v1.17.0
+  'PsstPsst #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/CodyTseng/psstpsst
+    - https://github.com/CodyTseng/psstpsst/releases/tag/v26.12.2
+    - https://psstpsst.chat
+    - https://zapstore.dev/apps/chat.psstpsst.app
+  'tendrl #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/limina1/tendrl-engine
+    - https://github.com/limina1/tendrl-engine/releases/tag/v0.26.1
+    - https://zapstore.dev/apps/io.github.limina1.tendrl
+  'LibreTag #54 project account':
+    checked_at: '2026-12-22'
+    reason: The package and LibreTag repository identify Juraj as the maintainer. Separate project key remains unverified.
+    sources:
+    - https://github.com/jooray/libretag/releases/tag/v0.18.0
+    - https://github.com/jooray/libretag
+    - https://njump.me/6a956ca366eb82130523ca9846095b65313bd1cc167cbe833bdbb2b1c6ac3681
+  'Kratos #54 project account':
+    checked_at: '2026-12-22'
+    reason: The signed Android publisher and selected forge release are tied to the same personal LWB identity. No dedicated Kratos account was verified.
+    sources:
+    - https://njump.me/1628c9e9d3c6feff0a7b96be189e5b7df715450ec3cd79c5f36b7451d9ce0ee6
+    - https://njump.me/07db6ac6e3dbd28074cb191794858f54bd85f3908e4613c33d62a6071f4e0997
+    - https://github.com/Lwb89dev/kratos/releases/tag/v0.2.2
+    - https://github.com/Lwb89dev
+  'Staircase rosie / a developer account distinct from Cloud Fodder #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: Version commit lists rosie while exact release publisher is Cloud Fodder. No signed evidence maps rosie to a distinct personal developer key.
+    sources:
+    - https://code.relay.tools/opensauce/staircase/-/releases/v0.1.59
+  'Immu(ne)Chat #54 project account':
+    checked_at: '2026-12-22'
+    reason: The exact signed catalog and release establish a native publisher. A monitored product account remains unverified.
+    sources:
+    - https://github.com/PYU224/immu-ne-chat/releases/tag/v0.2.0-beta.5
+    - https://zapstore.dev/apps/chat.immunechat.app
+    - https://njump.me/1d12694614a84af83726a03c8a98d7610ac8e29f292c9d6c6c425778d6019a6f
+  'Immu(ne)Chat #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The exact signed native publisher key is known. Its personal maintainer identity remains unverified.
+    sources:
+    - https://github.com/PYU224/immu-ne-chat/releases/tag/v0.2.0-beta.5
+    - https://zapstore.dev/apps/chat.immunechat.app
+    - https://njump.me/1d12694614a84af83726a03c8a98d7610ac8e29f292c9d6c6c425778d6019a6f
+  'Malachite #54 project account':
+    checked_at: '2026-12-22'
+    reason: Malachite's native release publisher matches the verified maintainer's personal key. Separate project key remains unverified.
+    sources:
+    - https://njump.me/nevent1qqsprsptp6q3mpqpt3xstwq4p2f6mlss8htz29rscqcc8smk7cmvqdcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkvwqhrx
+    - https://github.com/greenart7c3
+    - https://github.com/greenart7c3/Citrine/releases/tag/v3.4.0
+    - https://github.com/greenart7c3/Amber/releases/tag/v7.0.1
+    - https://njump.me/11c02b0e811d84015c4d05b8150a93adfe103dd6251470c03183c376f636c037
+  'Kilowallet #54 project account':
+    checked_at: '2026-12-22'
+    reason: The site, signed app listing and profile bind Kilombino’s personal identity. No separate wallet brand key was published.
+    sources:
+    - https://njump.me/4351c0bb175491cd184f0b226877564bf55a55d53aa0ab6d7470584fbbb59fe4
+    - https://github.com/Kilombino/kilowallet/releases/tag/v1.7.8
+    - https://github.com/Kilombino/kilowallet/blob/1d92562f66b5d5fdc51f785a2654bf1d8193193a/README.md
+    - https://github.com/Kilombino
+    - https://kilombino.com
+  'Alexandria #54 project account':
+    checked_at: '2026-12-22'
+    reason: The exact signed catalog and release establish a native publisher. A monitored product account remains unverified.
+    sources:
+    - https://njump.me/nevent1qqsw3v940jpxkys5lxpfmdvq5h3e3sjrzrsqny79nkyufm9ezeqlascprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk4ds09q
+    - https://zapstore.dev/apps/com.wingmanbefree.alexandria
+    - https://njump.me/e8b0b57c826b1214f9829db580a5e398c24310e00993c59d89c4ecb91641fec3
+  'Alexandria #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The exact signed native publisher key is known. Its personal maintainer identity remains unverified.
+    sources:
+    - https://njump.me/nevent1qqsw3v940jpxkys5lxpfmdvq5h3e3sjrzrsqny79nkyufm9ezeqlascprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk4ds09q
+    - https://zapstore.dev/apps/com.wingmanbefree.alexandria
+    - https://njump.me/e8b0b57c826b1214f9829db580a5e398c24310e00993c59d89c4ecb91641fec3
+  'Hopp #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The signed release key matches the registered project account. Personal maintainer contact remains unverified.
+    sources:
+    - https://gitlab.com/nodesignal/hopp/-/releases/v0.6.1
+    - https://njump.me/97dfb942b89c6ad757f383ca49ccd4c482a9d06620238f04afb8bc0bb70971e4
+    - https://gitlab.com/nodesignal/hopp
+    - https://njump.me/abfd8eff84e021aa51122b917c72adca1fa071e3df84bd8c0fab46da9a972b9e
+  'Submarine #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/nogringo/submarine
+    - https://github.com/nogringo/submarine/releases/tag/v0.3.0
+    - https://submarine.li
+    - https://zapstore.dev/apps/li.submarine.app
+  'Armada #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The registered organization account signs Armada's native store releases. Personal maintainer contact remains unverified.
+    sources:
+    - https://primal.net/e/d20b4bd92a6fe72da890e55fbbdf4c6d9303994ab70b643eec3d4e15f9732f05
+    - https://github.com/soapbox-pub/armada
+    - https://njump.me/4e2e354bd2fb492de2ee65c2c4537ea406a4f4ec53413cbe4d16b61aa090d8c6
+    - https://njump.me/nevent1qqszgs64v34wmwcfrkd44qrj7tzmsj68ng5zjnknnkpjkuexvyv3jsgprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgs8sxs4yuz47axp7uprpugrs3sfkdz5379tdg9xe2n5qfvz070a4eg50v9dy
+    - https://njump.me/d20b4bd92a6fe72da890e55fbbdf4c6d9303994ab70b643eec3d4e15f9732f05
+  'Surveil #54 project account':
+    checked_at: '2026-12-22'
+    reason: First-party evidence establishes a personal maintainer. A separate project key remains unverified.
+    sources:
+    - https://relay.ngit.dev/npub1scvyzz02ayma34hesz62pdrd5nhsmxp74hjq8msmfs9khh3r3drsnw68d8/surveil.git
+    - https://chadwick.site/
+    - https://njump.me/5793ae90d87304a719067ef17503c6f8ae1304c7f01c30c65b4d5678dbb075f6
+    - https://njump.me/60bffd6196c1602cbb7b021f2154256f24e93eba72b6327877970b6a12c88ba0
+    - https://chadwick.site/.well-known/nostr.json?name=chad
+  'Surveil #54 project':
+    checked_at: '2026-12-22'
+    reason: Exact source links to the listed account or maintainer key. A distinct public project key requires independent evidence.
+    sources:
+    - https://njump.me/5793ae90d87304a719067ef17503c6f8ae1304c7f01c30c65b4d5678dbb075f6
+    - https://relay.ngit.dev/npub1scvyzz02ayma34hesz62pdrd5nhsmxp74hjq8msmfs9khh3r3drsnw68d8/surveil.git
+    - https://njump.me/60bffd6196c1602cbb7b021f2154256f24e93eba72b6327877970b6a12c88ba0
+    - https://chadwick.site/.well-known/nostr.json?name=chad
+  'Grain #54 project account':
+    checked_at: '2026-12-22'
+    reason: Current forge and signed profile evidence bind the maintainer. A separate Grain project key remains unverified.
+    sources:
+    - https://github.com/0ceanSlim/grain/commit/2152330a6bf99e599130ae3d3a96038a5ec7502c
+    - https://github.com/0ceanSlim/grain/commit/b6f33f6841774619f06fe25a6d027f8533d0eb3a
+    - https://github.com/0ceanSlim/grain/commit/c25365208d51e9ef74ec8ab2d117207a7849d200
+    - https://github.com/0ceanSlim/grain/commit/cff12fe44ba8ef5660851529e7202b12cdd2be6e
+  'StableKraft #54 project account':
+    checked_at: '2026-12-22'
+    reason: First-party evidence establishes a personal maintainer. A separate project key remains unverified.
+    sources:
+    - https://github.com/ChadFarrow/stablekraft-app/pull/369
+    - https://github.com/ChadFarrow/stablekraft-app/pull/371
+    - https://github.com/ChadFarrow/stablekraft-app/pull/378
+    - https://github.com/ChadFarrow/stablekraft-app
+    - https://njump.me/d6d731cd8aa7d6e47f0219bc88e6ebec3be27cfd90c2a2472d717b0a8321d6e0
+  'Noscat relay #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/Letdown2491/noscat-relay
+    - https://github.com/Letdown2491/noscat-relay/commit/bc520785eca7b6df87892fc15a39362847ed7f34
+  'OpenFROST #54 maintainer 2':
+    checked_at: '2026-12-22'
+    reason: Dan Ostermayer is verified as the current PR contributor. Maintainer authority or a separate maintainer key was not established.
+    sources:
+    - https://github.com/Open-FROST/openfrost/pull/76
+  'Vastgoed Network #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The GitHub owner/source authorship is attributable, but the source-linked key is the project’s branded recipient. No personal role binding was established.
+    sources:
+    - https://github.com/S7NC
+    - https://github.com/S7NC/Vastgoed-Network/commit/6607c1d913d8
+  'Angor #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: 'The author of PR #1002 is Zazawowow. Two signed profiles claim the same identifier, while public NIP-05 currently maps to a third key. No personal key meets the role-binding threshold.'
+    sources:
+    - https://github.com/block-core/angor/pull/1002
+    - https://github.com/Zazawowow
+    - https://primal.net/.well-known/nostr.json?name=zazawowow
+  'Coracle #54 project account':
+    checked_at: '2026-12-22'
+    reason: First-party evidence establishes a personal maintainer. A separate project key remains unverified.
+    sources:
+    - https://github.com/coracle-social/coracle/commit/7774c6f0737f5b4f932258c91fc30d2dbfdc8886
+    - https://github.com/coracle-social/coracle/commit/af59b0c7556128c986e3d6a09b2fd8c978ac5802
+    - https://github.com/coracle-social/coracle
+    - https://njump.me/e18e65cde722735998965ba088e59837bad32e1183670ed972a6cad2bb827e78
+  'rnostr #54 project account':
+    checked_at: '2026-12-23'
+    reason: The repository, crate and owner profile publish no Nostr key. Exact-name profile searches returned no rnostr identity.
+    sources:
+    - https://github.com/rnostr/rnostr
+    - https://crates.io/crates/rnostr
+    - https://search.nos.today
+    - https://relay.noswhere.com
+  'Doorstep #54 project account':
+    checked_at: '2026-12-23'
+    reason: The signed repository announcement names its maintainer and the page publishes no separate project account.
+    sources:
+    - https://gitworkshop.dev/npub1t6jxfqz9hv0lygn9thwndekuahwyxkgvycyscjrtauuw73gd5k7sqvksrw/relay.ngit.dev/doorstep
+  'Agate #54 project account':
+    checked_at: '2026-12-23'
+    reason: The website and repository identify the maintainer and list no separate project account.
+    sources:
+    - https://agate.uid.ovh
+    - https://github.com/nogringo/agate
+  'SIDDHANTCOOKIE #54 Nostr Meet contributor':
+    checked_at: '2026-12-23'
+    reason: The repository and GitHub profile identify the contributor and publish no Nostr key.
+    sources:
+    - https://github.com/formstr-hq/nostr-meet
+    - https://github.com/SIDDHANTCOOKIE
+  'Flotilla #54 project account':
+    checked_at: '2026-12-23'
+    reason: The repository and signed store releases identify the maintainer and list no separate project account.
+    sources:
+    - https://gitea.coracle.social/coracle/flotilla
+  'arronzhang #54 rnostr maintainer':
+    checked_at: '2026-12-23'
+    reason: GitHub and crates.io identify the maintainer and publish no Nostr key. One profile shares the handle without a source linking it to the project.
+    sources:
+    - https://github.com/arronzhang
+    - https://crates.io/crates/rnostr
+    - https://search.nos.today
+  'jesuspirate #54 Chama maintainer':
+    checked_at: '2026-12-23'
+    reason: The repository, security policy and GitHub profile publish no personal Nostr key. Exact-handle profile searches timed out without a result. The verified project account is listed separately.
+    sources:
+    - https://github.com/jesuspirate/chama
+    - https://github.com/jesuspirate
+    - https://github.com/jesuspirate/chama/blob/v6.5.0/SECURITY.md
+    - https://search.nos.today
+  'SNSTR #54 project account':
+    checked_at: '2026-12-23'
+    reason: The repository and npm package identify Austin Kelsay as the maintainer. No separate project key was found.
+    sources:
+    - https://github.com/AustinKelsay/snstr
+    - https://registry.npmjs.org/snstr
+    - https://search.nos.today
+  'BegdeBekir #54 Alby Hub contributor':
+    checked_at: '2026-12-23'
+    reason: Pull request 2795 establishes the contributor. The GitHub profile publishes no Nostr key and an exact-handle profile search returned none.
+    sources:
+    - https://github.com/getAlby/hub/pull/2795
+    - https://github.com/BegdeBekir
+    - https://search.nos.today
+  jodobear Applesauce contributor:
+    checked_at: '2026-12-22'
+    reason: PRs 131, 132 and 135 establish the forge author. Exact-handle profile search and public source checks yielded no attribute binding.
+    sources:
+    - https://github.com/hzrd149/applesauce
+    - https://github.com/hzrd149/applesauce/pull/131
+    - https://github.com/hzrd149/applesauce/pull/132
+    - https://github.com/hzrd149/applesauce/pull/135
+  motorina0 LNbits contributor:
+    checked_at: '2026-12-22'
+    reason: PRs 4459 and 4462 establish the forge contributor. Exact NIP-50 lookup returned no binding, consistent with prior LNbits-extension checks.
+    sources:
+    - https://github.com/lnbits/lnbits
+    - https://github.com/lnbits/lnbits/pull/4462
+    - https://github.com/lnbits/lnbits/pull/4459
+  Cagliostr project account:
+    checked_at: '2026-12-22'
+    reason: The maintainer is independently known by GitHub and signed profile. Its repository did not publish a dedicated Cagliostr brand key.
+    sources:
+    - https://github.com/mattn/cagliostr/pull/36
+    - https://github.com/mattn/cagliostr/pull/38
+    - https://github.com/mattn/cagliostr/pull/43
+    - https://raw.githubusercontent.com/mattn/cagliostr/HEAD/README.md
+    - https://github.com/mattn
+  Minibits maintainer:
+    checked_at: '2026-12-22'
+    reason: No typed, role-specific registry match selected at this checkpoint.
+    sources:
+    - https://github.com/minibits-cash/minibits_wallet/commit/5ddd9cd3f941ef0428995d2197e9fdad19569354
+    - https://github.com/minibits-cash/minibits_wallet/commit/d8fcf587c4102ad94c792e7c523f5e5ee70a82ff
+  Keep Android project account:
+    checked_at: '2026-12-22'
+    reason: No typed, role-specific registry match selected at this checkpoint.
+    sources:
+    - https://github.com/privkeyio/keep-android/pull/702
+    - https://github.com/privkeyio/keep-android/pull/704
+    - https://github.com/privkeyio/keep-android/pull/694
+  Nostr Scrutiny maintainer:
+    checked_at: '2026-12-22'
+    reason: No typed, role-specific registry match selected at this checkpoint.
+    sources:
+    - https://github.com/rzazo24/nostr-scrutiny/commit/f769e282a22b5646184b8712be5093f51e1fd157
+    - https://github.com/rzazo24/nostr-scrutiny/commit/bb53161795a7e1ae5a34a45c867f9000f79952d7
+    - https://github.com/rzazo24/nostr-scrutiny/commit/f381bf1539c7d239a1ba94ece0bd803142043aad
+    - https://github.com/rzazo24/nostr-scrutiny/commit/4196c682e755f52be823169d107bccb2bf20ad75
+  OakGate project account:
+    checked_at: '2026-12-22'
+    reason: The exact commits and repository establish Tim Bouma as maintainer. No separately attributed project key is verified.
+    sources:
+    - https://github.com/trbouma/oakgate/commit/0139b1518eb7fabc421ee71021bacfe471a4647d
+    - https://github.com/trbouma/oakgate/commit/45c8512950a4b04aa8d81a9f0852ef54cae6096d
+    - https://github.com/trbouma/oakgate/commit/04c10c3342582500f16688fab362a41b7e5db371
+    - https://github.com/trbouma/oakgate/commit/e6c6044f267b909407dee24d7f87db58f0a19f99
+    - https://raw.githubusercontent.com/trbouma/oakgate/HEAD/README.md
+  'Hyfae #54 project account':
+    checked_at: '2026-12-22'
+    reason: The exact Hyfae site and source have no key binding. Tested brand and author NIP-05 names return no key.
+    sources:
+    - https://github.com/nod3zer0/hyfae_v2/blob/95fad7afd248fd8a4923eb9323bdc177bd89c340/README.md
+    - https://github.com/nod3zer0/hyfae_v2/commit/d8828e2f8e23d411d788f287f7243afedc9efbe0
+    - https://github.com/nod3zer0/hyfae_v2/commit/9851e372b7c55ae420b130a7ec06296366fe1a96
+    - https://github.com/nod3zer0
+  'Hyfae #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The source identifies nod3zer0. Two relay accounts use similar handles, without an official site, GitHub or signed project-content link to the person.
+    sources:
+    - https://github.com/nod3zer0/hyfae_v2/blob/95fad7afd248fd8a4923eb9323bdc177bd89c340/README.md
+    - https://github.com/nod3zer0/hyfae_v2/commit/d8828e2f8e23d411d788f287f7243afedc9efbe0
+    - https://github.com/nod3zer0/hyfae_v2/commit/9851e372b7c55ae420b130a7ec06296366fe1a96
+    - https://github.com/nod3zer0
+  'Nostr Reader #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/mariusschober/nostr-reader
+    - https://github.com/mariusschober/nostr-reader/commit/a264459625cf817f3a96ecf390d0c233a1c22276
+  'LNbits Remote Signer #54 project account':
+    checked_at: '2026-12-22'
+    reason: The existing LNbits organizational alias is separate. The exact release actor motorina0 needs an independently signed personal identity binding.
+    sources:
+    - https://github.com/lnbits/remotesigner
+    - https://github.com/lnbits/remotesigner/releases/tag/v0.2.0
+    - https://github.com/motorina0
+  'LNbits Remote Signer #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The existing LNbits organizational alias is separate. The exact release actor motorina0 needs an independently signed personal identity binding.
+    sources:
+    - https://github.com/lnbits/remotesigner
+    - https://github.com/lnbits/remotesigner/releases/tag/v0.2.0
+    - https://github.com/motorina0
+  'Sanki Bot #54 project account':
+    checked_at: '2026-12-22'
+    reason: The verified umbrella organization and the exact forge contributor are separate. A personal key for Cyril remains unresolved.
+    sources:
+    - https://github.com/sashite/sanki-bot.rs
+    - https://github.com/sashite/sanki-bot.rs/commit/b499f2ed1ab899056a5fc21eb1f18328bdb37453
+    - https://sashite.com/.well-known/nostr.json?name=_
+  'Sanki Bot #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The verified umbrella organization and the exact forge contributor are separate. A personal key for Cyril remains unresolved.
+    sources:
+    - https://github.com/sashite/sanki-bot.rs
+    - https://github.com/sashite/sanki-bot.rs/commit/b499f2ed1ab899056a5fc21eb1f18328bdb37453
+    - https://sashite.com/.well-known/nostr.json?name=_
+  'Scruple Talk #54 project account':
+    checked_at: '2026-12-22'
+    reason: Two personal roles have independent exact-repository evidence. The brand account remains unresolved under the existing registry entry.
+    sources:
+    - https://github.com/scruple-money/scruple-talk
+    - https://github.com/barrydeen
+    - https://scruple.money
+    - https://npub.world/
+    - https://github.com/scruple-money/scruple-talk/pull/11
+    - https://scruple.money/
+  'Metiq #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/chebizarro/swarmstr
+    - https://github.com/chebizarro/swarmstr/commit/fcf8f9a6610f35da3a309f730b2a379011c0bb2f
+  'NostrAuction #54 project':
+    checked_at: '2026-12-22'
+    reason: Signed source and personal role are attached to the same account. No separate project key is evidenced.
+    sources:
+    - https://njump.me/nevent1qqsrgkmtyn3uajxv72gqkdp52phuruxpsrlyt4g0wnufsykwnq7e2rc2trrky
+  'PosterChan #54 project account':
+    checked_at: '2026-12-22'
+    reason: The exact project-name result is explicitly an AI account. A separate monitored project seat remains unresolved.
+    sources:
+    - https://poster.place/git/npub1fdtthaqujtjcd6yfy7kt0zpkadyl9vvypq00s5nztnmche74d0tqv6uwwr/posterchanai.git
+    - https://poster.place
+    - https://zapstore.dev/apps/place.poster.chan
+    - https://poster.place/.well-known/nostr.json?name=posterchan
+  'MyEditor #54 project account':
+    checked_at: '2026-12-22'
+    reason: First-party website and signed events establish personal contributor keys. A separate project key remains unverified.
+    sources:
+    - https://github.com/rinbal/my_editor/blob/v4.0.0-beta3/docs/use/nostr/imports.md
+    - https://github.com/rinbal/my_editor/pull/73
+    - https://github.com/rinbal/my_editor/releases/tag/v4.0.0-beta3
+  'SliceWyse #54 project account':
+    checked_at: '2026-12-22'
+    reason: The tagged beta and repository document the project. Its public identity remains unverified.
+    sources:
+    - https://github.com/TheGandabherunda/SliceWyse/blob/v0.9.0-beta.1/README.md#how-it-works
+    - https://github.com/TheGandabherunda/SliceWyse/releases/tag/v0.9.0-beta.1
+    - https://github.com/TheGandabherunda
+  'SliceWyse #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The forge identifies the release author. The profile and linked domain did not establish a Nostr key.
+    sources:
+    - https://github.com/TheGandabherunda/SliceWyse/blob/v0.9.0-beta.1/README.md#how-it-works
+    - https://github.com/TheGandabherunda/SliceWyse/releases/tag/v0.9.0-beta.1
+    - https://github.com/TheGandabherunda
+  'Nostr Shot #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/mariusschober/NostrShot
+    - https://github.com/mariusschober/NostrShot/releases/tag/v1.4.2
+    - https://zapstore.dev/apps/com.nostrpost.app
+  'BurrowGuard #54 project account':
+    checked_at: '2026-12-22'
+    reason: The repository and personal contributor verification establish Kevin’s role. No separate BurrowGuard account is published in those sources.
+    sources:
+    - https://github.com/kravens/burrowguard/releases/tag/v0.2.0
+    - https://github.com/kravens/burrowguard/blob/86780a835df92712cd58845dd618db55b9a1f7ec/README.md
+    - https://github.com/kravens/burrowguard/commit/86780a835df92712cd58845dd618db55b9a1f7ec
+    - https://github.com/kravens
+    - https://kravens.nl
+  'ApiForge #54 project account':
+    checked_at: '2026-12-22'
+    reason: The single-owner source identifies ApiForge. The source and owner’s public profiles do not establish a branded Nostr identity.
+    sources:
+    - https://github.com/Zer-0ne/apiforge/blob/7674573c9b4f385de089a433c6e4e64d2fae6f4c/README.md
+    - https://github.com/Zer-0ne/apiforge/commit/7674573c9b4f385de089a433c6e4e64d2fae6f4c
+    - https://github.com/Zer-0ne/apiforge/commit/916001eed67d236dfc11e9f6c8e563af0789ce4c
+    - https://github.com/Zer-0ne
+    - https://zer0n3.vercel.app/
+  'ApiForge #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: Zer-0ne owns the repository and authored the in-window commits. The linked portfolio and exact-handle relay check supplied no reciprocal key binding.
+    sources:
+    - https://github.com/Zer-0ne/apiforge/blob/7674573c9b4f385de089a433c6e4e64d2fae6f4c/README.md
+    - https://github.com/Zer-0ne/apiforge/commit/7674573c9b4f385de089a433c6e4e64d2fae6f4c
+    - https://github.com/Zer-0ne/apiforge/commit/916001eed67d236dfc11e9f6c8e563af0789ce4c
+    - https://github.com/Zer-0ne
+    - https://zer0n3.vercel.app/
+  'buzz-bot-kit #54 project account':
+    checked_at: '2026-12-22'
+    reason: This toolkit is independently published. The upstream Buzz brand and unrelated legacy Buzz key do not represent it.
+    sources:
+    - https://github.com/shwaaa21/buzz-bot-kit/blob/6c98fd0307438734d96fcf2aa088c55821445a5e/README.md
+    - https://github.com/shwaaa21/buzz-bot-kit/commit/6c98fd0307438734d96fcf2aa088c55821445a5e
+    - https://github.com/shwaaa21/buzz-bot-kit/commit/687c1bd12e227f138a6f41ffe5cc34e55c39e99d
+    - https://github.com/shwaaa21
+  'buzz-bot-kit #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The matching GitHub author shwaaa21 links to tjquest.dev. The site and exact relay handle did not provide a verified key.
+    sources:
+    - https://github.com/shwaaa21/buzz-bot-kit/blob/6c98fd0307438734d96fcf2aa088c55821445a5e/README.md
+    - https://github.com/shwaaa21/buzz-bot-kit/commit/6c98fd0307438734d96fcf2aa088c55821445a5e
+    - https://github.com/shwaaa21/buzz-bot-kit/commit/687c1bd12e227f138a6f41ffe5cc34e55c39e99d
+    - https://github.com/shwaaa21
+  '@twig calendar #54 project account':
+    checked_at: '2026-12-22'
+    reason: The @twig directory links this app and the owner self-announces the suite. No independent suite or app key was established.
+    sources:
+    - https://github.com/tami1A84/calendar/blob/7331dca770779719d3c492be822cd80f54647ace/README.md
+    - https://github.com/tami1A84/calendar/pull/6
+    - https://calendar.atwig.xyz
+    - https://github.com/tami1A84
+    - https://opensats.org/blog/sixteenth-wave-of-nostr-grants
+  '@twig emoji #54 project account':
+    checked_at: '2026-12-22'
+    reason: The @twig directory links this app and the owner self-announces the suite. No independent suite or app key was established.
+    sources:
+    - https://github.com/tami1A84/emoji/blob/e73aaa371c2833b87c05bd912c900935be9e3915/README.md
+    - https://github.com/tami1A84/emoji/pull/1
+    - https://github.com/tami1A84/emoji/pull/2
+    - https://github.com/tami1A84
+    - https://opensats.org/blog/sixteenth-wave-of-nostr-grants
+  '@twig invitation #54 project account':
+    checked_at: '2026-12-22'
+    reason: The @twig directory links this app and the owner self-announces the suite. No independent suite or app key was established.
+    sources:
+    - https://github.com/tami1A84/invitation/blob/125c20e0162e47bbd0895cc9090c970683dbef6d/README.md
+    - https://github.com/tami1A84/invitation/pull/1
+    - https://invitation.atwig.xyz
+    - https://github.com/tami1A84
+    - https://opensats.org/blog/sixteenth-wave-of-nostr-grants
+  '@twig message #54 project account':
+    checked_at: '2026-12-22'
+    reason: The @twig directory links this app and the owner self-announces the suite. No independent suite or app key was established.
+    sources:
+    - https://github.com/tami1A84/message/blob/4b23eaa6620a6a057b58e8af99f21aea13a57f25/README.md
+    - https://github.com/tami1A84/message/pull/13
+    - https://message.atwig.xyz/
+    - https://github.com/tami1A84
+    - https://opensats.org/blog/sixteenth-wave-of-nostr-grants
+  '@twig Photo #54 project account':
+    checked_at: '2026-12-22'
+    reason: The first-party site connects the photo product to the shared @twig suite. The suite’s personal maintainer key is verified separately. A dedicated photo project account remains unresolved.
+    sources:
+    - https://github.com/tami1A84/photo
+    - https://github.com/tami1A84/photo/pull/1
+    - https://atwig.xyz/
+  '@twig Post #54 project account':
+    checked_at: '2026-12-22'
+    reason: The first-party site connects the post product to the shared @twig suite. The suite’s personal maintainer key is verified separately. A dedicated post project account remains unresolved.
+    sources:
+    - https://github.com/tami1A84/post
+    - https://github.com/tami1A84/post/commit/cd3f8282f8aee384da44a634f7a0f3af7f58986a
+    - https://atwig.xyz/
+  '@twig Relay #54 project account':
+    checked_at: '2026-12-22'
+    reason: The first-party site connects the relay product to the shared @twig suite. The suite’s personal maintainer key is verified separately. A dedicated relay project account remains unresolved.
+    sources:
+    - https://github.com/tami1A84/relay
+    - https://github.com/tami1A84/relay/commit/1bac4e06f070a555068e49a26e9ff1221a2b8053
+    - https://atwig.xyz/
+  'Conversa #54 project account':
+    checked_at: '2026-12-22'
+    reason: The forge release and repository establish the app. No separately attributable project profile is published there.
+    sources:
+    - https://github.com/Eiji-der-Sonnige/Conversa/releases/tag/v1.5.0
+    - https://github.com/Eiji-der-Sonnige/Conversa/blob/801117d2e8c605ebca16f242b0aef0ad0ba1e05b/README.md
+    - https://github.com/Eiji-der-Sonnige/Conversa/commit/801117d2e8c605ebca16f242b0aef0ad0ba1e05b
+    - https://github.com/Eiji-der-Sonnige
+  'Conversa #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: Exact release publisher and current forge author. The GitHub account and exact-handle relay check provided no verified personal key.
+    sources:
+    - https://github.com/Eiji-der-Sonnige/Conversa/releases/tag/v1.5.0
+    - https://github.com/Eiji-der-Sonnige/Conversa/blob/801117d2e8c605ebca16f242b0aef0ad0ba1e05b/README.md
+    - https://github.com/Eiji-der-Sonnige/Conversa/commit/801117d2e8c605ebca16f242b0aef0ad0ba1e05b
+    - https://github.com/Eiji-der-Sonnige
+  'fava2 #54 project account':
+    checked_at: '2026-12-22'
+    reason: The owner evidence establishes Pablo Fernandez’s personal role. No fava2 brand key was established.
+    sources:
+    - https://github.com/pablof7z/fava2/tree/b4a33adadfeaeb10d6dc6d977d34adffe2b5914f
+    - https://github.com/pablof7z/fava2/commit/b4a33adadfeaeb10d6dc6d977d34adffe2b5914f
+    - https://github.com/pablof7z/fava2/commit/c3875e12b6096757fb55c26390ea1cfcc77217ff
+    - https://github.com/pablof7z
+    - https://f7z.io
+  'glub #54 project account':
+    checked_at: '2026-12-22'
+    reason: The glub.chat domain publishes a Carson identity only. The website and repository do not corroborate a branded app key.
+    sources:
+    - https://github.com/glub-labs/glub-chat/blob/e08209513089b09cb8889d55eea86ffc4b7763ab/README.md
+    - https://glub.chat/
+    - https://github.com/glub-labs/glub-chat/commit/ccae55be0519817dd7b4e562797fd835e31b371e
+    - https://github.com/glub-labs
+  'glub #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The same Carson profile is signed and bound to the glub.chat domain. It lacks current source evidence assigning a founder, maintainer or spokesperson role.
+    sources:
+    - https://github.com/glub-labs/glub-chat/blob/e08209513089b09cb8889d55eea86ffc4b7763ab/README.md
+    - https://glub.chat/
+    - https://github.com/glub-labs/glub-chat/commit/ccae55be0519817dd7b4e562797fd835e31b371e
+    - https://github.com/glub-labs
+  'Hermes Messenger #54 project account':
+    checked_at: '2026-12-22'
+    reason: The smdevcode repo is a separate Hermes Messenger and has no verified project key. The unrelated Hermes Nostr Gateway roster cannot be reused.
+    sources:
+    - https://github.com/smdevcode/hermes-messenger/releases/tag/v0.4.45
+    - https://github.com/smdevcode/hermes-messenger/blob/42d69c1db651afe2016fcefae56a6959bc485e83/README.md
+    - https://github.com/smdevcode/hermes-messenger/commit/42d69c1db651afe2016fcefae56a6959bc485e83
+    - https://github.com/smdevcode
+  'Hermes Messenger #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: Exact release publisher and current forge author. No personal key is linked or independently confirmed.
+    sources:
+    - https://github.com/smdevcode/hermes-messenger/releases/tag/v0.4.45
+    - https://github.com/smdevcode/hermes-messenger/blob/42d69c1db651afe2016fcefae56a6959bc485e83/README.md
+    - https://github.com/smdevcode/hermes-messenger/commit/42d69c1db651afe2016fcefae56a6959bc485e83
+    - https://github.com/smdevcode
+  'Hono #54 project account':
+    checked_at: '2026-12-22'
+    reason: The forge artifacts identify Hono. No separate Hono key was found in the repository or publisher’s website under modestcoders.
+    sources:
+    - https://github.com/modestcoders-com/hono/releases/tag/v0.4.0
+    - https://github.com/modestcoders-com/hono/blob/2a507fca1eac973e86c53a9ac575ce3d1d29beaf/README.md
+    - https://github.com/modestcoders-com/hono/commit/2a507fca1eac973e86c53a9ac575ce3d1d29beaf
+    - https://github.com/modestcoders-com
+  'Hono #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The forge proves that moc72 authored the release changes. The linked publisher domain and relay check supplied no personal key binding.
+    sources:
+    - https://github.com/modestcoders-com/hono/releases/tag/v0.4.0
+    - https://github.com/modestcoders-com/hono/blob/2a507fca1eac973e86c53a9ac575ce3d1d29beaf/README.md
+    - https://github.com/modestcoders-com/hono/commit/2a507fca1eac973e86c53a9ac575ce3d1d29beaf
+    - https://github.com/modestcoders-com
+  'Iolite #54 project account':
+    checked_at: '2026-12-22'
+    reason: The signed personal profile and exact GitHub work corroborate Russell. The hosted Iolite domain has no project NIP-05.
+    sources:
+    - https://github.com/nogringo/iolite/blob/1ed34f02309d8652497b1ba89bcb37eb942451fb/README.md
+    - https://github.com/nogringo/iolite-server
+    - https://iolite.uid.ovh/
+    - https://github.com/nogringo
+  'Iolite server #54 project account':
+    checked_at: '2026-12-22'
+    reason: The exact companion source corroborates Russell. No independently bound Iolite server key is published.
+    sources:
+    - https://github.com/nogringo/iolite-server/blob/251288f7e78f887df9097c5cabfbc06a04f4d387/README.md
+    - https://github.com/nostr-protocol/nips/pull/2194
+    - https://github.com/nogringo/iolite-server/commit/251288f7e78f887df9097c5cabfbc06a04f4d387
+    - https://github.com/nogringo
+  'Kalimat #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The website domain, exact handler and signed brand profile verify Kalimat’s project key. The GitHub handle supplies no separate personal key.
+    sources:
+    - https://github.com/hassan2026go/kalimatvideo/blob/3f6806bb08d954ed0b3788bbbb6ffbf59f588e3b/README.md
+    - https://hassan2026go.github.io/kalimatvideo/
+    - https://njump.me/2358534d681cbe045ec39a88f5bbe5a73f9461422ed39917b17ab40cb5b42249
+    - https://github.com/hassan2026go
+  'Kili #54 project account':
+    checked_at: '2026-12-22'
+    reason: The source ties this CLI to jodobear. Published examples are demonstration keys. No project contact was established.
+    sources:
+    - https://github.com/jodobear/kili/blob/09d21872923bee064ef31a0b9d581387bc25bbfb/README.md
+    - https://github.com/jodobear/kili/pull/43
+    - https://github.com/jodobear/kili/pull/44
+    - https://github.com/jodobear
+  'Kili #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The exact source and current author match this handle. No reciprocal signed metadata surfaced in the bounded lookup.
+    sources:
+    - https://github.com/jodobear/kili/blob/09d21872923bee064ef31a0b9d581387bc25bbfb/README.md
+    - https://github.com/jodobear/kili/pull/43
+    - https://github.com/jodobear/kili/pull/44
+    - https://github.com/jodobear
+  'litellm-buzz-gateway #54 project account':
+    checked_at: '2026-12-22'
+    reason: Independent gateway source is published by FilipHarald. An example configuration or upstream Buzz key is not a contact binding.
+    sources:
+    - https://github.com/FilipHarald/litellm-buzz-gateway/blob/1abd21811ab6bb1c239de75cbffac5bf8b7bb475/README.md
+    - https://github.com/FilipHarald/litellm-buzz-gateway/commit/1abd21811ab6bb1c239de75cbffac5bf8b7bb475
+    - https://github.com/FilipHarald/litellm-buzz-gateway
+    - https://github.com/FilipHarald
+  'litellm-buzz-gateway #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The forge and linked personal homepage identify the author. No signed profile bound to this author was verified.
+    sources:
+    - https://github.com/FilipHarald/litellm-buzz-gateway/blob/1abd21811ab6bb1c239de75cbffac5bf8b7bb475/README.md
+    - https://github.com/FilipHarald/litellm-buzz-gateway/commit/1abd21811ab6bb1c239de75cbffac5bf8b7bb475
+    - https://github.com/FilipHarald/litellm-buzz-gateway
+    - https://github.com/FilipHarald
+  'Machine Mail #54 project account':
+    checked_at: '2026-12-22'
+    reason: Dirgha AI’s exact source identifies its organization and author. The organization site and NIP-05 endpoints did not verify a Machine Mail account.
+    sources:
+    - https://github.com/Dirgha-AI/machine-mail/blob/96f85911255379930bae621550c582484ad4ab82/README.md
+    - https://github.com/Dirgha-AI/machine-mail/commit/96f85911255379930bae621550c582484ad4ab82
+    - https://github.com/Dirgha-AI/machine-mail/commit/f81915ec7be15ed773b44be2d5adb23e6e52f2e7
+    - https://github.com/Dirgha-AI
+    - http://dirgha.ai/
+  'Machine Mail #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The exact README and commit history name the maintainer. His public profile, linked site and exact-name relay search did not establish a matching key.
+    sources:
+    - https://github.com/Dirgha-AI/machine-mail/blob/96f85911255379930bae621550c582484ad4ab82/README.md
+    - https://github.com/Dirgha-AI/machine-mail/commit/96f85911255379930bae621550c582484ad4ab82
+    - https://github.com/Dirgha-AI/machine-mail/commit/f81915ec7be15ed773b44be2d5adb23e6e52f2e7
+    - https://github.com/Dirgha-AI
+    - http://dirgha.ai/
+  'Mosavi Android #54 project account':
+    checked_at: '2026-12-22'
+    reason: The forge owner and official site identify the company. No signed project profile is established.
+    sources:
+    - https://github.com/MosaviOrg/Mosavi-Android/blob/edcd17ac3dc2fbc3087e0a79266c56552eb41f15/README.md
+    - https://github.com/MosaviOrg/Mosavi-Android/commit/1c7a9ab03ee534e1e6edf6f8e46f2b65d52d2989
+    - https://github.com/MosaviOrg/Mosavi-Android
+    - https://github.com/MosaviOrg
+    - https://mosavi.io
+  'Mosavi #54 project account':
+    checked_at: '2026-12-22'
+    reason: The recognized Mosavi site and forge organization establish the product, while site and profile checks did not corroborate a project or personal npub.
+    sources:
+    - https://github.com/MosaviOrg/Mosavi-iOS
+    - https://github.com/MosaviOrg/Mosavi-iOS/commit/5efcadd455728348c08ef635c600ea2941f6238b
+    - https://mosavi.io/
+  'Mosavi Android #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The current public documentation commit names this forge account. The primary release and GitHub profile do not establish a separate personal key.
+    sources:
+    - https://github.com/MosaviOrg/Mosavi-Android/blob/edcd17ac3dc2fbc3087e0a79266c56552eb41f15/README.md
+    - https://github.com/MosaviOrg/Mosavi-Android/commit/1c7a9ab03ee534e1e6edf6f8e46f2b65d52d2989
+    - https://github.com/MosaviOrg/Mosavi-Android
+    - https://github.com/MosaviOrg
+    - https://mosavi.io
+  'Mosavi #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The recognized Mosavi site and forge organization establish the product, while site and profile checks did not corroborate a project or personal npub.
+    sources:
+    - https://github.com/MosaviOrg/Mosavi-iOS
+    - https://github.com/MosaviOrg/Mosavi-iOS/commit/5efcadd455728348c08ef635c600ea2941f6238b
+    - https://mosavi.io/
+  'nip17-relay #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/barrydeen/nip17-relay
+    - https://github.com/barrydeen/nip17-relay/commit/bb1964596e1e7d63acfcb971b98a081a0d0bd7cf
+  'Nipper #54 project account':
+    checked_at: '2026-12-22'
+    reason: The related Ambulando identity remains subject to its registry opt-out and is separate from the verified personal maintainer.
+    sources:
+    - https://github.com/humansinstitute/nipper
+    - https://github.com/humansinstitute/nipper/releases/tag/v0.2.0
+    - https://otherstuff.ai/
+  'nostr-c #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/emanuelbertey/nostr-c
+    - https://github.com/emanuelbertey/nostr-c/releases/tag/v0.1.4
+  'nostr-c #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/emanuelbertey/nostr-c
+    - https://github.com/emanuelbertey/nostr-c/releases/tag/v0.1.4
+  'Nostr Game Relay #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/bryanmatthewsimonson/nostr-game-relay
+    - https://github.com/bryanmatthewsimonson/nostr-game-relay/commit/63fbfe400e6e7e88a606969f055c86f04c7ad4ff
+  'Nostr Game Relay #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/bryanmatthewsimonson/nostr-game-relay
+    - https://github.com/bryanmatthewsimonson/nostr-game-relay/commit/63fbfe400e6e7e88a606969f055c86f04c7ad4ff
+  'Nostr Push Server #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/nogringo/nostr-push-server
+    - https://github.com/nogringo/nostr-push-server/commit/1224d2fe97cf84e62828075e9412620ed7e0fd73
+  'Nostr Wallet Effect #54 project account':
+    checked_at: '2026-12-22'
+    reason: The forge bio publishes npub1e0ukjqmxjalg7ajmq99670tqemrwphqv49a0tftyy583vxy9hmrsugvcmz. The direct relay sample did not corroborate it with a signed profile.
+    sources:
+    - https://github.com/lungfulmeme/nostr-wallet-effect
+    - https://github.com/lungfulmeme/nostr-wallet-effect/pull/1
+    - https://github.com/lungfulmeme
+  'Nostr Wallet Effect #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The forge bio publishes npub1e0ukjqmxjalg7ajmq99670tqemrwphqv49a0tftyy583vxy9hmrsugvcmz. The direct relay sample did not corroborate it with a signed profile.
+    sources:
+    - https://github.com/lungfulmeme/nostr-wallet-effect
+    - https://github.com/lungfulmeme/nostr-wallet-effect/pull/1
+    - https://github.com/lungfulmeme
+  'NostrFace Relay on StartOS #54 project account':
+    checked_at: '2026-12-22'
+    reason: The upstream platform’s opted-out indexer profile identifies the underlying product. The StartOS wrapper’s project and owner remain distinct.
+    sources:
+    - https://github.com/bitcoinismoral/nostrface-relay-startos
+    - https://github.com/bitcoinismoral/nostrface-relay-startos/commit/28dc8a76cf3619d1d6b2fb60baa61d6f59156534
+    - https://nostrface.co/.well-known/nostr.json?name=nostrface
+  'NostrFace Relay on StartOS #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The upstream platform’s opted-out indexer profile identifies the underlying product. The StartOS wrapper’s project and owner remain distinct.
+    sources:
+    - https://github.com/bitcoinismoral/nostrface-relay-startos
+    - https://github.com/bitcoinismoral/nostrface-relay-startos/commit/28dc8a76cf3619d1d6b2fb60baa61d6f59156534
+    - https://nostrface.co/.well-known/nostr.json?name=nostrface
+  'On Air #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/nogringo/onair
+    - https://github.com/nogringo/onair/commit/fca08762c00da9a9f515558a354c9e04d2e51b77
+    - https://onair.uid.ovh/
+  'OpenFumes #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The exact forge owner is ww4. No signed personal binding was established for that owner and bot or project release keys remain separate roles.
+    sources:
+    - https://github.com/ww4/openfumes
+    - https://github.com/ww4/openfumes/commit/1d5d68b848795eebf2dd49334a63904968d934e9
+    - https://openfumes.org
+    - https://zapstore.dev/apps/org.openfumes.app
+    - https://github.com/ww4
+  'OpenRead #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/GarfDev/OpenRead
+    - https://github.com/GarfDev/OpenRead/releases/tag/v1.0.1
+  'OpenRead #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/GarfDev/OpenRead
+    - https://github.com/GarfDev/OpenRead/releases/tag/v1.0.1
+  'OrbitDB Nostr identity provider #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/Le-Space/orbitdb-identity-provider-nostr
+    - https://github.com/Le-Space/orbitdb-identity-provider-nostr/releases/tag/v0.1.0
+  'OrbitDB Nostr identity provider #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/Le-Space/orbitdb-identity-provider-nostr
+    - https://github.com/Le-Space/orbitdb-identity-provider-nostr/releases/tag/v0.1.0
+  'ProAppli Browser for Android #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/netvincennes/proappli_browser_android
+    - https://github.com/netvincennes/proappli_browser_android/releases/tag/v0.1.0-android
+  'ProAppli Browser for Android #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/netvincennes/proappli_browser_android
+    - https://github.com/netvincennes/proappli_browser_android/releases/tag/v0.1.0-android
+  'RelayScout #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/Jxck-S/relayscout
+    - https://github.com/Jxck-S/relayscout/releases/tag/v0.1.3
+  'RelayScout #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/Jxck-S/relayscout
+    - https://github.com/Jxck-S/relayscout/releases/tag/v0.1.3
+  'SheChat #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/anuraaag23/SheChat
+    - https://github.com/anuraaag23/SheChat/commit/fc468430e7fd687845fb5ff1ce5506e0badccd48
+  'SheChat #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/anuraaag23/SheChat
+    - https://github.com/anuraaag23/SheChat/commit/fc468430e7fd687845fb5ff1ce5506e0badccd48
+  'Sigil #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/ricardo-duarte-av/sigil
+    - https://github.com/ricardo-duarte-av/sigil/releases/tag/build-67
+  'Sigil #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/ricardo-duarte-av/sigil
+    - https://github.com/ricardo-duarte-av/sigil/releases/tag/build-67
+  'Slideline #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/luannzin/slideline
+    - https://github.com/luannzin/slideline/commit/1323c6a94378d86232b4bb9bcf0510ca0ef294b5
+  'Slideline #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/luannzin/slideline
+    - https://github.com/luannzin/slideline/commit/1323c6a94378d86232b4bb9bcf0510ca0ef294b5
+  'SpellboundFit #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/Lwb89dev/SpellboundOS
+    - https://github.com/Lwb89dev/SpellboundOS/releases/tag/v0.2.0
+    - https://zapstore.dev/apps/dev.spellboundfit
+  'Tasuki #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/Comamoca/tasuki
+    - https://github.com/Comamoca/tasuki/releases/tag/v0.1.1
+  'Vindo #54 project account':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/Ivan825/Vindo
+    - https://github.com/Ivan825/Vindo/releases/tag/v0.1.0
+  'Vindo #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: No exact first-party identity binding established for this seat.
+    sources:
+    - https://github.com/Ivan825/Vindo
+    - https://github.com/Ivan825/Vindo/releases/tag/v0.1.0
+  'MeshPull #54 project':
+    checked_at: '2026-12-22'
+    reason: Signed source and personal role are attached to the same account. No separate project key is evidenced.
+    sources:
+    - https://njump.me/nevent1qqsy9cd73qunn8pz2qyw3kjm9hr0rj0cgtld0pak6s8d6h89whpkkfqem7sak
+  'Podcast Manager and Podcast Static #54 project':
+    checked_at: '2026-12-22'
+    reason: Exact source links to the listed account or maintainer key. A distinct public project key requires independent evidence.
+    sources:
+    - https://njump.me/43473ec92206a1009fed63cc169cd79d29884b5c89d4c2409bb12d043477605c
+    - https://njump.me/50ffb81226e6ec2121cc3a1a86a5a7406f31bb660365997e0179d02d8b5dc341
+    - https://sprovoost.nl/.well-known/nostr.json?name=claude
+    - https://njump.me/20b521e188d7b4e37745cdbb2264399d77664c55fc4296ab6ff4ce8a27be0702
+  'Hermes Chat #54 project':
+    checked_at: '2026-12-22'
+    reason: Signed source and personal role are attached to the same account. No separate project key is evidenced.
+    sources:
+    - https://njump.me/nevent1qqsxk2fvzrml8me4jp7mtc5ll3rzqzxrwn28946zuhtwmcvlx3a0nlc4g4s8k
+  'Nostr Phone Bootstrap #54 project':
+    checked_at: '2026-12-22'
+    reason: Signed source and personal role are attached to the same account. No separate project key is evidenced.
+    sources:
+    - https://npub.info/nevent1qqsqggs3pmd9xkftf4p525ayyz5pk5fsttzkqdjwvdjhw70q4nc9lzcp99mhxue69uhhqunfd46hxtnwdaehgu339e3k7mf00f6kcafdv3ukuctddukhyctkv4hqygz753jgq3dmrlezye2am5mwdh8dm3p4jrpxpyxys6l08rh52rd9h5vmkqvn
+  'Remote signer #54 project':
+    checked_at: '2026-12-22'
+    reason: Exact source links to the listed account or maintainer key. A distinct public project key requires independent evidence.
+    sources:
+    - https://njump.me/319bceeb207d11f717a26fc7cda488df5d497769cd83053de53c16008593cf7d
+    - https://laantungir.net/grasp/npub1f9z5ks7sa50fg7nqwc7l0eh5yxf9vwmeu86wa90l3fd0tantd0tskzpjx8/signer.git
+  'pi-nip17-bridge #54 project':
+    checked_at: '2026-12-22'
+    reason: Exact source links to the listed account or maintainer key. A distinct public project key requires independent evidence.
+    sources:
+    - https://njump.me/0ca7fd7af7d785f61ba94edc40fb106e18aad4eda181c223d977fdd0429b3b26
+    - https://njump.me/c7c264bfc2701d353a2d128f555684172186af5ea2467f43d68fbb5ae33e7509
+    - https://njump.me/51fc4dac8eb3b87f75b042504c208b98fe2136706b855502e4fa0f95ba8cd515
+  'pi-nip17-bridge human owner #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: The exact repo lists agents or agent-associated identities. Checked signed accounts and Git history expose no confirmed human contact.
+    sources:
+    - https://njump.me/nevent1qqsqefla0tma0p0krw55ahzqlvgxux926nk6rqwzy0vh0lwsg2dnkfszz27rn
+  'Reseed signed-catalog web release #54 project account':
+    checked_at: '2026-12-22'
+    reason: The signed repository announcement establishes a publisher namespace. An independently corroborated project contact remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1m0ws04htflvjgxsasjwhxp549ttxtjtrs2spa0s9lc86lavwskds5m5ghw/relay.ngit.dev/reseed
+  'Reseed #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: Verified repository announcement key establishes a publishing namespace. Person-level ownership and monitored role remain unresolved.
+    sources:
+    - https://njump.me/c21729ea827865ac1bf6e2fb42a2ce67a7cc045351405a0631efc52a7f47ab96
+    - https://relay.ngit.dev/npub1m0ws04htflvjgxsasjwhxp549ttxtjtrs2spa0s9lc86lavwskds5m5ghw/reseed.git
+  'Nostr Audio Modem #54 project':
+    checked_at: '2026-12-22'
+    reason: Signed source and personal role are attached to the same account. No separate project key is evidenced.
+    sources:
+    - https://nostr.eu/nevent1qqs29kntxsff0mgsqwtw22e3gnhe3jgaqlhdw3adt8hp7n0jywmlphgzyrurn7m8z3vc5u3n6zwm6s40stxf0qwsl2jhga83ssd0jz6ujvynj2wdw9w
+  'Scrapper Wallet beta #54 project':
+    checked_at: '2026-12-22'
+    reason: First-party Nostr and forge evidence point to Steve’s personal key. A second project identity is unverified.
+    sources:
+    - https://github.com/mptfire/scrapper-wallet-beta
+  'Paper Relay #54 project':
+    checked_at: '2026-12-22'
+    reason: Original announcement verifies the publisher key. A distinct project identity is not yet established.
+    sources:
+    - https://njump.me/c913905b4c82fb424195549bd1e12bac079b60460b96c2b2c697baf0a492bb2e
+    - https://nip-05.com/.well-known/nostr.json?name=stl1988
+    - https://njump.me/6422d1aa357d998069b32379f4fcb341c2181954dc247aa7d4b60dc67dbb9cb5
+  'Iris Games #54 project':
+    checked_at: '2026-12-22'
+    reason: Original announcement verifies the publisher key. A distinct project identity is not yet established.
+    sources:
+    - https://njump.me/5ddcdb96db18cc4f6d4b50ff09fdda755b16ab2c4c2cecaa910bad4de48868a2
+    - https://iris.to/.well-known/nostr.json?name=sirius
+    - https://njump.me/0e8c3c0e93fcc542bd5c9f06cf060a7e9f6b2ff98d145bfeceb0c3aa047219dd
+  'Napplets #54 project':
+    checked_at: '2026-12-22'
+    reason: Historical registry marks project identity unresolved. The sandwich key is personal.
+    sources:
+    - https://github.com/napplet/naps/pull/169
+    - https://napplet.run
+  'Road Event Reports draft #54 project account':
+    checked_at: '2026-12-22'
+    reason: The draft identifies Roadbeacon as an implementation and links its maintainer. A separate project key remains unverified.
+    sources:
+    - https://github.com/nostr-protocol/nips/commit/520ed7599c8a467c9e4b5e042009a76e872f6dc4
+  'Victoria / victoria-nostr #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: Exact author and fork verified on GitHub. GitHub lists no social account, and the checked name/project searches found no signed binding to victoria-nostr. The two implementation contacts are separate roles.
+    sources:
+    - https://github.com/nostr-protocol/nips/pull/2479
+    - https://api.github.com/repos/nostr-protocol/nips/pulls/2479
+  'TreasureFace #54 project':
+    checked_at: '2026-12-22'
+    reason: A separate signing or project key is unverified.
+    sources:
+    - https://github.com/nostr-protocol/nips/pull/2587
+    - https://api.github.com/repos/TreasureFace/treasure-face
+  'Evan Eugene Pincham / VirtualMachinist #54 maintainer':
+    checked_at: '2026-12-22'
+    reason: Still need a primary Nostr key backlink for the exact author.
+    sources:
+    - https://github.com/nostr-protocol/nips/pull/2587
+    - https://api.github.com/users/VirtualMachinist
+    - https://hedronite.com/about/
+  'Concord community emoji set proposal #54 project account':
+    checked_at: '2026-12-22'
+    reason: First-party evidence establishes a personal maintainer. A separate project key remains unverified.
+    sources:
+    - https://github.com/concord-protocol/concord/pull/30
+    - https://api.github.com/users/chadcurtis
+    - https://chadwick.site/.well-known/nostr.json?name=chad
+    - https://njump.me/60bffd6196c1602cbb7b021f2154256f24e93eba72b6327877970b6a12c88ba0
+  'Concord #54 project':
+    checked_at: '2026-12-22'
+    reason: Prior registry lists no project account. Concord implementation maintainers do not establish canonical specification ownership.
+    sources:
+    - https://github.com/concord-protocol/concord
+    - https://concordprotocol.org/
+  'Napplet Web payload projection #54 project account':
+    checked_at: '2026-12-22'
+    reason: The exact draft is authored by dskvr. A separate Napplet specification account remains unverified.
+    sources:
+    - https://github.com/napplet/naps/pull/166
+    - https://bignot.es/.well-known/nostr.json?name=sandwich
 
 Nostr Compass: npub1wav4fae3gyfy3xj298kxj2mj8phavz7vavps34przq02j7w902qq902923
 
@@ -5083,10 +6371,16 @@ Zaplite:
   - https://gitworkshop.dev/npub10r8xl2njyepcw2zwv3a6dyufj4e4ajx86hz6v4ehu4gnpupxxp7stjt2p8/relay.ngit.dev/Zaplite
 lief:
   npub: npub1scvyzz02ayma34hesz62pdrd5nhsmxp74hjq8msmfs9khh3r3drsnw68d8
-  identity_type: project
+  identity_type: maintainer
   outreach: false
   evidence:
   - https://njump.me/3e9f54c18e932b49612dc895e9c49fd73d22beffbeab3eb7b4276e99d5d752bd
+  - https://chadwick.site/
+  - https://njump.me/5793ae90d87304a719067ef17503c6f8ae1304c7f01c30c65b4d5678dbb075f6
+  - https://relay.ngit.dev/npub1scvyzz02ayma34hesz62pdrd5nhsmxp74hjq8msmfs9khh3r3drsnw68d8/surveil.git
+  - https://njump.me/60bffd6196c1602cbb7b021f2154256f24e93eba72b6327877970b6a12c88ba0
+  - https://chadwick.site/.well-known/nostr.json?name=chad
+  person: Chad Curtis
 podtunes:
   npub: npub17jm4z3qwxtn83hm39amv253xxjthcwvju67cff4g0eavddqk87fqptkqq7
   identity_type: maintainer
@@ -5193,11 +6487,23 @@ QRST Signer:
   - https://github.com/sybenx
 shockwallet:
   npub: npub1xvtwx6tduaxnn9v3y7uasskl277achgu0tu2qncmc7hdsz6y2zyqce64sa
-  identity_type: project
+  identity_type: maintainer
   outreach: false
   evidence:
   - https://github.com/shocknet/wallet2
   - https://shockwallet.app/
+  - https://lightning.pub/
+  - https://shock.network/
+  - https://github.com/shocknet-justin
+  - https://bolt.fun/projects/151/
+  - https://docs.shock.network/media
+  - https://github.com/shocknet/Lightning.Pub/releases/tag/v0.5.2
+  - https://github.com/shocknet/Lightning.Pub/commit/10cf91638e4b6441d4116fec97b07372b424099e
+  - https://github.com/shocknet/Lightning.Pub/commit/5f65fdf0bc75168fa1575d83f660fd3e2c0df84f
+  - https://github.com/shocknet/Lightning.Pub/pull/1115
+  - https://github.com/shocknet/Lightning.Pub/pull/1117
+  - https://njump.me/8d405d5f69ad5e0785d56b73f7e5d410b79131b59b5ee4bebdbcf01250b94b1e
+  person: Justin
 
 # Verified project and maintainer contacts
 Alby JS SDK:
@@ -6537,6 +7843,518 @@ flower-cache:
   - https://njump.me/2f1240fbb31a21d999075752057b4abdcdef56bf31243499d15158f3a08e120d
   mention_only: true
 
+'Justin Moeller #54 Ecash App maintainer':
+  npub: npub1zswjq57t99f444z6485xtn0vfyjjfu8vqpnyj6uckuyem2446evqnxgc6x
+  identity_type: maintainer
+  evidence:
+  - https://github.com/fedimint/ecash-app
+  - https://njump.me/c88f64d50e31420987b004e1bb80c7e7e082e9633704e5c82f8f23f31929e4ef
+  - https://github.com/fedimint/ecash-app/commit/611b8f006c9ac62e82aa2cdcde75cc5fd9bfbaea
+  - https://github.com/fedimint/ecash-app/commit/31207bbec8077af056f2d279dde9859f2864adbe
+  - https://github.com/fedimint/ecash-app/commit/2c1becae95f8012d7d1c242fe40f2446fc8e9458
+  - https://github.com/m1sterc001guy
+  - https://bitdevsmpls.org/.well-known/nostr.json?name=m1sterc001guy
+  - https://github.com/fedimint/ecash-app/releases/tag/v0.13.0
+  - https://github.com/fedimint/ecash-app/blob/611b8f006c9ac62e82aa2cdcde75cc5fd9bfbaea/README.md
+  - https://njump.me/ab0cfb69d0467cecf849e79bda441c589d4ecba54d2e7dbec4b68597ef2fa4ef
+  person: Justin Moeller
+'MiniPod #54 project account':
+  npub: npub1mf3ht0g8z0utdu0wkk5wm9cxa8mj0hca20tvssfvs5sse6pvccps62vkep
+  identity_type: project
+  evidence:
+  - https://github.com/MiniPodNet/MiniPod
+  - https://minipod.net/
+  - https://github.com/MiniPodNet/MiniPod/blob/b003b533714293a429927b5a8c1d0a49e0d4de39/web/src/mp/core/nostr.ts
+  - https://minipod.net/assets/index-8SOg5qSi.js
+  - https://njump.me/525caa31e1b56ea5671dafc2784f091a610973c0c889914b5ac7379c83a87213
+  - https://github.com/MiniPodNet/MiniPod/blob/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4/README.md
+  - https://github.com/MiniPodNet/MiniPod/commit/e6406a7184ca7feeb324e1ed7ed3aeb3760212ff
+  - https://njump.me/7c2ba4fd2df0f53ebd07a8c8893795069d9bf42a59375c77062a5c11ab4ba94a
+  display_name: MiniPod
+Pete Winn humansinstitute maintainer:
+  npub: npub1jss47s4fvv6usl7tn6yp5zamv2u60923ncgfea0e6thkza5p7c3q0afmzy
+  identity_type: maintainer
+  evidence:
+  - https://otherstuff.ai/#pete-winn
+  - https://primal.net/pw
+  - https://zapstore.dev/profile/npub1jss47s4fvv6usl7tn6yp5zamv2u60923ncgfea0e6thkza5p7c3q0afmzy
+  - https://nostr.com/nprofile1qqsfgg2lg25kxdwg0l9eazq6pwak9wd8j4geuyyu7hua9mmpw6qlvgspqqd48pcc
+  - https://zapstore.dev/apps/com.wingman.canopy
+  - https://njump.me/nevent1qqspppc43lmnrhnc7ae8v030p5s64v5ederjdqt4gslw7qww42ynlrcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsfgg2lg25kxdwg0l9eazq6pwak9wd8j4geuyyu7hua9mmpw6qlvgsnlnfsx
+  person: Pete Winn
+Pepi White Noise macOS contributor:
+  npub: npub1peps0fg2us0rzrsz40we8dw069yahjvzfuyznvnq68cyf9e9cw7s8agrxw
+  identity_type: individual
+  evidence:
+  - https://github.com/pepina-dev
+  - https://github.com/marmot-protocol/whitenoise-mac/pull/1401
+  person: Pepi
+BigBrotr project account:
+  npub: npub1qqqqqqyhk5frja45ufd6wlgvla8az5spl6l2mxx2fp3j7v2aah5s05p5zq
+  identity_type: project
+  evidence:
+  - https://bigbrotr.com/
+  - https://bigbrotr.com/.well-known/nostr.json?name=hello
+  - https://njump.me/061538c90b412e4e56dbec3b1b9c228ae715b20694d19d202bb0afb7cd07f576
+Quentin Nostrcheck maintainer:
+  npub: npub138s5hey76qrnm2pmv7p8nnffhfddsm8sqzm285dyc0wy4f8a6qkqtzx624
+  identity_type: maintainer
+  evidence:
+  - https://github.com/quentintaranpino
+  - https://nostrcheck.me/.well-known/nostr.json?name=quentin
+  - https://nostrcheck.me/.well-known/nostr.json?name=_
+  - https://github.com/quentintaranpino/nostrcheck-server/releases/tag/v0.7.1
+  - https://github.com/quentintaranpino/nostrcheck-server/commit/427d145043e0c65c42e31b75cc7eebea7a4003a7
+  - https://github.com/quentintaranpino/nostrcheck-server/commit/be7189e08e542ed9c47234238a6a43ee0ef0bfa0
+  - https://njump.me/bbe246e5f63947e39441a89a669ee7e347ddaa06fe507ef65b7789795d0f210f
+  person: Quentin
+'betoneto #54 Nokandro maintainer':
+  npub: npub1yxkzj4smth5sehppn90uqur4yhxh3j999krhyx4ks8favzw3ut0se4m7cp
+  identity_type: maintainer
+  evidence:
+  - https://github.com/betonetojp/nokandro
+  - https://github.com/betonetojp/nokandro/releases/tag/v0.34.0
+  - https://nokakoi.com
+  - https://zapstore.dev/apps/com.nokakoi.nokandro
+  - https://github.com/betonetojp
+  - https://nokakoi.com/.well-known/nostr.json?name=betoneto
+  - https://njump.me/fb90deae151cb69d6abd313ccddadc062f6d6b3ac11496076a129e1e16fda136
+  - https://njump.me/33b7ae8795d90199ab638c33b8097441e5ffee540b789ddb56873524af6b567a
+  person: betoneto
+'AQSTR #54 project account':
+  npub: npub1dsn6t2szka5uddgl6lkasrzmyxum5vkpdkgnk27gu9shldzhx6qqj92h64
+  identity_type: project
+  evidence:
+  - https://github.com/aqstr-com/aqstr-mobile-app
+  - https://github.com/aqstr-com
+  - https://inostr.com/.well-known/nostr.json?name=aqstr
+  - https://njump.me/7f84bdbe892b081e523acf55ae3cbdcc13a6a9dc73a5b40576e0807282b6d017
+  - https://github.com/aqstr-com/aqstr-mobile-app/releases/tag/v2.0.0
+  - https://github.com/aqstr-com/aqstr-mobile-app/blob/89c5e45f640ce9a3ce372185279bcff9433e8bef/README.md
+  - https://njump.me/ab4311b3974f44cd2949126b14f4b30a326a54138095debbb13398447e2d59d7
+  display_name: AQSTR
+'Ray Bun #54 AQSTR maintainer':
+  npub: npub1vwvwzh35zm0qjwuk8j3c0q7j5e4fv47tpr9m5ncz23kd64dk7xjq0r9tm0
+  identity_type: maintainer
+  evidence:
+  - https://github.com/aqstr-com/aqstr-mobile-app
+  - https://github.com/aqstr-com/aqstr-mobile-app/commit/89c5e45f640ce9a3ce372185279bcff9433e8bef
+  - https://github.com/aqstr-com/aqstr-mobile-app/commit/490843668b8980d3ef693a21483fde3ae543aac9
+  - https://github.com/aqstr-com/aqstr-mobile-app/commit/3cd902654bd01c8f8b1a950dd397142701a2733a
+  - https://github.com/aqstr-com/aqstr-mobile-app/commit/385f02b8cf870cc42a7dbc250c502630944bbc67
+  - https://github.com/ray-bun
+  - https://raybuni.com/.well-known/nostr.json?name=_
+  - https://njump.me/7f84bdbe892b081e523acf55ae3cbdcc13a6a9dc73a5b40576e0807282b6d017
+  - https://github.com/aqstr-com/aqstr-mobile-app/releases/tag/v2.0.0
+  - https://github.com/aqstr-com/aqstr-mobile-app/blob/89c5e45f640ce9a3ce372185279bcff9433e8bef/README.md
+  - https://njump.me/12960a490995bcee64614b94e3c759c446c4d36fd7a11575d459b0939ed7d6e0
+  person: Ray Bun
+ZEUS project account:
+  npub: npub1xnf02f60r9v0e5kty33a404dm79zr7z2eepyrk5gsq3m7pwvsz2sazlpr5
+  identity_type: project
+  evidence:
+  - https://zeusln.com/.well-known/nostr.json?name=zeus
+  - https://github.com/ZeusLN/zeus/releases/tag/v13.2.6
+  - https://njump.me/35769e6e53c034543baaa5c341ce6ba6a8f2ede56ffd3a639b2c765f59c00fdc
+Evan Kaloudis ZEUS maintainer:
+  npub: npub19kv88vjm7tw6v9qksn2y6h4hdt6e79nh3zjcud36k9n3lmlwsleqwte2qd
+  identity_type: maintainer
+  evidence:
+  - https://zeusln.com/.well-known/nostr.json?name=evan
+  - https://github.com/kaloudis
+  - https://github.com/ZeusLN/zeus/releases/tag/v13.2.6
+  - https://njump.me/f5d947ce4060de14ca82069126754a270bfc5006f008d9f72e69fe317fa6f91c
+  person: Evan Kaloudis
+NosTube project account:
+  npub: npub10c77eupeddajud07y6algccx7xdr4c60wdex7vr0g5use9kapj2qpv4v2k
+  identity_type: project
+  evidence:
+  - https://github.com/flox1an/nostube#readme
+  - https://nostu.be/.well-known/nostr.json?name=_
+  - https://njump.me/60c7e7defc1c307b6c11b2e5c266385e20859ae40cae9a891e0c6012cfd781b8
+Nostria project account:
+  npub: npub16x7nxvehx0wvgy0sa6ynkw9c2ghuph3z0ll5t8veq3xwm8n9tqds6ka44x
+  identity_type: project
+  evidence:
+  - https://github.com/nostria-app/nostria
+  - https://nostria.app/.well-known/nostr.json?name=_
+  - https://nostria.app/about
+  - https://github.com/nostria-app/nostria/releases/tag/v4.1.87
+  - https://github.com/nostria-app/nostria/releases/tag/v4.1.83
+  - https://github.com/nostria-app/nostria/pull/636
+  - https://github.com/nostria-app/nostria/pull/649
+  - https://github.com/nostria-app/nostria/pull/650
+  - https://njump.me/882edfff8e7da4fb9fa0679fc144be97842757be1a17908dc721bb3fd694a929
+  display_name: Nostria
+Sondre Nostria maintainer:
+  npub: npub1zl3g38a6qypp6py2z07shggg45cu8qex992xpss7d8zrl28mu52s4cjajh
+  identity_type: maintainer
+  evidence:
+  - https://github.com/nostria-app/nostria
+  - https://gist.github.com/sondreb
+  - https://nostria.app/about
+  - https://github.com/nostria-app/nostria/releases/tag/v4.1.87
+  - https://github.com/nostria-app/nostria/releases/tag/v4.1.83
+  - https://github.com/nostria-app/nostria/pull/636
+  - https://github.com/nostria-app/nostria/pull/649
+  - https://github.com/nostria-app/nostria/pull/650
+  - https://njump.me/bb775c0d261f549366d32e0c993d76746bfc28ee1909bb9c53a36f417be1f569
+  person: Sondre Bjellås
+nostr-php site publisher:
+  npub: npub1phpdev2d38u5hzs4jrsh360mevh0rjctu9669quy97wu23u8sqdqpfha0j
+  identity_type: project
+  evidence:
+  - https://raw.githubusercontent.com/nostrver-se/nostr-php/HEAD/README.md
+  - https://nostr-php.dev/.well-known/nostr.json?name=_
+  - https://nostr-php.dev
+  - https://github.com/nostrver-se/nostr-php/releases/tag/1.9.6
+  - https://github.com/nostrver-se/nostr-php/pull/108
+  - https://github.com/nostrver-se/nostr-php/pull/112
+  display_name: nostr-php
+Sebastix nostr-php maintainer:
+  npub: npub1qe3e5wrvnsgpggtkytxteaqfprz0rgxr8c3l34kk3a9t7e2l3acslezefe
+  identity_type: maintainer
+  evidence:
+  - https://raw.githubusercontent.com/nostrver-se/nostr-php/HEAD/README.md
+  - https://sebastix.dev/.well-known/nostr.json?name=sebastian
+  - https://sebastix.nl/
+  - https://nostrver.se/.well-known/nostr.json?name=_
+  - https://github.com/nostrver-se/nostr-php/releases/tag/1.9.6
+  - https://github.com/nostrver-se/nostr-php/pull/108
+  - https://github.com/nostrver-se/nostr-php/pull/112
+  - https://njump.me/7a5c5a62f80bb228fec8c0230a108374248a9e17639e4031af51bcd83d2b170b
+  person: Sebastix
+'TsukemonoGit #54 maintainer':
+  npub: npub1sjcvg64knxkrt6ev52rywzu9uzqakgy8ehhk8yezxmpewsthst6sw3jqcw
+  identity_type: maintainer
+  evidence:
+  - https://github.com/TsukemonoGit
+  - https://github.com/TsukemonoGit/nostr-login
+  - https://github.com/TsukemonoGit/nostr-login/releases/tag/v1.17.0
+  - https://tsukemonogit.github.io/.well-known/nostr.json?name=mono
+  - https://njump.me/20cb8d778d229a130e8f65a6d804ea99b1595087eba1fd5206cf24e7e0ffaf50
+  person: TsukemonoGit
+'liminal #54 tendrl maintainer':
+  npub: npub1m3xdppkd0njmrqe2ma8a6ys39zvgp5k8u22mev8xsnqp4nh80srqhqa5sf
+  identity_type: maintainer
+  evidence:
+  - https://github.com/limina1/tendrl-engine
+  - https://github.com/limina1/tendrl-engine/releases/tag/v0.26.1
+  - https://zapstore.dev/apps/io.github.limina1.tendrl
+  - https://github.com/limina1
+  - https://nostr4.social/.well-known/nostr.json?name=limina1
+  - https://njump.me/a1f6c561bd6aa9c75a2a7d41e16e96620d3a7899142b2e325fb9589cc8c0513b
+  person: liminal
+'Kilombino #54 Kilowallet maintainer':
+  npub: npub1qqqqqqzs0udz0dpa93ra5thgycmcmwsqw5qave53ltdrd75nrptqv5h62x
+  identity_type: maintainer
+  evidence:
+  - https://github.com/Kilombino/kilowallet
+  - https://github.com/Kilombino
+  - https://kilombino.com/kilowallet/
+  - https://kilombino.com/.well-known/nostr.json?name=_
+  - https://njump.me/4351c0bb175491cd184f0b226877564bf55a55d53aa0ab6d7470584fbbb59fe4
+  - https://github.com/Kilombino/kilowallet/releases/tag/v1.7.8
+  - https://github.com/Kilombino/kilowallet/blob/1d92562f66b5d5fdc51f785a2654bf1d8193193a/README.md
+  - https://njump.me/f0d4120f695e6c9aba3eb8315ea7e4e4e2b7d2f428ae36f783c132df73a7ca71
+  person: Kilombino
+Seth Zap Cooking contributor:
+  npub: npub15u3cqhx6vuj3rywg0ph5mfv009lxja6cyvqn2jagaydukq6zmjwqex05rq
+  identity_type: maintainer
+  evidence:
+  - https://github.com/spe1020
+  - https://raw.githubusercontent.com/zapcooking/frontend/HEAD/README.md
+  - https://github.com/zapcooking/frontend/pull/1214
+  - https://github.com/zapcooking/frontend/pull/1209
+  - https://github.com/zapcooking/frontend/pull/1217
+  - https://github.com/zapcooking/frontend/pull/1096
+  - https://github.com/zapcooking/frontend/pull/1094
+  - https://github.com/zapcooking/frontend/pull/1130
+  - https://github.com/zapcooking/frontend/pull/1167
+  - https://njump.me/5c6fd7307014bc11ec24928203021a6b567b2b69a88d9f300dd85bec6d1bf4ea
+  person: Seth (spe1020)
+'Livelier #54 bridge publisher':
+  npub: npub1lvlrur3maj7rhyxmsgf8p5800k3d3n5xm38u8azt89mms2mske8s0u3hm7
+  identity_type: project
+  evidence:
+  - https://github.com/r0d8lsh0p/livelier
+  - https://livelier.live/.well-known/nostr.json?name=bridge
+  - https://github.com/r0d8lsh0p/livelier/blob/71b266ac797825594276f34b4b0827be5869f375/README.md
+  - https://github.com/r0d8lsh0p/livelier/pull/11
+  - https://github.com/r0d8lsh0p/livelier/commit/71b266ac797825594276f34b4b0827be5869f375
+  - https://njump.me/13c10df4dd48f5af8cd927d68395f9b92d31392b1511cc17417895ed82ca7cba
+  display_name: Livelier Bridge
+  outreach: false
+'Rod Bishop #54 Livelier maintainer':
+  npub: npub1r0d8u8mnj6769500nypnm28a9hpk9qg8jr0ehe30tygr3wuhcnvs4rfsft
+  identity_type: maintainer
+  evidence:
+  - https://github.com/r0d8lsh0p/livelier
+  - https://github.com/r0d8lsh0p/livelier/commit/71b266ac797825594276f34b4b0827be5869f375
+  - https://github.com/r0d8lsh0p/livelier/commit/6094f70bcafb2f1c51aff5547943e0ef5addca0d
+  - https://github.com/r0d8lsh0p/livelier/commit/7d8abb875770289502b55c3d947987db08e206dc
+  - https://github.com/r0d8lsh0p
+  - https://rodbishop.nz/.well-known/nostr.json?name=rb
+  - https://github.com/r0d8lsh0p/livelier/blob/71b266ac797825594276f34b4b0827be5869f375/README.md
+  - https://github.com/r0d8lsh0p/livelier/pull/11
+  - https://njump.me/ab5537a4555961cf43c5c0c1f2851205d07467ce4e690fc96db9477b37e4ae7b
+  person: Rod Bishop
+'Chad Farrow #54 maintainer':
+  npub: npub177fz5zkm87jdmf0we2nz7mm7uc2e7l64uzqrv6rvdrsg8qkrg7yqx0aaq7
+  identity_type: maintainer
+  evidence:
+  - https://github.com/ChadFarrow/stablekraft-app
+  - https://njump.me/d6d731cd8aa7d6e47f0219bc88e6ebec3be27cfd90c2a2472d717b0a8321d6e0
+  person: Chad Farrow
+Dan Ostermayer OpenFROST contributor:
+  npub: npub1gc64tw6tp7q06ymkltnz374l4al9uvwdyaqasz4y6gjujf4u9plqz2uyek
+  identity_type: individual
+  evidence:
+  - https://github.com/ostermayer
+  - https://github.com/Open-FROST/openfrost/pull/76
+  - https://primal.net/.well-known/nostr.json?name=ostermayer
+  - https://njump.me/cc657434dad93a7a3d118c6e889123d3444741008ec9884b61e45c7e8656b24e
+  person: Dan Ostermayer
+Vastgoed Network project account:
+  npub: npub1vastg0edsr4jl4aajj3t6z7v3wm8z607erc3nwzpj5spt4y3jnhq4zd6g3
+  identity_type: project
+  evidence:
+  - https://github.com/S7NC/Vastgoed-Network/commit/6607c1d913d8
+  - https://vastgoed.net/
+  - https://vastgoed.org/
+  - https://njump.me/8ffa1b1d326ea3e429699c4991a4e044785aa301ffba5cae77408aaf86de58ae
+Angor project account:
+  npub: npub1wrzguj625auyeysfuuxzf7ywhzlwfz9gm3fml2lul72gwqxw8n9swtcm02
+  identity_type: project
+  evidence:
+  - https://angor.io/.well-known/nostr.json?name=_
+  - https://github.com/block-core/angor/pull/1002
+  - https://njump.me/7224f44eeab4c0ca24e79926aa280388e18d74a90567f1530f944988296bec85
+Block Open Source organization:
+  npub: npub16l0ck0s5zened29dsaqtqm6z0t4fmk2mwtszw64fz7fppcnls8mss3yj9s
+  identity_type: organization
+  evidence:
+  - https://block.xyz/.well-known/nostr.json?name=opensource
+  - https://block.xyz/open-source
+  - https://github.com/block/buzz
+  - https://njump.me/151161e152d3c6d8c5abcfeecf373e999e855a0b153c17c42269fdff7ae3e142
+  display_name: Block Open Source
+'Jon Staab #54 maintainer':
+  npub: npub1jlrs53pkdfjnts29kveljul2sm0actt6n8dxrrzqcersttvcuv3qdjynqn
+  identity_type: maintainer
+  evidence:
+  - https://github.com/coracle-social/coracle
+  - https://njump.me/e18e65cde722735998965ba088e59837bad32e1183670ed972a6cad2bb827e78
+  person: Jon Staab
+'geralt-debugs #54 maintainer':
+  npub: npub15gkmu50rcuv6mzevmslyllppwmeqxulnqfak0gwud3hfwmau6mvqqnpfvg
+  identity_type: maintainer
+  evidence:
+  - https://github.com/geralt-debugs
+  - https://github.com/formstr-hq/nail/commit/0c405d058cf1ac892bb74c61ed7c4e30c0917cd7
+  - https://github.com/formstr-hq/nail/commit/2d233518a1a77e121208077d9fd5e2c6aedadc99
+  - https://njump.me/9ac5aade754f3304f6d2a165c0af076e26b54e8bffc22cd02818725b45f63966
+  person: Infinity x2
+Shirasu automated project account:
+  npub: npub1qzqsm64qe0ju82kdlxk6ual5f57rcdfxt9kg9e6x0t8kjzgtlz6s3ufm9a
+  identity_type: project
+  evidence:
+  - https://github.com/ikuradon/shirasu
+  - https://shirasu.yabu.me/
+  - https://yabu.me/.well-known/nostr.json?name=shirasu
+  - https://njump.me/b13ce68409cc71e7e2d5256a8ef536ac848eec11ad75e87b2ce254cb5b71d0b9
+Earthly project account:
+  npub: npub1dmmh0futyszl4445mv4xrygkgsgj8vpu79yx3qyy9qxmz4pemtzqlqmc87
+  identity_type: project
+  evidence:
+  - https://earthly.city/
+  - https://earthly.city/.well-known/nostr.json?name=_
+  - https://raw.githubusercontent.com/zeSchlausKwab/earthly/HEAD/README.md
+  - https://github.com/zeSchlausKwab/earthly/commit/c827c432d9079de924f60e75f9440cc37c42e9f9
+  - https://github.com/zeSchlausKwab/earthly/commit/2d7c64dd133bbdfa684119a77d797d06b0948422
+  - https://njump.me/d496de1fcdda94df3257968ba4484b2e917dc5b0ffd0d7a29d9d489e1b2ab5f2
+  display_name: Earthly
+Schlaus Kwab Earthly maintainer:
+  npub: npub182jczunncwe0jn6frpqwq3e0qjws7yqqnc3auccqv9nte2dnd63scjm4rf
+  identity_type: maintainer
+  evidence:
+  - https://raw.githubusercontent.com/zeSchlausKwab/earthly/HEAD/README.md
+  - https://wavefunc.live/.well-known/nostr.json?name=_
+  - https://github.com/zeSchlausKwab/earthly/commit/c827c432d9079de924f60e75f9440cc37c42e9f9
+  - https://github.com/zeSchlausKwab/earthly/commit/2d7c64dd133bbdfa684119a77d797d06b0948422
+  - https://njump.me/b877795435b8b7280616cfc203e5a1e5854ba3b77fab35ecc99f3b79406bb7ed
+  person: Schlaus Kwab
+Nostr.watch project account:
+  npub: npub1nwatch3k99ak7lg4m5smjrhctvh3ewqwzhphlnqv0akqtt8aqqvssjjdsq
+  identity_type: project
+  evidence:
+  - https://nostr.watch/
+  - https://nostr.watch/.well-known/nostr.json?name=_
+  - https://raw.githubusercontent.com/sandwichfarm/nostr-watch/HEAD/README.md
+  - https://github.com/sandwichfarm/nostr-watch/releases/tag/%40nostrwatch/websocket%400.0.2
+  - https://github.com/sandwichfarm/nostr-watch/releases/tag/%40nostrwatch/auditor%400.1.0
+  - https://github.com/sandwichfarm/nostr-watch/pull/1022
+  - https://github.com/sandwichfarm/nostr-watch/pull/1075
+  - https://github.com/sandwichfarm/nostr-watch/pull/1066
+  - https://github.com/sandwichfarm/nostr-watch/pull/1078
+  - https://njump.me/a66fa2a8b703d7bce7338ef28e01f07773e1b8be21a304e93266cf321fb8456c
+  display_name: Nostr.watch
+Snort project account:
+  npub: npub1sn0rtcjcf543gj4wsg7fa59s700d5ztys5ctj0g69g2x6802npjqhjjtws
+  identity_type: project
+  evidence:
+  - https://snort.social/.well-known/nostr.json?name=_
+  - https://docs.snort.social/
+  - https://github.com/v0l/snort/commit/7c6757467bb2a94e614ff97936af8271def3801b
+  - https://github.com/v0l/snort/commit/7c7b16570c2ebb3e799f50aeb83a24e04d7e5163
+  - https://github.com/v0l/snort/pull/639
+  display_name: Snort
+v0l Snort maintainer:
+  npub: npub1v0lxxxxutpvrelsksy8cdhgfux9l6a42hsj2qzquu2zk7vc9qnkszrqj49
+  identity_type: maintainer
+  evidence:
+  - https://github.com/v0l/
+  - https://docs.snort.social/
+  - https://github.com/v0l/snort/commit/7c6757467bb2a94e614ff97936af8271def3801b
+  - https://github.com/v0l/snort/commit/7c7b16570c2ebb3e799f50aeb83a24e04d7e5163
+  - https://github.com/v0l/snort/pull/639
+  - https://njump.me/327ffde7931607a0273d3eab0c70b05c9898434b8526cc1efda8fa6ffbcd7e5e
+  person: Kieran (v0l)
+Zap.stream project account:
+  npub: npub1eaz6dwsnvwkha5sn5puwwyxjgy26uusundrm684lg3vw4ma5c2jsqarcgz
+  identity_type: project
+  evidence:
+  - https://zap.stream/.well-known/nostr.json?name=_
+  - https://raw.githubusercontent.com/v0l/zap.stream/HEAD/README.md
+  - https://github.com/v0l/zap.stream/commit/06134210a6f7576c7b7db87e4abecb3f50063c1d
+  - https://njump.me/63617e02e87940abf6ecc93368330adae663538237d171d4e5177465f5208eba
+  display_name: Zap.stream
+'Marius Schober #54 Nostr Shot and Nostr Reader maintainer':
+  npub: npub1uyg6gptcmy007py6x5q8pst4xmxygl8lnmyvf2l7ghvpp7jyz4vq8yxrt5
+  identity_type: maintainer
+  evidence:
+  - https://github.com/mariusschober/nostr-reader
+  - https://github.com/mariusschober/nostr-reader/commit/a264459625cf817f3a96ecf390d0c233a1c22276
+  - https://github.com/mariusschober
+  - https://schober.blog/
+  - https://schober.blog/.well-known/nostr.json?name=marius
+  - https://njump.me/3b3d66a5d5c5957096c0c7e81167ea14d9950b02d442a73124b6e63f48b7a599
+  person: Marius Schober
+TheButterZone:
+  npub: npub19ctmsmtf9jtehddhctwmnacwqtnkh0p43tafttrgzdgy0wlppcpq50zf83
+  identity_type: individual
+  evidence:
+  - https://njump.me/345b6b24e3cec8ccf2900b3434506fc1f0c180fe45d50f74f89812ce983d950f
+  - https://relay.ngit.dev/npub19ctmsmtf9jtehddhctwmnacwqtnkh0p43tafttrgzdgy0wlppcpq50zf83/nostrauction.git
+  - https://njump.me/5365daf0f277f6283ac47148ddc54ffbdd037d9cb86185cc83203fc157289803
+  - https://in.tbz.one/.well-known/nostr.json?name=alwin
+  person: TheButterZone
+  display_name: TheButterZone
+'rainyba MyEditor #54':
+  npub: npub1evfef9kd45v7kf2vk3576mkaekvdr3rn0znph32gze3ycssej3vq9n043w
+  identity_type: maintainer
+  evidence:
+  - https://rinbal.de/
+  - https://github.com/rinbal/my_editor
+  - https://njump.me/13c05cb7bdd0d92742f37865483d7e5772ea9adb61c16681ddc443d519367bfc
+  person: rainyba
+'DrShift MyEditor #54':
+  npub: npub17c2szua46mc8ndp4grvy4z5465x0qxjge8tqx7vyu0vkqr24y2hssuuy6f
+  identity_type: individual
+  evidence:
+  - https://drshift.dev/
+  - https://github.com/rinbal/my_editor/pull/73
+  - https://njump.me/403f6b31fab37665572d5b1ec8f3675110389ce983b2abab029b683295077f79
+  person: DrShift
+'n / tami1A84 #54 @twig maintainer':
+  npub: npub194dkgpxl2vk7pqkeualh7sjh5m6rldumh80gm5av0h67d494qzcqum2u20
+  identity_type: maintainer
+  evidence:
+  - https://github.com/tami1A84/calendar
+  - https://github.com/tami1A84/calendar/commit/7331dca770779719d3c492be822cd80f54647ace
+  - https://github.com/tami1A84/calendar/commit/146db74519802cb0165e2097e1843651df47f5fb
+  - https://github.com/tami1A84/calendar/commit/394f79c120dbd2ca432bebecf02e110fbeb0b0a3
+  - https://github.com/tami1A84
+  - https://www.atwig.xyz/
+  - https://1a84.xyz/.well-known/nostr.json?name=n
+  - https://njump.me/e2834a3d82b517217e47291f6c2a074b5af93a3a8af5c148a8abd052e87e35ee
+  - https://github.com/tami1A84/calendar/blob/7331dca770779719d3c492be822cd80f54647ace/README.md
+  - https://github.com/tami1A84/calendar/pull/6
+  - https://calendar.atwig.xyz
+  - https://njump.me/b338faff88db8e0941eee8fe7e004725d30bb96bac66a5e010d8879f533266a0
+  person: n (tami1A84)
+'Kalimat #54 project account':
+  npub: npub1ycw6y69v5f4ztg6df3av7077a259q7lmzfpacy0hxleqkdpm95lslsd9uf
+  identity_type: project
+  evidence:
+  - https://github.com/hassan2026go/kalimatvideo
+  - https://hassan2026go.github.io/kalimatvideo/
+  - https://hassan2026go.github.io/.well-known/nostr.json?name=kalimat
+  - https://github.com/hassan2026go/kalimatvideo/blob/3f6806bb08d954ed0b3788bbbb6ffbf59f588e3b/README.md
+  - https://njump.me/2358534d681cbe045ec39a88f5bbe5a73f9461422ed39917b17ab40cb5b42249
+  - https://njump.me/102c250983b49354cd0142ec1ad5e70d52393221d2b1face54a66339db125b1b
+  display_name: Kalimat
+'OpenFumes #54 project account':
+  npub: npub19jwj57xhfydaq5ep8nz63jvyvmx4rhpd4uxpkp62xgm76zl4jx4qs9afa7
+  identity_type: project
+  evidence:
+  - https://github.com/ww4/openfumes
+  - https://github.com/ww4/openfumes/commit/1d5d68b848795eebf2dd49334a63904968d934e9
+  - https://openfumes.org
+  - https://zapstore.dev/apps/org.openfumes.app
+  - https://openfumes.org/
+  - https://openfumes.org/.well-known/nostr.json?name=openfumes
+  - https://njump.me/cbeaf5bd06d54090b19105d0a5c1fa935feed2d39c1d2f3a816d17e4f037f25a
+'Comamoca #54 Tasuki maintainer':
+  npub: npub1f0xqy2qs5lhl2u035qszfne6sdw8jkh3px6we2c3u3gxy2v3g8tsvkn2qr
+  identity_type: maintainer
+  evidence:
+  - https://github.com/Comamoca/tasuki
+  - https://github.com/Comamoca/tasuki/releases/tag/v0.1.1
+  - https://github.com/Comamoca
+  - https://comamoca.dev/.well-known/nostr.json?name=_
+  - https://njump.me/ef286d9ba1a77a9793478b23fe48406024697dc987528754592e00f0945c6448
+  person: Comamoca
+Rahul / ra[h]ul:
+  npub: npub1fz5hhsj3sa4jmedtq2hldaqcgzvfyyfuckevhx80rpukjs2ykd3qkxymar
+  identity_type: individual
+  evidence:
+  - https://njump.me/42e1be8839399c225008e8da5b2dc6f1c9f842fed787b6d40edd5ce575c36b24
+  - https://njump.me/abbd793945bf2dafbcf897367273ad1af9abe571ff4ea811d5de9d81cca79712
+  - https://relay.ngit.dev/npub1fz5hhsj3sa4jmedtq2hldaqcgzvfyyfuckevhx80rpukjs2ykd3qkxymar/audio-mesh.git
+  person: Rahul / ra[h]ul
+  display_name: Rahul / ra[h]ul
+panzerschokolade:
+  npub: npub1zsnt3ph8dqgj57pfnasrnwa0kwlal2x4n4jukq5m0qwn5vf67g9seletty
+  identity_type: individual
+  evidence:
+  - https://njump.me/6b292c10f7f3ef35907db5e29ffc462008c374d472d742e5d6ede19f347af9ff
+  - https://njump.me/9221d032fbb41859d0936f0bd40893a5de56956f5f9493cfa5d2d5cb4a3c8b7b
+  - https://njump.me/81db660d45bfd43063d206d712da3d14b9a0fec23aa04e9b96c18f20777bdcfc
+  - https://relay.ngit.dev/npub1zsnt3ph8dqgj57pfnasrnwa0kwlal2x4n4jukq5m0qwn5vf67g9seletty/Hermes-Chat.git
+  - https://njump.me/de4cf9c2480417095371225a6c7a1fd946e3c5abcac6dc1a8fb5b8f9288b6d3e
+  person: panzerschokolade
+  display_name: panzerschokolade
+⚡tephen / scuba323:
+  npub: npub1lqulkec5tx98yv7snk759tuzejtcr5865468fuvyrtuskhynpyush5qaf3
+  identity_type: individual
+  evidence:
+  - https://njump.me/ac275bb307bf60b09b8eba577e63e9b8d0b4da552be83e21888a86c63322eb62
+  - https://scuba323.com/.well-known/nostr.json?name=_
+  - https://njump.me/a2da6b341297ed100396e52b3144ef98c91d07eed747ad59ee1f4df223b7f0dd
+  - https://njump.me/62b260f0753aad50e47edc93c19e365efa3c75778eb1932fab9f0fc95a3bcd2a
+  person: ⚡tephen / scuba323
+  display_name: ⚡tephen / scuba323
+stl1988:
+  npub: npub14rg4vrt2v374q95ezeeydu3hkdhmzglcj950mggacap4x0lv0gyq04wun7
+  identity_type: individual
+  evidence:
+  - https://njump.me/c913905b4c82fb424195549bd1e12bac079b60460b96c2b2c697baf0a492bb2e
+  - https://nip-05.com/.well-known/nostr.json?name=stl1988
+  - https://njump.me/6422d1aa357d998069b32379f4fcb341c2181954dc247aa7d4b60dc67dbb9cb5
+  person: stl1988
+  display_name: stl1988
+
 issue_contacts:
   '53':
     NosTube for Android:
@@ -7349,6 +9167,923 @@ issue_contacts:
       aliases:
       - NostrFace model listing
       - nostrface-nip35-model
+  '54':
+    Flotilla:
+      project: 'Flotilla #54 project account'
+      maintainers:
+      - 'Jon Staab #54 maintainer'
+    Doorstep:
+      project: 'Doorstep #54 project account'
+      maintainers:
+      - Constant TEPP maintainer
+    Crowsnest:
+      project: 'Crowsnest #54 agent account'
+      maintainers:
+      - Alex Gleason dev
+    Agate:
+      project: 'Agate #54 project account'
+      maintainers:
+      - Peridot
+    Nostr Meet:
+      project: Formstr project account
+      maintainers:
+      - 'SIDDHANTCOOKIE #54 Nostr Meet contributor'
+    Napplet drafts its own Web protocol definition:
+      project: 'Napplets #54 project'
+      maintainers:
+      - ngit-mirror
+    Readstr Desktop:
+      project: Readstr Desktop project account
+      maintainers:
+      - William Santiago maintainer
+    Alby Hub:
+      project: Alby Hub organization account
+      maintainers:
+      - 'rolznz #54 Alby Hub maintainer'
+      - 'BegdeBekir #54 Alby Hub contributor'
+    Chama:
+      project: Chama
+      maintainers:
+      - 'jesuspirate #54 Chama maintainer'
+    rnostr:
+      project: 'rnostr #54 project account'
+      maintainers:
+      - 'arronzhang #54 rnostr maintainer'
+    SNSTR:
+      project: 'SNSTR #54 project account'
+      maintainers:
+      - 'Austin Kelsay #54 SNSTR maintainer'
+    Airhop CLI:
+      project: 'Airhop CLI #54 project account'
+      maintainers:
+      - 'Airhop CLI #54 maintainer'
+    Ecash App:
+      project: 'Ecash App #54 project account'
+      maintainers:
+      - 'Justin Moeller #54 Ecash App maintainer'
+    MiniPod 2.0 for iPhone:
+      project: 'MiniPod #54 project account'
+      maintainers:
+      - 'MiniPod #54 maintainer'
+    Sidecar:
+      project: Sidecar project account
+      maintainers:
+      - Sidecar
+    Satori Android:
+      project: 'Satori #53 project account'
+      maintainers:
+      - Satori
+    Canopy:
+      project: 'Canopy #53 project account'
+      maintainers:
+      - Pete Winn humansinstitute maintainer
+      - 'Canopy #53 Pete Winn contributor'
+    Hushroom:
+      project: hushroom
+      maintainers:
+      - Bitkarrot Hushroom maintainer
+    White Noise:
+      project: White Noise project account
+      maintainers:
+      - JeffG maintainer
+      - Danny M White Noise maintainer
+      - Pepi White Noise macOS contributor
+      - Datawav contributor
+      - mubarakcoded White Noise contributor
+      - j-kon White Noise contributor
+    diVine:
+      project: Divine project account
+      maintainers:
+      - Divine Mobile
+    Nostrautica:
+      project: Nostrautica project account
+      maintainers:
+      - Nostrautica
+    Bitchat:
+      project: Bitchat project account
+      maintainers:
+      - jackjackbits maintainer
+    Amber:
+      project: Amber project account
+      maintainers:
+      - greenart7c3 maintainer
+    Nostream:
+      project: Nostream project account
+      maintainers:
+      - Cameri maintainer
+      - Priyanshubhartistm maintainer
+    Nostrcheck Server:
+      project: nostrcheck-server Bark payments
+      maintainers:
+      - Quentin Nostrcheck maintainer
+    Nmail:
+      project: Nmail project account
+      maintainers:
+      - Nostr Mail Client
+    nokandro:
+      project: 'Nokandro #54 project account'
+      maintainers:
+      - 'betoneto #54 Nokandro maintainer'
+    Ditto 2.46.14:
+      project: Tenna
+      maintainers:
+      - ditto-blossom
+    Bell 0.27.0:
+      project: Bell
+      maintainers:
+      - 'Bell #53 maintainer'
+    Arduino Nostr 2.0.0:
+      project: Arduino Nostr project account
+      maintainers:
+      - blackcoffeexbt Arduino Nostr maintainer
+    Third Ear 0.1.10:
+      project: 'Third Ear 0.1.10 #54 project account'
+      maintainers:
+      - Third Ear
+    AQSTR for Android 2.0.0:
+      project: 'AQSTR #54 project account'
+      maintainers:
+      - 'Ray Bun #54 AQSTR maintainer'
+    Zino 0.21.0:
+      project: 'Zino 0.21.0 #54 project account'
+      maintainers:
+      - 'Zino 0.21.0 #54 maintainer'
+    Cladonia 0.12.0:
+      project: 'Cladonia #53 project account'
+      maintainers:
+      - 'Cladonia: Nostr Notifications'
+    XMRadar:
+      project: XMRadar project account
+      maintainers:
+      - xmradar
+    ehagaki:
+      project: 'ehagaki #53 project account'
+      maintainers:
+      - eHagaki
+    Wormstr:
+      project: 'Worms #53 project account'
+      maintainers:
+      - Wormstr
+    Myco:
+      project: Myco project account
+      maintainers:
+      - Arjen maintainer
+      - 0xEgao contributor
+    ZEUS:
+      project: ZEUS project account
+      maintainers:
+      - Evan Kaloudis ZEUS maintainer
+    Nostr Vault:
+      project: Nostr Vault project account
+      maintainers:
+      - Nostr Vault
+    Groundhog / nostrc:
+      project: 'Groundhog #53 project account'
+      maintainers:
+      - Groundhog
+    cln-nip47:
+      project: cln-nip47 project account
+      maintainers:
+      - cln-nip47
+    Nevermore:
+      project: 'Nevermore #53 project account'
+      maintainers:
+      - 'Nevermore #53 Derek Ross contributor'
+    Feather Desktop:
+      project: Feather Desktop project account
+      maintainers:
+      - Gigi Feather Desktop maintainer
+    Bunker46:
+      project: 'Bunker46 #54 project'
+      maintainers:
+      - 'Bunker46 #54 maintainer'
+    Streets:
+      project: Streets project account
+      maintainers:
+      - Streets
+    relayer:
+      project: Relayer project account
+      maintainers:
+      - pyramid
+      - Nostr-relay
+    NosTube:
+      project: NosTube project account
+      maintainers:
+      - NosTube
+    KithMoot:
+      project: KithMoot project account
+      maintainers:
+      - KithMoot
+    My Signet:
+      project: My Signet project account
+      maintainers:
+      - My Signet
+    Ona:
+      project: 'Ona #53 project account'
+      maintainers:
+      - ona
+    Fujin Air:
+      project: Fujin Air
+      maintainers:
+      - gitraijin Fujin Air maintainer
+    Kinko:
+      project: Kinko
+      maintainers:
+      - gitraijin Kinko contributor
+    Kinko Gate:
+      project: Fujin Air
+      maintainers:
+      - 'gitraijin #53 Kinko Gate contributor'
+      - 'Smith #53 Kinko Gate contributor'
+    Ambulando:
+      project: Ambulando
+      maintainers:
+      - Pete Winn humansinstitute maintainer
+      - 'Ambulando #53 Pete Winn contributor'
+    print-portal:
+      project: Print Portal project account
+      maintainers:
+      - print-portal
+    Iris Chat:
+      project: Iris Chat repository organization
+      maintainers:
+      - Martti Malmi Iris Chat maintainer
+    Postilla:
+      project: Postilla
+      maintainers:
+      - isolabellart maintainer
+    FIPS:
+      project: FIPS project account
+      maintainers:
+      - fips-initramfs
+    Linky:
+      project: Linky
+      maintainers:
+      - 'jarvisonsmart #53 Linky contributor'
+      - hynek-jina Linky contributor
+    lava89:
+      project: lava89
+      maintainers:
+      - Lava89 / Lava89lib
+    lava89lib:
+      project: lava89lib project account
+      maintainers:
+      - Lava89 / Lava89lib
+    Echoes Calendar:
+      project: Echoes Calendar project account
+      maintainers:
+      - Echoes Calendar maintainer
+    nid:
+      project: 'nid #53 project account'
+      maintainers:
+      - 'nid #53 macos-node contributor'
+    Marmot Agents:
+      project: Marmot Protocol organization
+      maintainers:
+      - JeffG maintainer
+      - Datawav contributor
+    MDK:
+      project: Marmot Protocol organization
+      maintainers:
+      - JeffG maintainer
+      - Datawav contributor
+    Haps:
+      project: Haps
+      maintainers:
+      - Iris's shared runtime
+      - 'Dev #53 Haps contributor'
+    Hashtree:
+      project: Hashtree repository organization
+      maintainers:
+      - Iris's shared runtime
+    nostr-social-graph:
+      project: nostr-social-graph Sirius repository organization
+      maintainers:
+      - Iris's shared runtime
+      - 'Dev #53 nostr-social-graph contributor'
+    Peridot:
+      project: 'Peridot #53 project account'
+      maintainers:
+      - Peridot
+    Nostria:
+      project: Nostria project account
+      maintainers:
+      - Sondre Nostria maintainer
+    PhantomBot:
+      project: 'PhantomChat #53 project account'
+      maintainers:
+      - 'robertclawson #53 PhantomChat contributor'
+    wubl:
+      project: 'Wubl #53 project account'
+      maintainers:
+      - wubl
+    Scroop and Grimoire:
+      project: Grimoire project account
+      maintainers:
+      - verbiricha Grimoire maintainer
+      - Barry Deen maintainer
+    Lightning.Pub and Wallet2:
+      project: Lightning.Pub
+      maintainers:
+      - shockwallet
+    nostr-php:
+      project: nostr-php site publisher
+      maintainers:
+      - Sebastix nostr-php maintainer
+      - 'bardrop #54 maintainer'
+    Tender:
+      project: Tender project account
+      maintainers:
+      - hoppe2 Tender maintainer
+    Marmot KMP and Quartz:
+      project: Marmot-KMP project account
+      maintainers:
+      - Marmot KMP
+    FreeGossip:
+      project: 'FreeGossip #54 project account'
+      maintainers:
+      - FreeGossip
+    Iris Live:
+      project: 'Iris Live #54 project account'
+      maintainers:
+      - Iris's shared runtime
+    Market Stalls:
+      project: 'Market Stalls #54 project account'
+      maintainers:
+      - 'Market Stalls #54 maintainer'
+    nostr-login:
+      project: 'nostr-login #54 project account'
+      maintainers:
+      - 'TsukemonoGit #54 maintainer'
+    PsstPsst:
+      project: 'PsstPsst #54 project account'
+      maintainers:
+      - 'Cody Tseng #53 Jumble contributor'
+    tendrl:
+      project: 'tendrl #54 project account'
+      maintainers:
+      - 'liminal #54 tendrl maintainer'
+    NoorNote:
+      project: NoorNote repository account
+      maintainers:
+      - '[mslm dvlpmnt] #53 NoorNote contributor'
+    Haven:
+      project: 'Haven #53 project account'
+      maintainers:
+      - 'mehmetefeumit #53 Haven contributor'
+    Freedom Builders:
+      project: 'Freedom Builders #53 project publisher'
+      maintainers:
+      - 'Freedom Builders #53 maintainer'
+    LibreTag:
+      project: 'LibreTag #54 project account'
+      maintainers:
+      - LibreTag
+    Budabit:
+      project: Budabit
+      maintainers:
+      - 'BudaBit #53 maintainer'
+    Kratos:
+      project: 'Kratos #54 project account'
+      maintainers:
+      - Kairos
+    TEPP Parents:
+      project: TEPP Trio project account
+      maintainers:
+      - Constant TEPP maintainer
+    Staircase:
+      project: Staircase
+      maintainers:
+      - 'Staircase rosie / a developer account distinct from Cloud Fodder #54 maintainer'
+      - 'Staircase #53 maintainer'
+    Immu(ne)Chat:
+      project: 'Immu(ne)Chat #54 project account'
+      maintainers:
+      - 'Immu(ne)Chat #54 maintainer'
+    Malachite:
+      project: 'Malachite #54 project account'
+      maintainers:
+      - greenart7c3 maintainer
+    Kilowallet:
+      project: 'Kilowallet #54 project account'
+      maintainers:
+      - 'Kilombino #54 Kilowallet maintainer'
+    Fire Wisp:
+      project: 'Fire Wisp Web #53 project account'
+      maintainers:
+      - Fire Wisp
+    T-Post:
+      project: 'T-Post #53 project account'
+      maintainers:
+      - T-Post
+    OUTKAST:
+      project: 'OUTKAST #53 project account'
+      maintainers:
+      - OUTKAST
+    Alexandria:
+      project: 'Alexandria #54 project account'
+      maintainers:
+      - 'Alexandria #54 maintainer'
+    CustID:
+      project: 'CustID #53 project publisher'
+      maintainers:
+      - 'CustID #53 maintainer'
+    Hopp:
+      project: Hopp
+      maintainers:
+      - 'Hopp #54 maintainer'
+    Submarine:
+      project: 'Submarine #54 project account'
+      maintainers:
+      - Submarine
+    Armada:
+      project: Armada
+      maintainers:
+      - 'Armada #54 maintainer'
+    Zap Cooking:
+      project: Zap Cooking
+      maintainers:
+      - 'Daniel #53 Zap Cooking contributor'
+      - Seth Zap Cooking contributor
+    Iris Kit:
+      project: iris-kit Sirius repository organization
+      maintainers:
+      - iris-kit
+    Surveil:
+      project: 'Surveil #54 project account'
+      maintainers:
+      - lief
+    livelier:
+      project: 'Livelier #54 bridge publisher'
+      maintainers:
+      - 'Rod Bishop #54 Livelier maintainer'
+    Avestruz:
+      project: 'Avestruz #53 project account'
+      maintainers:
+      - avestruz
+    Amethyst:
+      project: Amethyst project account
+      maintainers:
+      - Vitor Pamplona personal
+      - 'KotlinGeekDev #53 Amethyst development fork contributor'
+    Grain:
+      project: 'Grain #54 project account'
+      maintainers:
+      - Mill
+    few.chat:
+      project: 'few.chat #53 project account'
+      maintainers:
+      - 'Markus Rother #53 few.chat contributor'
+    StableKraft:
+      project: 'StableKraft #54 project account'
+      maintainers:
+      - 'Chad Farrow #54 maintainer'
+    payrelay:
+      project: 'Payrelay #53 project account'
+      maintainers:
+      - payrelay
+    Matrix Nostr Appservice:
+      project: 'Matrix Nostr Appservice #53 project account'
+      maintainers:
+      - 'q-TheDog #53 Matrix Nostr Appservice contributor'
+    Noscat:
+      project: 'Noscat relay #54 project account'
+      maintainers:
+      - Noscat
+    Mostro:
+      project: Mostro project account
+      maintainers:
+      - 'Francisco Calderón #53 Mostro contributor'
+      - 'Catrya #53 Mostro Core contributor'
+    OpenFROST:
+      project: openfrost
+      maintainers:
+      - Dan Ostermayer OpenFROST contributor
+      - 'OpenFROST #54 maintainer 2'
+    Vastgoed Network:
+      project: Vastgoed Network project account
+      maintainers:
+      - 'Vastgoed Network #54 maintainer'
+    Angor:
+      project: Angor project account
+      maintainers:
+      - 'Angor #54 maintainer'
+    Buzz:
+      project: Block Open Source organization
+      maintainers:
+      - 'loganj #53 Buzz contributor'
+      - 'nathan-thillairajah #53 Buzz contributor'
+      - 'tlongwell-block #53 Buzz contributor'
+      - 'jsibbison-square #53 Buzz contributor'
+    Coracle:
+      project: 'Coracle #54 project account'
+      maintainers:
+      - 'Jon Staab #54 maintainer'
+    Pacto:
+      project: Pacto project account
+      maintainers:
+      - Pacto
+      - logicminds Pacto contributor
+    Nail:
+      project: Formstr project account
+      maintainers:
+      - 'geralt-debugs #54 maintainer'
+    fips2go:
+      project: fips2go project account
+      maintainers:
+      - fr34aky fips2go maintainer
+    Citrine:
+      project: Citrine project account
+      maintainers:
+      - greenart7c3 maintainer
+    Applesauce:
+      project: 'Applesauce #53 project account'
+      maintainers:
+      - 'hzrd149 #53 Applesauce contributor'
+      - jodobear Applesauce contributor
+    Shirasu:
+      project: Shirasu automated project account
+      maintainers:
+      - shirasu
+    Kehto:
+      project: 'Kehto #53 project account'
+      maintainers:
+      - 'sandwich #53 Kehto contributor'
+    getupcha:
+      project: 'Getupcha #53 project account'
+      maintainers:
+      - getupcha
+    Nosnya:
+      project: 'Nosnya #53 project account'
+      maintainers:
+      - nosra
+    lawalletio/lawallet-nwc:
+      project: LaWallet
+      maintainers:
+      - 'Agustin Kassis #53 LaWallet contributor'
+    Elixir Echo:
+      project: 'Elixir Echo #53 project account'
+      maintainers:
+      - 'leag1234 #53 Elixir Echo contributor'
+    better-auth-nostr:
+      project: 'Better Auth #53 project account'
+      maintainers:
+      - 'leon-wbr #53 Better Auth contributor'
+    LNbits:
+      project: LNbits
+      maintainers:
+      - motorina0 LNbits contributor
+    cagliostr:
+      project: Cagliostr project account
+      maintainers:
+      - Nostr-relay
+    Minibits:
+      project: Minibits
+      maintainers:
+      - Minibits maintainer
+    nostr-pubsub:
+      project: 'nostr-pubsub #53 project account'
+      maintainers:
+      - Iris's shared runtime
+    earthly:
+      project: Earthly project account
+      maintainers:
+      - Schlaus Kwab Earthly maintainer
+    Nostur:
+      project: Nostur project account
+      maintainers:
+      - Fabian Nostur maintainer
+    Mosaico:
+      project: 'Mosaico #53 project account'
+      maintainers:
+      - 'Pablo Fernandez #53 Mosaico contributor'
+    Keep:
+      project: Keep Android project account
+      maintainers:
+      - William Santiago maintainer
+    Dart NDK:
+      project: 'Dart NDK #53 project account'
+      maintainers:
+      - Nostr Mail Client
+      - 'frnandu #53 Dart NDK contributor'
+      - '1-leo #53 Dart NDK contributor'
+    rust-nostr:
+      project: Nostr Dev Kit Rust project account
+      maintainers:
+      - 'wavebyrd #53 rust-nostr contributor'
+      - 'mvanhorn #53 rust-nostr contributor'
+    Nostr Scrutiny:
+      project: nostr-scrutiny
+      maintainers:
+      - Nostr Scrutiny maintainer
+    Nostr.watch:
+      project: Nostr.watch project account
+      maintainers:
+      - 'sandwich #53 Kehto contributor'
+    Shopstr:
+      project: Shopstr project account
+      maintainers:
+      - 'calvadev #53 Shopstr contributor'
+      - 'Jean-Regis-M #53 Shopstr contributor'
+      - 'tirthraj01 #53 Shopstr contributor'
+      - 'Akshats-git #53 Shopstr contributor'
+    Granary:
+      project: 'Granary #53 project account'
+      maintainers:
+      - 'Ryan Barrett #53 Granary contributor'
+    OakGate and Safebox Acorn:
+      project: OakGate project account
+      maintainers:
+      - Tim Bouma
+    Snort:
+      project: Snort project account
+      maintainers:
+      - v0l Snort maintainer
+    Zap.stream:
+      project: Zap.stream project account
+      maintainers:
+      - v0l Snort maintainer
+    Hyfae:
+      project: 'Hyfae #54 project account'
+      maintainers:
+      - 'Hyfae #54 maintainer'
+    nostr-reader:
+      project: 'Nostr Reader #54 project account'
+      maintainers:
+      - 'Marius Schober #54 Nostr Shot and Nostr Reader maintainer'
+    remotesigner:
+      project: 'LNbits Remote Signer #54 project account'
+      maintainers:
+      - 'LNbits Remote Signer #54 maintainer'
+    sanki-bot.rs:
+      project: 'Sanki Bot #54 project account'
+      maintainers:
+      - 'Sanki Bot #54 maintainer'
+    scruple-talk:
+      project: 'Scruple Talk #54 project account'
+      maintainers:
+      - Barry Deen maintainer
+      - Sidecar
+    swarmstr merges macOS relay-chat source:
+      project: 'Metiq #54 project account'
+      maintainers:
+      - nostrc libvault
+    NostrAuction:
+      project: 'NostrAuction #54 project'
+      maintainers:
+      - TheButterZone
+    Napplet Web:
+      project: 'Napplets #53 project account'
+      maintainers:
+      - 'sandwich #53 Kehto contributor'
+      - hzrd149 maintainer
+    PosterChan:
+      project: 'PosterChan #54 project account'
+      maintainers:
+      - PosterChan
+    MyEditor:
+      project: 'MyEditor #54 project account'
+      maintainers:
+      - 'rainyba MyEditor #54'
+      - 'DrShift MyEditor #54'
+    SliceWyse:
+      project: 'SliceWyse #54 project account'
+      maintainers:
+      - 'SliceWyse #54 maintainer'
+    Nostr Shot:
+      project: 'Nostr Shot #54 project account'
+      maintainers:
+      - 'Marius Schober #54 Nostr Shot and Nostr Reader maintainer'
+    BurrowGuard 0.2.0:
+      project: 'BurrowGuard #54 project account'
+      maintainers:
+      - nostr2gh
+    ApiForge:
+      project: 'ApiForge #54 project account'
+      maintainers:
+      - 'ApiForge #54 maintainer'
+    buzz-bot-kit:
+      project: 'buzz-bot-kit #54 project account'
+      maintainers:
+      - 'buzz-bot-kit #54 maintainer'
+    '@twig calendar leads new Safari app suite':
+      project: '@twig calendar #54 project account'
+      maintainers:
+      - 'n / tami1A84 #54 @twig maintainer'
+    Conversa:
+      project: 'Conversa #54 project account'
+      maintainers:
+      - 'Conversa #54 maintainer'
+    deadhop-relay-startos:
+      project: Deadhop client-go
+      maintainers:
+      - ngit-mirror
+    Fava2:
+      project: 'fava2 #54 project account'
+      maintainers:
+      - 'Pablo Fernandez #53 Mosaico contributor'
+    glub-chat:
+      project: 'glub #54 project account'
+      maintainers:
+      - 'glub #54 maintainer'
+    Hermes Messenger:
+      project: 'Hermes Messenger #54 project account'
+      maintainers:
+      - 'Hermes Messenger #54 maintainer'
+    Hono:
+      project: 'Hono #54 project account'
+      maintainers:
+      - 'Hono #54 maintainer'
+    Iolite publishes NIP-17 client and server source:
+      project: 'Iolite #54 project account'
+      maintainers:
+      - Nostr Mail Client
+    Kalimat:
+      project: 'Kalimat #54 project account'
+      maintainers:
+      - 'Kalimat #54 maintainer'
+    Kili:
+      project: 'Kili #54 project account'
+      maintainers:
+      - 'Kili #54 maintainer'
+    LiteLLM Buzz Gateway:
+      project: 'litellm-buzz-gateway #54 project account'
+      maintainers:
+      - 'litellm-buzz-gateway #54 maintainer'
+    Machine Mail:
+      project: 'Machine Mail #54 project account'
+      maintainers:
+      - 'Machine Mail #54 maintainer'
+    Mosavi publishes Android and iOS client source:
+      project: 'Mosavi Android #54 project account'
+      maintainers:
+      - 'Mosavi Android #54 maintainer'
+      - 'Mosavi #54 maintainer'
+    nip17-relay:
+      project: 'nip17-relay #54 project account'
+      maintainers:
+      - Barry Deen maintainer
+    nipper:
+      project: 'Nipper #54 project account'
+      maintainers:
+      - Pete Winn humansinstitute maintainer
+    nostr-c:
+      project: 'nostr-c #54 project account'
+      maintainers:
+      - 'nostr-c #54 maintainer'
+    nostr-game-relay:
+      project: 'Nostr Game Relay #54 project account'
+      maintainers:
+      - 'Nostr Game Relay #54 maintainer'
+    nostr-push-server:
+      project: 'Nostr Push Server #54 project account'
+      maintainers:
+      - nostr-bunker-relay
+    nostr-wallet-effect:
+      project: 'Nostr Wallet Effect #54 project account'
+      maintainers:
+      - 'Nostr Wallet Effect #54 maintainer'
+    nostrface-relay-startos:
+      project: 'NostrFace Relay on StartOS #54 project account'
+      maintainers:
+      - 'NostrFace Relay on StartOS #54 maintainer'
+    onair:
+      project: 'On Air #54 project account'
+      maintainers:
+      - Submarine
+    OpenFumes adds map search in source:
+      project: 'OpenFumes #54 project account'
+      maintainers:
+      - 'OpenFumes #54 maintainer'
+    OpenRead:
+      project: 'OpenRead #54 project account'
+      maintainers:
+      - 'OpenRead #54 maintainer'
+    orbitdb-identity-provider-nostr:
+      project: 'OrbitDB Nostr identity provider #54 project account'
+      maintainers:
+      - 'OrbitDB Nostr identity provider #54 maintainer'
+    proappli_browser_android:
+      project: 'ProAppli Browser for Android #54 project account'
+      maintainers:
+      - 'ProAppli Browser for Android #54 maintainer'
+    relayscout:
+      project: 'RelayScout #54 project account'
+      maintainers:
+      - 'RelayScout #54 maintainer'
+    SheChat:
+      project: 'SheChat #54 project account'
+      maintainers:
+      - 'SheChat #54 maintainer'
+    Sigil:
+      project: 'Sigil #54 project account'
+      maintainers:
+      - 'Sigil #54 maintainer'
+    slideline:
+      project: 'Slideline #54 project account'
+      maintainers:
+      - 'Slideline #54 maintainer'
+    SpellboundFit and SpellboundOS:
+      project: 'SpellboundFit #54 project account'
+      maintainers:
+      - OUTKAST
+    tasuki:
+      project: 'Tasuki #54 project account'
+      maintainers:
+      - 'Comamoca #54 Tasuki maintainer'
+    Vindo:
+      project: 'Vindo #54 project account'
+      maintainers:
+      - 'Vindo #54 maintainer'
+    MeshPull prototype:
+      project: 'MeshPull #54 project'
+      maintainers:
+      - Rahul / ra[h]ul
+    Podcast Manager and Podcast Static:
+      project: 'Podcast Manager and Podcast Static #54 project'
+      maintainers:
+      - lnurl-rune and zap-faucet
+    Hermes Chat C++ prototype:
+      project: 'Hermes Chat #54 project'
+      maintainers:
+      - panzerschokolade
+    Nostr Phone Bootstrap 0.4.0 source:
+      project: 'Nostr Phone Bootstrap #54 project'
+      maintainers:
+      - Nostr Event Explainer
+    Remote signer 0.1.8:
+      project: 'Remote signer #54 project'
+      maintainers:
+      - nostr_core_lib_rust
+    pi NIP-17 bridge messaging controls:
+      project: 'pi-nip17-bridge #54 project'
+      maintainers:
+      - 'pi-nip17-bridge human owner #54 maintainer'
+    Reseed signed-catalog web release:
+      project: 'Reseed signed-catalog web release #54 project account'
+      maintainers:
+      - 'Reseed #54 maintainer'
+    Nostr Audio Modem prototype:
+      project: 'Nostr Audio Modem #54 project'
+      maintainers:
+      - ⚡tephen / scuba323
+    Scrapper Wallet beta.2:
+      project: 'Scrapper Wallet beta #54 project'
+      maintainers:
+      - Fire Wisp
+    Paper Relay / Nostr’s Archive:
+      project: 'Paper Relay #54 project'
+      maintainers:
+      - stl1988
+    Iris Games browser demo:
+      project: 'Iris Games #54 project'
+      maintainers:
+      - Iris's shared runtime
+    Napplet WebAssembly portability draft:
+      project: 'Napplets #53 project account'
+      maintainers:
+      - 'sandwich #53 Kehto contributor'
+    NAP-WORKER proposal adds streaming send mode:
+      project: 'Napplets #54 project'
+      maintainers:
+      - ngit-mirror
+      aliases:
+      - NAP-WORKER proposal
+    'ContextVM SDK: proposed server-scoped transport keys':
+      project: ContextVM SDK project account
+      maintainers:
+      - hzrd149 maintainer
+      aliases:
+      - ContextVM SDK
+    Cyberspace DECK Animal Records:
+      project: 'Cyberspace #53 project account'
+      maintainers:
+      - 'arkin0x #53 Cyberspace contributor'
+    NID-05 Portable Post Snapshots:
+      project: Nostur project account
+      maintainers:
+      - Fabian Nostur maintainer
+    Road Event Reports draft:
+      project: 'Road Event Reports draft #54 project account'
+      maintainers:
+      - Nostrautica
+      - 'Victoria / victoria-nostr #54 maintainer'
+    TreasureFace storage interoperability draft:
+      project: 'TreasureFace #54 project'
+      maintainers:
+      - 'Evan Eugene Pincham / VirtualMachinist #54 maintainer'
+    Napplet shell endpoints for channels:
+      project: 'Napplets #54 project'
+      maintainers:
+      - ngit-mirror
+    Concord community emoji set proposal:
+      project: 'Concord community emoji set proposal #54 project account'
+      maintainers:
+      - lief
+    Napplet Web payload projection:
+      project: 'Napplet Web payload projection #54 project account'
+      maintainers:
+      - ngit-mirror
 
 Marmot Protocol organization:
   npub: npub1marm0t9qkmv8lq7pe7vdx60ed8fl2d876a2ytk3ade208dlyfweqg5r6m9
@@ -8116,3 +10851,28 @@ iris-kit Sirius repository organization:
   - https://njump.me/22c35bc27369c5d7b4ec1a2828a7927712b84bd694c2d0440fdcc03ded7852b9
   - https://github.com/nostrface/nostrface
   person: NostrFace model listing publisher
+'rolznz #54 Alby Hub maintainer':
+  npub: npub1zk6u7mxlflguqteghn8q7xtu47hyerruv6379c36l8lxzzr4x90q0gl6ef
+  identity_type: maintainer
+  person: Roland
+  checked_at: '2026-12-23'
+  evidence:
+  - https://github.com/getAlby/hub/pull/2808
+  - https://github.com/rolznz
+  - https://getalby.com/.well-known/nostr.json?name=rolznz
+'Austin Kelsay #54 SNSTR maintainer':
+  npub: npub1s9etjgzjglwlaxdhsveq0qksxyh6xpdpn8ajh69ruetrug957r3qpklxzl
+  identity_type: maintainer
+  person: Austin Kelsay
+  checked_at: '2026-12-23'
+  evidence:
+  - https://github.com/AustinKelsay
+  - https://bitcoinpleb.dev/.well-known/nostr.json?name=bitcoinplebdev
+  - https://registry.npmjs.org/snstr
+'Crowsnest #54 agent account':
+  npub: npub1n5x7frhm3u9zr3zxullryv0vm53frykq0msl33lsn7qez3nwn0aqmh54fx
+  identity_type: project
+  outreach: false
+  checked_at: '2026-12-23'
+  evidence:
+  - https://gitworkshop.dev/npub10qdp2fc9ta6vraczxrcs8prqnv69fru2k6s2dj48gqjcylulmtjsg9arpj/relay.ngit.dev/crowsnest

@@ -60,6 +60,8 @@ NIP-92 is inline metadata, not a separate media object format. If a client needs
 - [algia 0.0.133](https://github.com/mattn/algia/releases/tag/v0.0.133) - Command-line image upload with matching `imeta` tags
 
 **Mentioned in:**
+
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#snarfed-granary)
 - [Newsletter #52: Unchain](/en/newsletters/2026-12-09-newsletter/#lwb89dev-unchain)
 - [Newsletter #46: xmradar](/en/newsletters/2026-10-28-newsletter/#xmradar)
 - [Newsletter #43](/en/newsletters/2026-10-07-newsletter/#protocol-and-spec-work)

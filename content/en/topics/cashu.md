@@ -62,6 +62,8 @@ In practice, users often need the same mint, or they need a swap or bridge betwe
 
 ## Mentioned in
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#rust-nostr-nostr)
+
 - [Newsletter #53: diVine](/en/newsletters/2026-12-16-newsletter/#divinevideo-divine-mobile)
 
 - [Newsletter #52: Hashtree](/en/newsletters/2026-12-09-newsletter/#mmalmi-hashtree)

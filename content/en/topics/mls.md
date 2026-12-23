@@ -73,6 +73,8 @@ That is why Nostr projects such as Marmot add extra rules on top of MLS. The cry
 
 ## Mentioned in
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#forgesworn-kithmoot)
+
 - [Newsletter #53: Cordn Hermes plugin](/en/newsletters/2026-12-16-newsletter/#cordn-hermes-plugin)
 
 - [Newsletter #52: Marmot Protocol (mdk)](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-mdk)

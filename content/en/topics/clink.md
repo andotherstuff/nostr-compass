@@ -40,6 +40,8 @@ For Zeus Pay (which generates a CLINK noffer for every account), this means a se
 - [Amethyst PR #3182](https://github.com/vitorpamplona/amethyst/pull/3182) - Add kotlinx-serialization support for CLINK protocol DTOs
 
 **Mentioned in:**
+
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#shocknet-lightning-pub)
 - [Newsletter #27: Amethyst v1.12.0 ships Cashu wallets, nutzaps, a CLINK driver, and Tor self-heal](/en/newsletters/2026-06-17-newsletter/#amethyst-v1120-ships-cashu-wallets-nutzaps-a-clink-driver-and-tor-self-heal)
 - [Newsletter #27: Zeus v13.1.0-rc1 ships CLINK noffers and queue-less NWC](/en/newsletters/2026-06-17-newsletter/#zeus-v1310-rc1-ships-clink-noffers-and-queue-less-nwc)
 

@@ -59,6 +59,8 @@ The [December 6 STUN proposal](https://github.com/nostr-protocol/nips/pull/2572)
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#marmot-protocol-mdk)
+
 - [Newsletter #53: LNbits Multirelay](/en/newsletters/2026-12-16-newsletter/#lnbits-multirelay)
 - [Newsletter #52: SkateSpots](/en/newsletters/2026-12-09-newsletter/#skatespots)
 - [Newsletter #52: Relay Information Documents Could Advertise STUN Services](/en/newsletters/2026-12-09-newsletter/#nostr-protocol-nips-2572)

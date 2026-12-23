@@ -47,6 +47,9 @@ The `switch_relays` method exists so the signer can move the session to a differ
 - [Nosnya remote-signer source](https://github.com/kojira/nosnya/commit/dc2c481383d3e9431d6b45823e91240a17bd2b4e)
 
 **Mentioned in:**
+- [Newsletter #54: AQSTR for Android 2.0.0](/en/newsletters/2026-12-23-newsletter/#aqstr-com-aqstr-mobile-app)
+
+- [Newsletter #54: Amber transfers app permissions](/en/newsletters/2026-12-23-newsletter/#greenart7c3-amber)
 
 - [Newsletter #53: NIP-82 asset declarations](/en/newsletters/2026-12-16-newsletter/#nip-deep-dive-nip-82)
 

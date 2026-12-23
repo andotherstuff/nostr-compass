@@ -105,6 +105,8 @@ Clients also have latitude in presentation. The spec explicitly allows them to s
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#negr087-worms)
+
 - [Newsletter #53: lava89 releases live event and calendar sources](/en/newsletters/2026-12-16-newsletter/#lkjsxc-lava89)
 
 - [Newsletter #46 (2026-10-28): zzub](/en/newsletters/2026-10-28-newsletter/#zzub)

@@ -39,6 +39,8 @@ These merges change the specification. They do not show which clients verify the
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#arkin0x-cyberspace)
+
 - [Newsletter #53: Cyberspace indexes movement and builder names](/en/newsletters/2026-12-16-newsletter/#cyberspace-142)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#arkin0x-cyberspace-111)
 - [Newsletter #46](/en/newsletters/2026-10-28-newsletter/)

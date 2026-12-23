@@ -13,12 +13,17 @@ from __future__ import annotations
 
 import argparse
 import re
+import sys
 from collections import namedtuple
+from html import unescape
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from project_story_anchors import PROJECT_STORY_ANCHOR
 
 Finding = namedtuple("Finding", "project reason")
 
-HEADING_RE = re.compile(r"^###\s+(.+)$", re.MULTILINE)
+ENTRY_RE = re.compile(r"^###\s+(?P<heading>.+)$|" + PROJECT_STORY_ANCHOR, re.MULTILINE)
 LINK_LABEL_RE = re.compile(r"\[([^\]]+)\]\([^\)]+\)")
 PRIMARY_URL_RE = re.compile(
     r"(?:https?://[^\s)]+/(?:releases(?:/tag)?|pulls?|commit|merge_requests|-/commit)(?:/[^\s)]*)?"
@@ -35,14 +40,14 @@ STATUS_TRANSITION_RE = re.compile(
 
 
 def sections(markdown: str) -> list[tuple[str, str]]:
-    """Return each H3 heading and its body, stopping at the next H3 or H2."""
-    headings = list(HEADING_RE.finditer(markdown))
+    """Return each heading or inline project label with its own supporting text."""
+    headings = list(ENTRY_RE.finditer(markdown))
     result = []
     for index, match in enumerate(headings):
         end = headings[index + 1].start() if index + 1 < len(headings) else len(markdown)
         body = markdown[match.end() : end]
         body = body.split("\n## ", 1)[0]
-        result.append((match.group(1), body))
+        result.append((match["heading"] or unescape(match["story_label"]), body))
     return result
 
 
@@ -99,7 +104,14 @@ def primary_urls(markdown: str) -> set[str]:
 
 def paragraphs(markdown: str) -> list[str]:
     """Return blocks so any status-transition exemption remains local."""
-    return [block.strip() for block in re.split(r"\n\s*\n", markdown) if block.strip()]
+    blocks = []
+    for paragraph in re.split(r"\n\s*\n", markdown):
+        start = 0
+        for anchor in re.finditer(PROJECT_STORY_ANCHOR, paragraph):
+            blocks.append(paragraph[start:anchor.start()])
+            start = anchor.end()
+        blocks.append(paragraph[start:])
+    return [block.strip() for block in blocks if block.strip()]
 
 
 def repeated_sources(current: str, previous_sources: set[str]) -> list[Finding]:

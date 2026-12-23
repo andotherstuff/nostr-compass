@@ -47,6 +47,8 @@ In February and March 2026, the project moved from implementation toward standar
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#hzrd149-print-portal)
+
 - [Newsletter #53: Myco](/en/newsletters/2026-12-16-newsletter/#origami74-myco)
 
 - [Newsletter #52: cvm-kv](/en/newsletters/2026-12-09-newsletter/#hzrd149-cvm-kv)

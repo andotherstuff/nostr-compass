@@ -14,4 +14,6 @@ Scruple Tips is an open proposal for sending recipient-locked eCash tips. A sign
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#scruple-money-scroop)
+
 - [Newsletter #53](/en/newsletters/2026-12-16-newsletter/#nostr-protocol-nips-2579)

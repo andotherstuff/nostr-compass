@@ -28,6 +28,19 @@
 # =============================================================================
 
 social_clients:
+  - name: PsstPsst
+    repo: https://github.com/codytseng/psstpsst
+    status: active
+    priority: low
+  - name: hono
+    repo: https://github.com/modestcoders-com/hono
+    status: beta
+    priority: low
+  - name: '@twig Post'
+    repo: https://github.com/tami1A84/post
+    status: beta
+    priority: low
+
   - name: Feather Desktop
     repo: https://github.com/dergigi/feather-desktop
     description: Keyboard-first Qt Quick desktop Nostr reader
@@ -1431,6 +1444,19 @@ social_clients:
     notes: Submitted for the September 30 issue; September 23 and 24 changelog entries document NIP-17 promotion commands and an Android app
 
 longform_clients:
+  - name: OpenRead
+    repo: https://github.com/GarfDev/OpenRead
+    status: active
+    priority: low
+  - name: nostr-reader
+    repo: https://github.com/mariusschober/nostr-reader
+    status: beta
+    priority: low
+  - name: MyEditor
+    repo: https://github.com/rinbal/my_editor
+    status: beta
+    priority: low
+
   - name: Readstr Desktop
     repo: https://github.com/privkeyio/readstr-desktop
     description: Desktop Readstr client using Nostr to synchronize feed reading state
@@ -1660,6 +1686,41 @@ longform_clients:
     notes: Flutter; MLS key-package publication on onboarding; NWC integration; ONNX embedding for in-reader semantic search
 
 messaging_clients:
+  - name: swarmstr
+    repo: https://github.com/chebizarro/swarmstr
+    status: beta
+    priority: low
+  - name: Conversa
+    repo: https://github.com/Eiji-der-Sonnige/Conversa
+    status: beta
+    priority: low
+  - name: glub-chat
+    repo: https://github.com/glub-labs/glub-chat
+    status: beta
+    priority: low
+  - name: Mosavi-iOS
+    repo: https://github.com/MosaviOrg/Mosavi-iOS
+    status: beta
+    priority: low
+  - name: iolite
+    repo: https://github.com/nogringo/iolite
+    status: active
+    priority: low
+  - name: Submarine
+    repo: https://github.com/nogringo/submarine
+    status: active
+    priority: low
+  - name: scruple-talk
+    repo: https://github.com/scruple-money/scruple-talk
+    status: beta
+    priority: low
+
+  - name: Nosnya
+    repo: https://github.com/kojira/nosnya
+    description: Native client for Nostr NIP-28 public chat channels
+    status: beta
+    priority: low
+
   - name: Groundhog / nostrc
     repo: https://github.com/chebizarro/nostrc
     description: GNOME client for Marmot and legacy Nostr messaging
@@ -2172,6 +2233,39 @@ messaging_clients:
     notes: Grew out of bitchat; Marmot (MLS over Nostr) group DMs interoperable with White Noise, NIP-17 gift-wrapped mesh fallback, embedded Lightning wallet, geohash location channels over Nostr relays
 
 media_clients:
+  - name: nostube-desktop
+    repo: https://github.com/flox1an/nostube-desktop
+    status: beta
+    priority: low
+  - name: Vindo
+    repo: https://github.com/Ivan825/Vindo
+    status: active
+    priority: low
+  - name: slideline
+    repo: https://github.com/luannzin/slideline
+    status: active
+    priority: low
+  - name: NostrShot
+    repo: https://github.com/mariusschober/NostrShot
+    status: active
+    priority: low
+  - name: MiniPod
+    repo: https://github.com/MiniPodNet/MiniPod
+    status: active
+    priority: low
+  - name: iris-live
+    repo: https://github.com/mmalmi/iris-live
+    status: beta
+    priority: low
+  - name: onair
+    repo: https://github.com/nogringo/onair
+    status: beta
+    priority: low
+  - name: '@twig Photo'
+    repo: https://github.com/tami1A84/photo
+    status: beta
+    priority: low
+
   - name: Equinox
     repo: https://github.com/newrizen/equinox
     description: Android Nostr media client
@@ -2349,6 +2443,11 @@ media_clients:
     priority: low
 
 marketplaces:
+  - name: marketstalls
+    repo: https://github.com/lnbits/marketstalls
+    status: beta
+    priority: low
+
   - name: Pregonero
     repo: https://github.com/MostroP2P/pregonero
     description: Mostro Nostr order distribution tool
@@ -2595,6 +2694,33 @@ shops:
     notes: NIP-05 verified (bot@giftcardshop.org), single-view reveal-link delivery; DM /menu to start
 
 devtools:
+  - name: aqstr
+    repo: https://github.com/aqstr-com/aqstr-mobile-app
+    status: active
+    priority: low
+  - name: airhop-cli
+    repo: https://github.com/areebahmeddd/airhop-cli
+    status: active
+    priority: low
+  - name: burrowguard
+    repo: https://github.com/kravens/burrowguard
+    status: active
+    priority: low
+  - name: sanki-bot.rs
+    repo: https://github.com/sashite/sanki-bot.rs
+    status: beta
+    priority: low
+  - name: '@twig Relay'
+    repo: https://github.com/tami1A84/relay
+    status: beta
+    priority: low
+
+  - name: print-portal
+    repo: https://github.com/hzrd149/print-portal
+    description: ContextVM server and client for remote printing over Nostr
+    status: beta
+    priority: low
+
   - name: Marmish
     repo: https://github.com/epiphytic/marmish
     description: Marmot remote sessions and file transfer tool
@@ -4046,6 +4172,15 @@ devtools:
     notes: Publishes per-epoch encrypted trees to Blossom and announces references on Nostr; supports Codex, Claude Code, Cursor, OpenCode, and pi session formats
 
 signers:
+  - name: nokandro
+    repo: https://github.com/betonetojp/nokandro
+    status: active
+    priority: low
+  - name: nostr-login
+    repo: https://github.com/TsukemonoGit/nostr-login
+    status: active
+    priority: low
+
   - name: My Signet
     repo: https://github.com/forgesworn/signet-app
     description: Nostr signer with independently released builds
@@ -4462,6 +4597,15 @@ signers:
     notes: Keyless companion app to the Heartwood hardware signing bridge; shares the forgesworn GitHub org with Bray
 
 relays:
+  - name: noscat-relay
+    repo: https://github.com/Letdown2491/noscat-relay
+    status: beta
+    priority: low
+  - name: iolite-server
+    repo: https://github.com/nogringo/iolite-server
+    status: active
+    priority: low
+
   - name: Spurline
     repo: https://github.com/trbouma/spurline
     description: Small Python Nostr relay for local development, with signature checks and PostgreSQL or SQLite storage
@@ -5105,6 +5249,15 @@ relays:
     priority: low
 
 libraries:
+  - name: nostr-c
+    repo: https://github.com/emanuelbertey/nostr-c
+    status: active
+    priority: low
+  - name: nids
+    repo: https://github.com/nostur-com/nids
+    status: beta
+    priority: low
+
   - name: Marmot Flutter
     repo: https://github.com/codeswot/marmot_flutter
     description: Flutter and Android bindings for Marmot
@@ -5852,6 +6005,25 @@ libraries:
     notes: Transport plumbing; Nostr-surface gate applies at triage; submitted via link queue 2026-07-16
 
 wallets:
+  - name: Ecash App
+    repo: https://github.com/fedimint/ecash-app
+    status: active
+    priority: low
+  - name: Kilowallet
+    repo: https://github.com/kilombino/kilowallet
+    status: beta
+    priority: low
+  - name: Scrapper Wallet
+    repo: https://github.com/mptfire/scrapper-wallet-beta
+    status: beta
+    priority: low
+
+  - name: Scroop
+    repo: https://github.com/scruple-money/scroop
+    description: Nostr Android app with integrated ecash wallet and Scruple Tips
+    status: beta
+    priority: low
+
   - name: Nomisma
     repo: https://github.com/Lwb89dev/nomisma
     description: Shared expense ledger synchronized over Nostr
@@ -6275,6 +6447,37 @@ wallets:
     priority: low
 
 other:
+  - name: relayscout
+    repo: https://github.com/Jxck-S/relayscout
+    status: active
+    priority: low
+  - name: tendrl
+    repo: https://github.com/limina1/tendrl-engine
+    status: active
+    priority: low
+  - name: Kratos
+    repo: https://github.com/lwb89dev/kratos
+    status: beta
+    priority: low
+  - name: SpellboundFit
+    repo: https://github.com/lwb89dev/spellboundos
+    status: beta
+    priority: low
+  - name: livelier
+    repo: https://github.com/r0d8lsh0p/livelier
+    status: beta
+    priority: low
+  - name: OpenFumes
+    repo: https://github.com/ww4/openfumes
+    status: beta
+    priority: low
+
+  - name: Echoes Calendar
+    repo: https://github.com/Lwb89dev/astraea
+    description: Echoes Calendar Android app with Nostr event synchronization
+    status: beta
+    priority: low
+
   - name: OakGate
     description: OpenID access gate with Android wallet and point-of-sale pilots built on Safebox Acorn
     platforms: [ android, web ]
@@ -7357,6 +7560,94 @@ protocols:
     notes: Submitted for the September 30 issue; Phase 1 is documented as tested while its NIP and event kinds remain drafts
 
 discovery_followups:
+- name: SheChat
+  repo: https://github.com/anuraaag23/SheChat
+  notes: Watch for an independently verified connection between clients in a geohash room.
+- name: nip17-relay
+  repo: https://github.com/barrydeen/nip17-relay
+  notes: Watch for a tagged deployment and an independent message-client compatibility check.
+- name: nostrface-relay-startos
+  repo: https://github.com/bitcoinismoral/nostrface-relay-startos
+  notes: Watch for a downloadable StartOS package and a package installation receipt.
+- name: nostr-game-relay
+  repo: https://github.com/bryanmatthewsimonson/nostr-game-relay
+  notes: Watch for a second implementation or a reproducible interoperability receipt.
+- name: tasuki
+  repo: https://github.com/Comamoca/tasuki
+  notes: Watch for a public preview build and independent relay/signer compatibility evidence.
+- name: deadhop-relay-startos
+  repo: https://github.com/deadhop/deadhop-relay-startos
+  notes: Confirm the first downloadable .s9pk or published StartOS package from the project.
+- name: machine-mail
+  repo: https://github.com/Dirgha-AI/machine-mail
+  notes: Watch for a tagged release and independent cross-client or public relay interoperability evidence.
+- name: litellm-buzz-gateway
+  repo: https://github.com/FilipHarald/litellm-buzz-gateway
+  notes: Watch for tagged distribution and a confirmed independent Buzz instance/operator using the gateway.
+- name: kalimat
+  repo: https://github.com/hassan2026go/kalimatvideo
+  notes: Monitor canonical repo for a tagged build and bind it to the same signed handler.
+- name: nipper
+  repo: https://github.com/humansinstitute/nipper
+  notes: Watch for supported distribution outside a disposable same-account preview.
+- name: kili
+  repo: https://github.com/jodobear/kili
+  notes: Watch for a tagged CLI distribution and public-relay compatibility receipt.
+- name: orbitdb-identity-provider-nostr
+  repo: https://github.com/Le-Space/orbitdb-identity-provider-nostr
+  notes: Watch for an independent OrbitDB peer integration and a stable release.
+- name: remotesigner
+  repo: https://github.com/lnbits/remotesigner
+  notes: Watch for stable extension distribution or an independent signer/relay interoperability receipt.
+- name: nostr-wallet-effect
+  repo: https://github.com/lungfulmeme/nostr-wallet-effect
+  notes: Watch for a tagged release and a separate client verifying a multi-mint balance result.
+- name: Mosavi-Android
+  repo: https://github.com/MosaviOrg/Mosavi-Android
+  notes: Watch for a published Android artifact and SDK distribution or a verified self-hosted relay deployment.
+- name: proappli_browser_android
+  repo: https://github.com/netvincennes/proappli_browser_android
+  notes: Watch for cross-site WebView signing compatibility and a new signed/distributable build.
+- name: hyfae_v2
+  repo: https://github.com/nod3zer0/hyfae_v2
+  notes: 'Next milestone: signed or reproducible APK containing the synchronization fixes.'
+- name: nostr-push-server
+  repo: https://github.com/nogringo/nostr-push-server
+  notes: Watch for a notification client integrating the server and a tagged deployment.
+- name: fava2
+  repo: https://github.com/pablof7z/fava2
+  notes: Watch for a tagged crate or downstream client adopting this workspace.
+- name: sigil
+  repo: https://github.com/ricardo-duarte-av/sigil
+  notes: Watch for a stable, reproducibly signed APK and an independent relay interoperability test.
+- name: buzz-bot-kit
+  repo: https://github.com/shwaaa21/buzz-bot-kit
+  notes: Watch for an npm package and a tested third-party Buzz integration.
+- name: hermes-messenger
+  repo: https://github.com/smdevcode/hermes-messenger
+  notes: Watch for another signed Android release or public implementation source, keeping it distinct from Hermes
+    Nostr Gateway.
+- name: '@twig Calendar'
+  repo: https://github.com/tami1A84/calendar
+  notes: Track the calendar repo independently. Confirm date-event interoperability with a separate NIP-52 client
+    or signed release.
+- name: '@twig Emoji'
+  repo: https://github.com/tami1A84/emoji
+  notes: Watch for an independent client consuming a custom emoji set published by this tool.
+- name: '@twig Invitation'
+  repo: https://github.com/tami1A84/invitation
+  notes: Verify a NIP-52 invitation and reply in a separate client or a subsequent released build.
+- name: '@twig Message'
+  repo: https://github.com/tami1A84/message
+  notes: Verify independent NIP-17 interop, keep this separate from the @twig directory and calendar.
+- name: SliceWyse
+  repo: https://github.com/thegandabherunda/slicewyse
+  notes: Watch for a stable tagged release and independent synchronization between clients using its Nostr event
+    format.
+- name: apiforge
+  repo: https://github.com/Zer-0ne/apiforge
+  notes: 'Next milestone: tagged/reproducible desktop build with verifiable relay export/import.'
+
 - name: ACE Conduit relay
   repo: https://github.com/conduit-btc/ace-conduit-relay
   description: 'Selected discovery in issue #53'
@@ -7442,12 +7733,6 @@ discovery_followups:
   status: beta
   priority: low
   notes: Watch for a tagged extension with new conversation/payment interoperability.
-- name: Echoes Calendar
-  repo: https://github.com/lwb89dev/astraea
-  description: 'Selected discovery in issue #53'
-  status: beta
-  priority: low
-  notes: Watch for validated cross-client encrypted sync compatibility or a further signed release.
 - name: nid
   repo: https://github.com/macos-node/nid
   description: 'Selected discovery in issue #53'
@@ -7472,12 +7757,6 @@ discovery_followups:
   status: beta
   priority: low
   notes: Watch for another signed release with substantive NWC inventory or compatibility changes.
-- name: Scroop
-  repo: https://github.com/scruple-money/scroop
-  description: 'Selected discovery in issue #53'
-  status: beta
-  priority: low
-  notes: Watch for a signed package shipping the Scruple Tips v2 kind migration or documented interop.
 - name: Nostr Agent Bridge
   repo: https://github.com/smartalb/nostr-agent-bridge
   description: 'Selected discovery in issue #53'
@@ -7649,12 +7928,6 @@ discovery_followups:
   status: beta
   priority: low
   notes: Watch for a shipped change to its Nostr-signed event admission or discovery instead of generic broadcast UI.
-- name: print-portal
-  repo: https://github.com/hzrd149/print-portal
-  description: 'Selected discovery in issue #52'
-  status: beta
-  priority: low
-  notes: Watch for a released, tested multi-user permission step for ContextVM remote printing over Nostr.
 - name: nostr-push
   repo: https://github.com/ikuradon/nostr-push
   description: 'Selected discovery in issue #52'
@@ -7709,12 +7982,6 @@ discovery_followups:
   status: beta
   priority: low
   notes: Watch for a tagged browser release or live demonstration of encrypted Nostr/WebRTC signaling.
-- name: Nosnya
-  repo: https://github.com/kojira/nosnya
-  description: 'Selected discovery in issue #52'
-  status: beta
-  priority: low
-  notes: Watch for the first tagged native Nosnya client package with NIP-28 compatibility.
 - name: chain.cat
   repo: https://github.com/leog/chain.cat
   description: 'Selected discovery in issue #52'

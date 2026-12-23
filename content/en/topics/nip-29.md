@@ -68,6 +68,8 @@ That makes migration and forking possible, but not automatic. The same group id 
 
 **Mentioned in:**
 
+- [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#pablof7z-mosaico)
+
 - [Newsletter #53: Groundhog](/en/newsletters/2026-12-16-newsletter/#chebizarro-nostrc)
 - [Newsletter #52: Nostr Vault](/en/newsletters/2026-12-09-newsletter/#btcforplebs-nostr-vault)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#purrgrammer-grimoire)

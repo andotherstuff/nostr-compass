@@ -24,10 +24,12 @@ The event declares destinations, not a completed payment or a Nostr zap. Clients
 ---
 
 **Primary sources:**
+- [Merged Scruple payment-type addition](https://github.com/nostr-protocol/nips/pull/2584)
 - [NIP-A3 specification](https://github.com/nostr-protocol/nips/blob/master/A3.md)
 - [RFC 8905: The payto URI Scheme](https://www.rfc-editor.org/rfc/rfc8905.html)
 
 **Mentioned in:**
+- [Newsletter #54: NIP-A3 adds scruple payment type](/en/newsletters/2026-12-23-newsletter/#nostr-protocol-nips-2584)
 - [Newsletter #46: xmradar](/en/newsletters/2026-10-28-newsletter/#xmradar)
 - [Newsletter #39: NIP-A3 payment targets reach three clients](/en/newsletters/2026-09-09-newsletter/#nip-a3-payment-targets-reach-three-clients)
 

@@ -16,6 +16,20 @@ def load_module():
 
 
 class ContinuityCheckTests(unittest.TestCase):
+    def test_inline_project_requires_its_own_primary_source(self):
+        checker = load_module()
+        previous = "### Wisp\n\nAn older release.\n"
+        current = (
+            '## Tagged Releases\n\n'
+            '<a id="wisp" data-project="Wisp"></a>Wisp gets another mention. '
+            '<a id="other" data-project="Other"></a>'
+            'Other ships a [release](https://github.com/app/other/releases/tag/v2).'
+        )
+        self.assertEqual(
+            [checker.Finding("Wisp", "no new primary source")],
+            checker.review_history(current, [previous]),
+        )
+
     def test_accepts_immutable_gitworkshop_commit_query(self):
         checker = load_module()
         url = "https://gitworkshop.dev/npub1example/relay.ngit.dev/example?commit=" + "a" * 40

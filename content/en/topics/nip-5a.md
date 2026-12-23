@@ -46,6 +46,7 @@ Root sites use the npub as the subdomain. Named sites use a 50-character base36 
 ---
 
 **Primary sources:**
+- [Open directory-root proposal](https://github.com/nostr-protocol/nips/pull/2588)
 - [NIP-5A Specification](https://github.com/nostr-protocol/nips/blob/master/5A.md)
 - [PR #1538](https://github.com/nostr-protocol/nips/pull/1538) - Original proposal and merge
 - [nsite](https://github.com/lez/nsite) - Reference host implementation
@@ -53,6 +54,7 @@ Root sites use the npub as the subdomain. Named sites use a 50-character base36 
 - [Ditto 2.34.1](https://gitlab.com/soapbox-pub/ditto/-/releases/v2.34.1) - Profile link to an author's root site
 
 **Mentioned in:**
+- [Newsletter #54: NIP-5A proposes directory tree roots](/en/newsletters/2026-12-23-newsletter/#nostr-protocol-nips-2588)
 - [Newsletter #52: nsite Gateway](/en/newsletters/2026-12-09-newsletter/#hzrd149-nsite-gateway)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#nostr-protocol-nips-2540)
 - [Newsletter #45](/en/newsletters/2026-10-21-newsletter/#nostube)
