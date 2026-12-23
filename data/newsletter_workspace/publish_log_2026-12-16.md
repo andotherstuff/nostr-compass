@@ -12,7 +12,7 @@ Deployed page: https://nostrcompass.org/en/newsletters/2026-12-16-newsletter/
 
 ## Merge and deployment
 
-- PR #220 squash-merged into `main` as commit `ce98f1b`.
+- PR #220 merged into `main` as merge commit `ce98f1b`.
 - GitHub Pages workflow https://github.com/andotherstuff/nostr-compass/actions/runs/50079043839 concluded `success`.
 - The canonical URL returned HTTP 200 and contained `Nostr Compass #53`.
 
