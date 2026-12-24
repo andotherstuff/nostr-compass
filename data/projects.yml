@@ -7425,6 +7425,15 @@ other:
     priority: medium
     notes: Pivoted from publisher platform to pure infrastructure 2026-07-20; artists publish under their own keys, open relay, opt-in splits; no public repo found
 
+  - name: Strait
+    description: Desktop app that lets someone you trust use your home internet from their own device; the two devices meet through Nostr, BitTorrent DHT, ntfy or MQTT, then connect directly with no relay
+    platforms: [ linux, macos, windows ]
+    repo: https://github.com/daniad6/strait
+    maintainer: daniad6
+    status: beta
+    priority: medium
+    notes: Rust, Apache-2.0, v0.9.0. Nostr is one of four rendezvous channels (sealed records only). Not independently audited; see docs/SECURITY_MEASURES.md.
+
 protocols:
   - name: NIPs
     description: Nostr Implementation Possibilities - the protocol specification
