@@ -7425,6 +7425,17 @@ other:
     priority: medium
     notes: Pivoted from publisher platform to pure infrastructure 2026-07-20; artists publish under their own keys, open relay, opt-in splits; no public repo found
 
+  - name: "Dogfight '44"
+    description: "WWII cockpit browser game inspired by Air Attack with serverless Nostr/WebRTC multiplayer, Nostr squadrons, and NIP-44 encrypted logbooks"
+    platforms: [ web ]
+    language: javascript
+    repo: https://github.com/SmartALB/dogfight-44
+    website: https://smartalb.github.io/dogfight-44/
+    maintainer: SmartALB
+    status: active
+    priority: low
+    notes: "Also hosted as a decentralized nsite at https://npub15cupas5lvxmxznggp6pfp0mpkud0zm72v25w8yy7h89tha3fu9zs63qlf0.nsite.lol/ and playable on itch.io (https://ometi.itch.io/dogfight-44)"
+
 protocols:
   - name: NIPs
     description: Nostr Implementation Possibilities - the protocol specification
