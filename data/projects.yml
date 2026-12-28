@@ -7434,6 +7434,7 @@ other:
     maintainer: SmartALB
     status: active
     priority: low
+    notes: "Also hosted as a decentralized nsite at https://npub15cupas5lvxmxznggp6pfp0mpkud0zm72v25w8yy7h89tha3fu9zs63qlf0.nsite.lol/ and playable on itch.io (https://ometi.itch.io/dogfight-44)"
 
 protocols:
   - name: NIPs
