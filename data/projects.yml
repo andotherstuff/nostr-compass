@@ -2131,6 +2131,15 @@ messaging_clients:
     priority: medium
     notes: Apache 2.0, Rust; runs as a self-hosted Nostr relay; previously published as block/sprout (renamed 2026)
 
+  - name: nostr.buzz
+    description: Private messenger and social client with encrypted chats, voice and video calls, groups, zaps and games
+    platforms: [ web, desktop, android ]
+    repo: https://github.com/nostr-buzz/nostr-buzz
+    website: https://nostr.buzz
+    status: active
+    priority: low
+    notes: MIT, TypeScript PWA with Tauri desktop builds; not related to Block's Buzz
+
   - name: OpenChat
     description: Chat application built on dotnet-mls and marmot-cs
     repo: https://github.com/DavidGershony/openChat
