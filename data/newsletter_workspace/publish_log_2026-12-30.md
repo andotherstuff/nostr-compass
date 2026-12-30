@@ -25,11 +25,10 @@ Deployed page: https://nostrcompass.org/en/newsletters/2026-12-30-newsletter/
   - Created at `1798659582` (2026-12-30T19:39:42Z)
 - Article: https://njump.me/naddr1qvzqqqr4gupzqa6e2nmnzsgjfzdy520vdy4hywr06c9ue6crpr2zxyq749uu275qqyt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqprpmhxue69uhhyetvv9ujuumwdae8gtnnda3kjctvqy2hwumn8ghj7un9d3shjtnwdaehgu3wdejhgqgjwaehxw309ahkvenrdpskjm3wwp6kyqqddejhwumvv468getj956n2vsqqhw
 - Announcement: https://njump.me/nevent1qvzqqqqqqypzqa6e2nmnzsgjfzdy520vdy4hywr06c9ue6crpr2zxyq749uu275qqyt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqprpmhxue69uhhyetvv9ujuumwdae8gtnnda3kjctvqy2hwumn8ghj7un9d3shjtnwdaehgu3wdejhgqgjwaehxw309ahkvenrdpskjm3wwp6kyqpqepx3pka3dxf77jt558vjxyku5vhxxxev4ym5h7qh3zzswxjx739stx0tzd
-- Signed events and receipts: `publish/out/55/`; ledger entry in `publish/published.json`.
 
 ### Broadcast fan-out
 
-Five of twelve direct targets accepted the article. Twelve of seventeen accepted the announcement. Ditto also returned the article during readback, bringing the durable total to five.
+Four of eleven durable direct targets accepted the article, and eleven of sixteen accepted the announcement. Independent readback from Ditto supplied the fifth durable article copy.
 
 #### Rejections and connection failures
 
@@ -46,7 +45,7 @@ Five of twelve direct targets accepted the article. Twelve of seventeen accepted
 - announcement, `wss://nos.lol`: socket: Opening handshake has timed out
 - announcement, `wss://nostr.mom`: socket: Opening handshake has timed out
 
-`wss://sendit.nosflare.com` is a write-only NIP-66 blaster. Its acceptance counts toward fan-out.
+`wss://sendit.nosflare.com` accepted both events as a write-only NIP-66 blaster. The durable totals exclude it.
 
 ### Independent readback
 
@@ -61,4 +60,4 @@ Exact ID queries covered sixteen durable relays.
 - only the announcement returned by `wss://relay.nos.social`
 - neither event returned by: `wss://nos.lol`, `wss://nostr.mom`, `wss://relay.mostr.pub`, `wss://wot.nostr.party`, `wss://nostr.oxtr.dev`
 
-GATE: PASS (merge and deploy verified; article accepted by 5/12 and announcement by 12/17 direct targets; exact-id readback article=5, announcement=11, floor=5)
+GATE: PASS (merge and deploy verified, exact ID readbacks article=5, announcement=11, floor=5)
