@@ -58,6 +58,59 @@ class AbsoluteWindowTests(unittest.TestCase):
         self.assertEqual(len(bounded["releases"]), 1)
 
 
+class ReleaseWindowTests(unittest.TestCase):
+    def test_release_collection_reads_past_older_releases_on_each_page(self):
+        class Response:
+            status_code = 200
+
+            def __init__(self, rows, next_page=None):
+                self.rows = rows
+                self.headers = {"link": next_page} if next_page else {}
+
+            def json(self):
+                return self.rows
+
+        def release(release_id, published_at, *, draft=False):
+            return {
+                "id": release_id,
+                "tag_name": f"v{release_id}",
+                "html_url": f"https://github.com/example/repo/releases/tag/v{release_id}",
+                "published_at": published_at,
+                "prerelease": True,
+                "draft": draft,
+            }
+
+        class Client:
+            def __init__(self):
+                self.requested_pages = []
+
+            async def get(self, url):
+                self.requested_pages.append(url)
+                if len(self.requested_pages) == 1:
+                    return Response([
+                        release(1, "2026-12-30T10:36:11Z"),
+                        release(2, "2026-12-30T14:37:00Z"),
+                        release(3, "2026-12-30T14:38:00Z", draft=True),
+                    ], "page-two")
+                return Response([
+                    release(4, "2026-12-29T14:12:00Z"),
+                    release(5, "2026-12-30T15:15:00Z"),
+                    release(6, "2026-12-30T15:38:14Z"),
+                ])
+
+            def _parse_next_link(self, header):
+                return header or None
+
+        client = Client()
+        releases = asyncio.run(MODULE.fetch_releases(client, "example", "repo", "2026-12-30T14:30:05Z"))
+        self.assertEqual(["/repos/example/repo/releases?per_page=100", "page-two"], client.requested_pages)
+        self.assertEqual([2, 5, 6], [row["id"] for row in releases])
+        bounded = MODULE.bound_result_until(
+            {"releases": releases}, datetime(2026, 12, 30, 15, 30, 5, tzinfo=timezone.utc)
+        )
+        self.assertEqual([2, 5], [row["id"] for row in bounded["releases"]])
+
+
 class MergedPrEvidenceTests(unittest.TestCase):
     def test_collector_preserves_pr_base_branch_for_editorial_gate(self):
         class Response:

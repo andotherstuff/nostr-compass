@@ -600,16 +600,6 @@ async def fetch_releases(
 ) -> list[dict]:
     since_dt = datetime.fromisoformat(since.replace("Z", "+00:00")) if since else None
 
-    def stop_check(r):
-        if r.get("draft"):
-            return False  # skip drafts but don't stop
-        published_at = r.get("published_at")
-        if since_dt and published_at:
-            pub_dt = datetime.fromisoformat(published_at.replace("Z", "+00:00"))
-            if pub_dt < since_dt:
-                return True  # stop paginating
-        return False
-
     page_size = 50 if is_gitea_client(client) else 100
     endpoint = f"/repos/{owner}/{repo}/releases?limit={page_size}&page=1" if is_gitea_client(client) else f"/repos/{owner}/{repo}/releases?per_page={page_size}"
     results = []
@@ -631,7 +621,6 @@ async def fetch_releases(
             break
 
         page_count = len(data)
-        stop = False
         for r in data:
             if r.get("draft"):
                 continue
@@ -639,8 +628,9 @@ async def fetch_releases(
             if since_dt and published_at:
                 pub_dt = datetime.fromisoformat(published_at.replace("Z", "+00:00"))
                 if pub_dt < since_dt:
-                    stop = True
-                    break
+                    # The release list can interleave older stable releases
+                    # and newer prereleases, including across page boundaries.
+                    continue
             results.append(
                 {
                     "id": r["id"],
@@ -654,8 +644,6 @@ async def fetch_releases(
                 }
             )
 
-        if stop:
-            break
         if is_gitea_client(client):
             if page_count < page_size:
                 break

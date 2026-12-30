@@ -37,6 +37,8 @@ Kind 30267 is a NIP-51 set in which a curator orders applications for one platfo
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#block-21-launcher)
+
 - [Newsletter #53: NIP-82 merges](/en/newsletters/2026-12-16-newsletter/#nip-82-merged)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#arbadacarbayk-gittr)
 - [Newsletter #27: Amethyst v1.12.0 release coverage (historical reference)](/en/newsletters/2026-06-17-newsletter/#amethyst-v1120-ships-cashu-wallets-nutzaps-a-clink-driver-and-tor-self-heal)

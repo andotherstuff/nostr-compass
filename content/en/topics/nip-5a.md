@@ -54,6 +54,8 @@ Root sites use the npub as the subdomain. Named sites use a 50-character base36 
 - [Ditto 2.34.1](https://gitlab.com/soapbox-pub/ditto/-/releases/v2.34.1) - Profile link to an author's root site
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#nostrface-nostrface)
 - [Newsletter #54: NIP-5A proposes directory tree roots](/en/newsletters/2026-12-23-newsletter/#nostr-protocol-nips-2588)
 - [Newsletter #52: nsite Gateway](/en/newsletters/2026-12-09-newsletter/#hzrd149-nsite-gateway)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#nostr-protocol-nips-2540)

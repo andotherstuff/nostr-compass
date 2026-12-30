@@ -47,6 +47,8 @@ Legacy clients and signers still expose NIP-04 encrypt/decrypt methods because o
 - [NIP-04 Specification](https://github.com/nostr-protocol/nips/blob/master/04.md)
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#sixcy-26-rirc)
 - [Newsletter #52: nostr-dm-backup-delete](/en/newsletters/2026-12-09-newsletter/#mattn-nostr-dm-backup-delete)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#dmnyc-sidecar)
 - [Newsletter #47: diVine DM history requery](/en/newsletters/2026-11-04-newsletter/#divine)

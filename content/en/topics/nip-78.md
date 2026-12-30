@@ -60,6 +60,8 @@ NIP-78 deliberately leaves the content format open — applications choose their
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#zer-0ne-apiforge)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#zer-0ne-apiforge)
 - [Newsletter #46: Amethyst](/en/newsletters/2026-10-28-newsletter/#amethyst)
 - [Newsletter #39: Nostr Implementation Possibilities](/en/newsletters/2026-09-09-newsletter/#nostr-implementation-possibilities)

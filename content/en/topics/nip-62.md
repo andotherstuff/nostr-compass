@@ -80,6 +80,8 @@ It also goes beyond [NIP-09](/en/topics/nip-09/). NIP-09 deletes individual even
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#theborakompanioni-nostr-spring-boot-starter)
+
 - [Newsletter #53: rust-nostr restores Cashu and LMDB interoperability](/en/newsletters/2026-12-16-newsletter/#rust-nostr-nostr)
 - [Newsletter #48: NIP-D9 deletion-resistant events](/en/newsletters/2026-11-11-newsletter/#nip-d9-proposes-events-that-resist-deletion)
 - [Newsletter #46: nosfry](/en/newsletters/2026-10-28-newsletter/#nosfry)

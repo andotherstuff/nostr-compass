@@ -51,6 +51,8 @@ Combined with [NIP-11](/en/topics/nip-11/) metadata, clients can discover whethe
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#kojira-nosnya)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#forgesworn-signet-app)
 
 - [Newsletter #53: Fire Wisp 1.3.14](/en/newsletters/2026-12-16-newsletter/#mptfire-wisp)

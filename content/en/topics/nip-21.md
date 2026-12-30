@@ -39,6 +39,8 @@ Support for `nostr:` URIs is broad across the client ecosystem, including the ma
 - [NIP-21 Specification](https://github.com/nostr-protocol/nips/blob/master/21.md)
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#nostr-buzz-nostr-buzz)
 - [Newsletter #39: NIP Deep Dive: URI Links and References in Event Text](/en/newsletters/2026-09-09-newsletter/#nip-deep-dive-uri-links-and-references-in-event-text)
 
 - [Newsletter #19: Nostrability migrates to NIP-34](/en/newsletters/2026-04-22-newsletter/#nostrability-migrates-to-nip-34-and-opens-19-per-nip-interop-trackers)

@@ -50,6 +50,8 @@ Existing implementations also answer different questions. A global trust rank is
 - [Noswot](https://codeberg.org/weex/noswot)
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#btcforplebs-nostr-vault)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#nostr-wot-nostr-wot-extension)
 - [Newsletter #48: nostr-social-graph v4 snapshots](/en/newsletters/2026-11-11-newsletter/#nostr-social-graph)
 - [Newsletter #44](/en/newsletters/2026-10-14-newsletter/#haps)

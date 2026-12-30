@@ -71,6 +71,17 @@ class ContinuityCheckTests(unittest.TestCase):
 
         self.assertEqual([], checker.review(current, previous))
 
+    def test_accepts_an_exact_nostr_at_event_for_repeat_coverage(self):
+        checker = load_module()
+        previous = "### Example\n\nEarlier project coverage.\n"
+        event = "1f866fa5f2b5fe83ab4e1d46e2153ef4ad598d84afafc1ea7e4b87e6625e9106"
+        source = f"https://nostr.at/{event}"
+        current = f"### Example\n\n[Signed release]({source}) ships a new build.\n"
+
+        self.assertEqual([], checker.review_history(current, [previous]))
+        self.assertTrue(checker.repeated_sources(current, {source}))
+        self.assertFalse(checker.has_new_primary_source("[Site](https://nostr.at/)"))
+
     def test_flags_versioned_project_name_in_previous_heading(self):
         checker = load_module()
         previous = """### [Nostrord v2.2.0](https://github.com/nostrord/nostrord/releases/tag/v2.2.0) adds DM controls\n\nThe [release](https://github.com/nostrord/nostrord/releases/tag/v2.2.0) adds controls.\n"""
@@ -138,6 +149,20 @@ class ContinuityCheckTests(unittest.TestCase):
             ),
             findings,
         )
+
+    def test_reuses_primary_sources_only_inside_the_valid_annual_review(self):
+        checker = load_module()
+        source = "https://github.com/example/app/releases/tag/v1.2.0"
+        prior = f"[Release]({source}) shipped."
+        frontmatter = "---\ndate: 2026-12-30\n---\n\n"
+        annual = f"## Nostr in 2026: Year in review\n\n### Relay adoption\n\n[Release]({source}) became widely used.\n"
+
+        self.assertEqual([], checker.review_history(frontmatter + annual, [prior]))
+        weekly = f"## Tagged Releases\n\n### Example App\n\n[Release]({source}) shipped.\n\n"
+        self.assertEqual(1, len(checker.review_history(frontmatter + weekly + annual, [prior])))
+        wrong_date = frontmatter.replace("12-30", "12-23")
+        self.assertEqual(1, len(checker.review_history(wrong_date + annual, [prior])))
+
 
     def test_allows_reused_protocol_pr_with_explicit_merge_transition(self):
         checker = load_module()

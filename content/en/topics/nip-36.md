@@ -19,6 +19,8 @@ NIP-36 defines an optional `content-warning` tag with an optional reason. Client
 - [NIP-36 specification](https://github.com/nostr-protocol/nips/blob/master/36.md)
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#dmnyc-sidecar)
 - [Newsletter #44: Content warnings before display](/en/newsletters/2026-10-14-newsletter/#content-warnings-before-display)
 
 **See also:**

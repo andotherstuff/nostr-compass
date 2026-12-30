@@ -756,9 +756,13 @@ def github_search_queries(since_day: str) -> list[tuple[str, str]]:
 OWNER_SIBLING_OWNER_LIMIT = 800
 GITHUB_QUOTA_RESERVE = 500
 
-OWNER_REPOSITORIES_QUERY = """
-query($login: String!, $after: String) {
-  repositoryOwner(login: $login) {
+
+class OwnerSweepDeferred(RuntimeError):
+    """The configured quota guard did not admit more owner queries."""
+
+
+OWNER_REPOSITORY_SELECTION = """
+  {
     repositories(
       first: 100
       after: $after
@@ -782,8 +786,11 @@ query($login: String!, $after: String) {
       pageInfo { hasNextPage endCursor }
     }
   }
-}
 """
+OWNER_REPOSITORIES_QUERY = (
+    "query($login: String!, $after: String) { repositoryOwner(login: $login) "
+    + OWNER_REPOSITORY_SELECTION + " }"
+)
 
 
 def tracked_github_owners(tracked: dict[str, dict[str, str]]) -> list[str]:
@@ -942,6 +949,8 @@ def fetch_owner_siblings(
     use_graphql: bool = False,
 ) -> list[dict]:
     """Sweep every tracked owner for repositories Compass does not track yet."""
+    if use_graphql and os.environ.get("COMPASS_GITHUB_GH"):
+        return fetch_guarded_owner_siblings(owners, since_day, warnings)
     items: list[dict] = []
     fetcher = fetch_owner_repositories_graphql if use_graphql else fetch_owner_repositories
 
@@ -960,6 +969,94 @@ def fetch_owner_siblings(
             if error:
                 warnings.append(f"github_owner_sibling: {owner}: {error}")
     return items
+
+
+def fetch_guarded_owner_siblings(owners: list[str], since_day: str, warnings: list[str]) -> list[dict]:
+    """Batch serially admitted GraphQL owner pages while retaining per-owner evidence."""
+    items: list[dict] = []
+    for offset in range(0, len(owners), 8):
+        cursors = dict.fromkeys(owners[offset:offset + 8])
+        for page in range(1, 4):
+            next_cursors = {}
+            try:
+                pages = list(guarded_owner_pages(cursors, warnings))
+            except OwnerSweepDeferred as error:
+                warnings.append(f"github_owner_sibling_graphql: {error}")
+                return items
+            for owner, owner_data in pages:
+                connection = (owner_data or {}).get("repositories") or {}
+                nodes = connection.get("nodes") or []
+                stop = owner_data is None
+                for node in nodes:
+                    item = graphql_repository_item(node)
+                    if (item.get("pushed_at") or "")[:10] < since_day:
+                        stop = True
+                        break
+                    if not (item["private"] or item["fork"] or item["archived"]):
+                        items.append(item)
+                info = connection.get("pageInfo") or {}
+                exhausted = stop or info.get("hasNextPage") is False
+                if ACTIVE_WINDOW:
+                    QUERY_PAGES.append(observed_page(
+                        source=f"github-owner-graphql:{owner}", count=len(nodes), cap=100,
+                        exhausted=exhausted, since=ACTIVE_WINDOW[0], until=ACTIVE_WINDOW[1], cursor=str(page),
+                    ))
+                if exhausted:
+                    continue
+                cursor = info.get("endCursor")
+                if page == 3 or not cursor or cursor == cursors[owner]:
+                    warnings.append(f"github_owner_sibling_graphql: {owner}: unfinished pagination at page {page}")
+                else:
+                    next_cursors[owner] = cursor
+            cursors = next_cursors
+            if not cursors:
+                break
+    return items
+
+
+def guarded_owner_pages(cursors: dict[str, str | None], warnings: list[str]):
+    aliases = {f"owner{index}": owner for index, owner in enumerate(cursors)}
+    fields = [
+        f"{alias}: repositoryOwner(login: {json.dumps(owner)}) "
+        + OWNER_REPOSITORY_SELECTION.replace("$after", json.dumps(cursors[owner]))
+        for alias, owner in aliases.items()
+    ]
+    query = "query { rateLimit { remaining resetAt cost } " + " ".join(fields) + " }"
+    command = [os.environ["COMPASS_GITHUB_GH"], "api", "graphql", "-f", f"query={query}"]
+    try:
+        proc = subprocess.run(command, check=False, capture_output=True, text=True, timeout=120)
+        if proc.returncode == 75:
+            raise OwnerSweepDeferred(proc.stderr.strip() or "quota admission deferred")
+        if not proc.stdout.strip():
+            raise ValueError(proc.stderr.strip() or f"empty gh response (exit {proc.returncode})")
+        payload = json.loads(proc.stdout)
+        data = payload.get("data") or {}
+        errors = payload.get("errors", [])
+        if (proc.returncode and not data) or any(not error.get("path") for error in errors):
+            raise ValueError(proc.stderr.strip() or f"GraphQL had no complete response (exit {proc.returncode})")
+    except (ValueError, subprocess.TimeoutExpired) as error:
+        if len(cursors) == 1:
+            warnings.append(f"github_owner_sibling_graphql: {next(iter(cursors))}: {str(error)[-240:]}")
+            return
+        # A long or oversized response can fail the request for every alias.
+        # Retry smaller groups at their original cursors under the same guard.
+        entries = list(cursors.items())
+        middle = len(entries) // 2
+        yield from guarded_owner_pages(dict(entries[:middle]), warnings)
+        yield from guarded_owner_pages(dict(entries[middle:]), warnings)
+        return
+
+    for alias, owner in aliases.items():
+        alias_errors = [error for error in errors if error["path"][0] == alias]
+        owner_data = data.get(alias)
+        # A null owner with NOT_FOUND establishes the login has been retired.
+        # Other incomplete aliases cannot establish that the owner has no repos.
+        if alias not in data or (alias_errors and (
+            owner_data is not None or any(error.get("type") != "NOT_FOUND" for error in alias_errors)
+        )):
+            warnings.append(f"github_owner_sibling_graphql: {owner}: incomplete owner page")
+            continue
+        yield owner, owner_data
 
 
 def github_rate_limits() -> dict[str, dict]:
@@ -1335,6 +1432,8 @@ def main() -> int:
 
     if os.environ.get("COMPASS_SOURCE_PASS_ID"):
         if source_errors:
+            for source, errors in sorted(source_errors.items()):
+                print(f"App discovery {source}: {len(errors)} errors. First: {errors[0]}", file=sys.stderr)
             return 1
         raw = [(f"github:{item.get('id') or item.get('full_name')}") for item in github_items]
         raw += [f"nip89:{event['id']}" for event in nip89_events]

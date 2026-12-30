@@ -68,6 +68,8 @@ Zap splits, defined in an appendix to the NIP, let a recipient publish a kind `0
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#oluengo-mado)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#dmnyc-sidecar)
 - [Newsletter #53: iris-kit adds shared tipping components](/en/newsletters/2026-12-16-newsletter/#mmalmi-iris-kit)
 - [Newsletter #52: lnurl-rune and zap-faucet](/en/newsletters/2026-12-09-newsletter/#lnurl-rune-zap-faucet)

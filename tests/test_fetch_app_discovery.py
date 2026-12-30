@@ -359,6 +359,70 @@ projects:
         graphql_fetch.assert_called_once()
         rest_fetch.assert_not_called()
 
+    def test_guarded_graphql_owner_sweep_batches_and_resumes_only_incomplete_owners(self):
+        mod = load_module()
+        complete = {"repositories": {"nodes": [], "pageInfo": {"hasNextPage": False}}}
+        pending = {"repositories": {"nodes": [], "pageInfo": {"hasNextPage": True, "endCursor": "next"}}}
+        responses = [
+            subprocess.CompletedProcess([], 0, json.dumps({"data": {"owner0": complete, "owner1": pending}}), ""),
+            subprocess.CompletedProcess([], 0, json.dumps({"data": {"owner0": complete}}), ""),
+        ]
+        warnings = []
+        with mock.patch.dict(mod.os.environ, {"COMPASS_GITHUB_GH": "/guarded/gh"}), mock.patch.object(
+            mod.subprocess, "run", side_effect=responses,
+        ) as runner:
+            mod.fetch_owner_siblings(["4383", "paged"], "2026-08-10", warnings=warnings, use_graphql=True)
+        first, second = [call.args[0] for call in runner.call_args_list]
+        self.assertEqual(first[0], "/guarded/gh")
+        self.assertIn('owner0: repositoryOwner(login: "4383")', first[-1])
+        self.assertIn('owner1: repositoryOwner(login: "paged")', first[-1])
+        self.assertIn('owner0: repositoryOwner(login: "paged")', second[-1])
+        self.assertIn('after: "next"', second[-1])
+        self.assertNotIn("4383", second[-1])
+        self.assertEqual(warnings, [])
+
+    def test_guarded_graphql_owner_sweep_reports_partial_errors(self):
+        mod = load_module()
+        complete = {"repositories": {"nodes": [], "pageInfo": {"hasNextPage": False}}}
+        response = subprocess.CompletedProcess([], 1, json.dumps({
+            "data": {"owner0": complete, "owner1": None, "owner2": None},
+            "errors": [
+                {"path": ["owner1"], "type": "NOT_FOUND"},
+                {"path": ["owner2"], "type": "SERVICE_UNAVAILABLE"},
+            ],
+        }), "")
+        warnings = []
+        with mock.patch.dict(mod.os.environ, {"COMPASS_GITHUB_GH": "/guarded/gh"}), mock.patch.object(
+            mod.subprocess, "run", return_value=response,
+        ):
+            mod.fetch_owner_siblings(["active", "retired", "broken"], "2026-08-10",
+                                     warnings=warnings, use_graphql=True)
+        self.assertEqual(warnings, ["github_owner_sibling_graphql: broken: incomplete owner page"])
+
+    def test_guarded_owner_sweep_splits_failed_batches_and_stops_when_quota_is_deferred(self):
+        mod = load_module()
+        complete = {"repositories": {"nodes": [], "pageInfo": {"hasNextPage": False}}}
+        responses = [
+            subprocess.CompletedProcess([], 1, "", "HTTP 502"),
+            subprocess.CompletedProcess([], 0, json.dumps({"data": {"owner0": complete}}), ""),
+            subprocess.CompletedProcess([], 0, json.dumps({"data": {"owner0": complete}}), ""),
+            subprocess.CompletedProcess([], 75, "", "Shared GraphQL reserve reached"),
+        ]
+        warnings = []
+        with mock.patch.dict(mod.os.environ, {"COMPASS_GITHUB_GH": "/guarded/gh"}), mock.patch.object(
+            mod.subprocess, "run", side_effect=responses,
+        ) as runner:
+            pages = list(mod.guarded_owner_pages({"alpha": "p1", "beta": "p2"}, warnings))
+            mod.fetch_guarded_owner_siblings([f"owner{i}" for i in range(10)], "2026-08-10", warnings)
+        self.assertEqual(pages, [("alpha", complete), ("beta", complete)])
+        self.assertEqual(warnings, ["github_owner_sibling_graphql: Shared GraphQL reserve reached"])
+        commands = [call.args[0][-1] for call in runner.call_args_list]
+        self.assertEqual(len(commands), 4)
+        self.assertIn('after: "p1"', commands[1])
+        self.assertNotIn("beta", commands[1])
+        self.assertIn('after: "p2"', commands[2])
+        self.assertNotIn("alpha", commands[2])
+
     def test_graphql_owner_login_is_always_passed_as_a_string(self):
         mod = load_module()
         payload = {"data": {"repositoryOwner": {"repositories": {

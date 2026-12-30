@@ -75,6 +75,8 @@ NIP-30 custom emoji also work in kind 7 reaction events. A reaction with `conten
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#haven-organization-matrix-appservice-nostr)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#com-librenostr-android)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#nbd-wtf-nostr-tools)
 - [Newsletter #41: NIP Deep Dive](/en/newsletters/2026-09-23-newsletter/#nip-deep-dive-custom-emoji-and-video-events)

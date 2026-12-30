@@ -213,3 +213,49 @@ tracked_repos:
     relays: [wss://relay.ngit.dev]
     in_projects_yml: false
     notes: Local Markdown diary with encrypted Nostr backup
+
+  - name: The Glass
+    d_tag: the-glass
+    pubkey: 4e5622b575cdbb4d5ded093e48c68cd3f724fad547142f0c1b0aec2f2b2a0b2e
+    relays: [wss://relay.ngit.dev]
+    in_projects_yml: false
+    notes: Android app generator that stores signed Nostr events in a local relay
+
+  - name: Voca
+    d_tag: voca
+    pubkey: f5ca99aa647fc9847adb61b6ed200d9b159093a5b9726c4e4e2b99bf9fd3238f
+    relays: [wss://relay.ngit.dev]
+    in_projects_yml: true
+
+  - name: Torii Quest
+    d_tag: torii-quest
+    pubkey: ec79b568bdea63ca6091f5b84b0c639c10a0919e175fa09a4de3154f82906f25
+    relays: [wss://relay.ngit.dev]
+    in_projects_yml: true
+
+  - name: Hibiki
+    d_tag: torii-hibiki
+    pubkey: ec79b568bdea63ca6091f5b84b0c639c10a0919e175fa09a4de3154f82906f25
+    relays: [wss://relay.ngit.dev]
+    in_projects_yml: true
+
+  - name: Hermes Chat
+    d_tag: Hermes-Chat
+    pubkey: 1426b886e768112a78299f6039bbafb3bfdfa8d59d65cb029b781d3a313af20b
+    relays: [wss://relay.ngit.dev]
+    in_projects_yml: false
+    notes: Desktop prototype for Nostr group messages
+
+  - name: Newlay control panel
+    d_tag: newlay-ui
+    pubkey: fba1c6d818c07847a5518167bc2bf26b9098824530e80ed5f0d4c1ef49c52f79
+    relays: [wss://relay.ngit.dev]
+    in_projects_yml: false
+    notes: Web interface for configuring and moderating a Newlay relay
+
+  - name: Staircase AI bot
+    d_tag: staircase-ai-bot
+    pubkey: fba1c6d818c07847a5518167bc2bf26b9098824530e80ed5f0d4c1ef49c52f79
+    relays: [wss://relay.ngit.dev]
+    in_projects_yml: false
+    notes: Cordn group bot powered by a configured local model endpoint

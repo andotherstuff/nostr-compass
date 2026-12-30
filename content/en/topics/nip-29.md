@@ -38,6 +38,8 @@ That makes migration and forking possible, but not automatic. The same group id 
 
 ## Recent Spec Work
 
+A December 27, 2026 [NIP-29 update](https://github.com/nostr-protocol/nips/commit/8b67ed190132be48668d8d0e04384e25f842435c) defines interoperable emoji reactions for group calls where LiveKit carries call audio, video, and reaction data. Those reactions use ephemeral LiveKit data packets and never become Nostr events.
+
 - [PR #2310](https://github.com/nostr-protocol/nips/pull/2310) and hodlbod's [Flotilla 1.7.3/1.7.4 release notes](https://gitea.coracle.social/coracle/flotilla/src/tag/1.7.4) propose kind-9 wrapping of non-chat content types (calendar events, polls, other payloads) so the room context is preserved when those objects are sent into a group.
 - [PR #2319](https://github.com/nostr-protocol/nips/pull/2319) extends the spec with a subgroup hierarchy so a single group can host multiple parallel channels without spawning independent groups on the same relay; the subgroup identifier piggybacks on the existing `h` tag, preserving single-`h`-tag messages for older clients.
 - [PR #2316](https://github.com/nostr-protocol/nips/pull/2316) defines explicit permissions on the kind `39003` role event so each role becomes a named set of granted operations (invite, add-user, remove-user, edit-metadata, delete-event, add-permission) with an optional time-bound expiry.
@@ -51,6 +53,7 @@ That makes migration and forking possible, but not automatic. The same group id 
 ---
 
 **Primary sources:**
+- [NIP-29 group call reactions](https://github.com/nostr-protocol/nips/commit/8b67ed190132be48668d8d0e04384e25f842435c)
 - [NIP-29 Specification](https://github.com/nostr-protocol/nips/blob/master/29.md)
 - [PR #2106](https://github.com/nostr-protocol/nips/pull/2106) - Clarified `private`, `closed`, and `hidden`
 - [PR #2190](https://github.com/nostr-protocol/nips/pull/2190) - Clarified relay URL as the relay key
@@ -67,6 +70,8 @@ That makes migration and forking possible, but not automatic. The same group id 
 - [Mosaico 0.1.2](https://github.com/pablof7z/mosaico/releases/tag/v0.1.2) - shared-awareness fabric for coding-agent sessions
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#nip-29-call-reactions)
 
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#pablof7z-mosaico)
 

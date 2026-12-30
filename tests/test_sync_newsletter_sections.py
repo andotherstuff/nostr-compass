@@ -85,6 +85,19 @@ Protocol.
             self.assertIn(path, written)
             self.assertIn("### RelayKit", path.read_text())
 
+    def test_year_in_review_replaces_stale_deep_dive_artifact(self):
+        annual = "## Nostr in 2026: Year in review\n\n### Relay adoption\n\nAnnual review.\n"
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp)
+            stale = output / "nip-deep-dive.md"
+            stale.write_text("stale\n")
+
+            written = self.mod.synchronize(f"{self.canonical}\n{annual}", output)
+
+            self.assertIn(output / "history.md", written)
+            self.assertTrue((output / "history.md").read_text().startswith(annual))
+            self.assertFalse(stale.exists())
+
     def test_modern_headings_and_writer_provenance_are_preserved(self):
         newsletter = self.canonical.replace("## Releases", "## Tagged Releases")
         newsletter = newsletter.replace("## Unreleased Changes", "## In Development")

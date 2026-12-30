@@ -31,6 +31,7 @@ The Rust implementation includes UDP transport and bloom-filter-based discovery.
 ---
 
 **Primary sources:**
+- [FRC specification corpus](https://github.com/jmcorgan/fips-frcs/commit/5f5b05e5cf9575f5cdc97ddf345ef962490dafeb)
 - [FIPS Repository](https://github.com/jmcorgan/fips)
 - [Design Documentation](https://github.com/jmcorgan/fips/blob/master/docs/design/fips-intro.md)
 - [fips2go 0.7.0 release](https://github.com/fr34aky/fips2go/releases/tag/v0.7.0)
@@ -39,6 +40,8 @@ The Rust implementation includes UDP transport and bloom-filter-based discovery.
 - [Vault Apple nearby FIPS source](https://github.com/btcforplebs/nostr-vault/commit/f5dbc6783b12ce5ab633c08e3eab098e129fc492)
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#jmcorgan-fips-frcs)
 
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#origami74-myco)
 
