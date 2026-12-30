@@ -213,12 +213,14 @@ def validate(
                     # the explicit limitation to this PR in the same draft paragraph.
                     status = branch.get("development_status")
                     qualifier = f"{status} on `{branch['base_ref']}`, not yet integrated into `{branch['default_branch']}`"
+                    sentence_start = qualifier[:1].upper() + qualifier[1:]
                     development = (
                         status in ("development", "proposal")
                         and next((pr.get("base_ref") for pr in row["prs"] if pr["url"] == url), None) == branch["base_ref"]
                         and draft is not None
                         and any(
-                            url in re.findall(r"https://[^\s<>()\[\]`]+", paragraph) and qualifier in paragraph
+                            (qualifier in paragraph or sentence_start in paragraph)
+                            and url in re.findall(r"https://[^\s<>()\[\]`]+", paragraph)
                             for paragraph in re.split(r"\n\s*\n", draft)
                         )
                     )

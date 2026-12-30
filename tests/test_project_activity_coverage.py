@@ -115,8 +115,14 @@ class ProjectActivityCoverageTests(unittest.TestCase):
     def test_explicit_development_and_proposal_milestones(self):
         for status in ("development", "proposal"):
             with self.subTest(status=status):
-                activity, decisions, _, draft = self.development_fixture(status)
+                activity, decisions, branch, draft = self.development_fixture(status)
                 self.assertEqual(coverage.validate(activity, decisions, draft), [])
+                sentence_start = (f"{status.title()} on `dev`, not yet integrated into `master`,"
+                                  f" covers [relay work]({branch['url']}).")
+                self.assertEqual(coverage.validate(activity, decisions, sentence_start), [])
+                wrong_case = sentence_start.replace("`dev`", "`Dev`")
+                self.assertTrue(any("lacks default-branch integration" in error
+                                    for error in coverage.validate(activity, decisions, wrong_case)))
 
     def test_development_citation_must_match_the_complete_pr_url(self):
         activity, decisions, branch, draft = self.development_fixture()

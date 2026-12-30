@@ -50,6 +50,8 @@ In mixed environments, clients still need graceful fallback behavior because not
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#flox1an-nostube)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#0ceanslim-grain)
 - [Newsletter #7: Damus ships negentropy for reliable DM syncing](/en/newsletters/2026-01-28-newsletter/#damus-ships-negentropy-for-reliable-dm-syncing)
 - [Newsletter #12](/en/newsletters/2026-03-04-newsletter/)

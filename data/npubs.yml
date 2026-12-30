@@ -21,6 +21,1242 @@ no_dm:
 # These remain visible to validation and workflow reporting, but never become
 # mentions or outreach recipients.
 unresolved:
+  ngit project account:
+    checked_at: '2026-12-29'
+    reason: The official tag and project sources identify the maintainer. A separate public project key remains unverified.
+    sources:
+    - https://github.com/DanConwayDev/ngit-cli/releases/tag/v3.3.1
+    - https://danconwaydev.com/
+  Nalgorithm project account:
+    checked_at: '2026-12-29'
+    reason: The tagged README identifies the maintainer's personal Nostr profile. A separate public project key remains unverified.
+    sources:
+    - https://github.com/jooray/nalgorithm/blob/android-v1.0.5/README.md
+    - https://juraj.bednar.io/showcase/#AI-02
+  nostr.buzz project account:
+    checked_at: '2026-12-29'
+    reason: The app domain confirms its lead developer's profile. The root NIP-05 lookup supplied no distinct project key.
+    sources:
+    - https://nostr.buzz/.well-known/nostr.json?name=_
+    - https://github.com/andotherstuff/nostr-compass/pull/226
+  Suvidha project account:
+    checked_at: '2026-12-29'
+    reason: The upstream source and Android debug release identify the developer on GitHub without identifying a public project key.
+    sources:
+    - https://github.com/Sri8397/suvidha-expenses
+    - https://github.com/Sri8397/suvidha-expenses/releases/tag/v1.0.5
+  Srikant Agrawal Suvidha maintainer:
+    checked_at: '2026-12-29'
+    reason: GitHub names the release author and sole listed human contributor. The repository and checked relay profiles did not establish the author's Nostr key.
+    sources:
+    - https://github.com/Sri8397
+    - https://github.com/Sri8397/suvidha-expenses/releases/tag/v1.0.5
+  Bloom project account:
+    checked_at: '2026-12-29'
+    reason: The primary repository and first tagged release establish the GitHub project but do not identify a separate public project npub.
+    sources:
+    - https://github.com/nostrnative/bloom
+    - https://github.com/nostrnative/bloom/releases/tag/v0.1.0
+  9qeklajc Bloom contributor:
+    checked_at: '2026-12-29'
+    reason: GitHub identifies this contributor to the source repository. A public binding to a personal Nostr key was unavailable.
+    sources:
+    - https://github.com/9qeklajc
+    - https://github.com/nostrnative/bloom/graphs/contributors
+  Blossom project account:
+    checked_at: '2026-12-29'
+    reason: The specifications are maintained in the maintainer's GitHub namespace and no separate verified project npub was established from the specification and maintainer sources.
+    sources:
+    - https://github.com/hzrd149/blossom
+    - https://github.com/hzrd149/blossom/pull/100
+  'Cambium #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/forgesworn/cambium
+    - https://github.com/forgesworn/cambium/releases/tag/v0.9.2
+    - https://github.com/forgesworn/cambium/pull/47
+    - https://github.com/forgesworn/cambium/pull/46
+    - https://github.com/forgesworn/cambium/blob/v0.9.2/README.md
+  'Noscat CLI #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/letdown2491/noscat
+    - https://github.com/Letdown2491/noscat/releases/tag/v0.12.0
+    - https://github.com/Letdown2491/noscat-desktop/releases/tag/v0.12.0
+    - https://github.com/Letdown2491/noscat-android/releases/tag/v0.12.0
+  'mubarakcoded #55 MDK contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/marmot-protocol/mdk/pull/5141
+    - https://github.com/marmot-protocol/mdk/pull/5057
+    - https://github.com/marmot-protocol/mdk
+    - https://github.com/marmot-protocol/mdk/releases/tag/v0.25.0
+    - https://github.com/marmot-protocol/mdk/releases/tag/marmotkit-v0.25.0
+  'Vector Preview 22 #55 human release maintainer':
+    checked_at: '2026-12-29'
+    reason: GitHub Actions published Preview 22. Existing personal bindings cover the historic maintainer and cofounder design contributor roles. The human release maintainer remains unattributed.
+    sources:
+    - https://github.com/vectorprivacy/vector
+    - https://github.com/VectorPrivacy/Vector/releases/tag/v0.6.0-19
+    - https://github.com/VectorPrivacy/Vector/releases/tag/v0.6.0-20
+    - https://github.com/VectorPrivacy/Vector/releases/tag/v0.6.0-21
+    - https://github.com/VectorPrivacy/Vector/releases/tag/v0.6.0-22
+  'Cordn KMP #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/vitorpamplona/cordn-kmp
+    - https://github.com/vitorpamplona/cordn-kmp/releases/tag/v1.8.1
+    - https://github.com/vitorpamplona/cordn-kmp/releases/tag/v1.9.0
+    - https://github.com/vitorpamplona/cordn-kmp/pull/24
+    - https://github.com/vitorpamplona/cordn-kmp/pull/26
+  'nosvelte #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/akiomik/nosvelte
+    - https://github.com/akiomik/nosvelte/releases/tag/v0.6.2
+    - https://github.com/akiomik/nosvelte/pull/224
+    - https://github.com/akiomik/nosvelte/pull/226
+  'Cashu.me #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/cashubtc/cashu.me
+    - https://github.com/cashubtc/cashu.me/releases/tag/0.4
+    - https://github.com/cashubtc/cashu.me/pull/542
+    - https://github.com/cashubtc/cashu.me/pull/563
+    - https://github.com/cashubtc/cashu.me/pull/574
+  'callebtc #55 Cashu.me release publisher':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/cashubtc/cashu.me/releases/tag/0.4
+    - https://github.com/cashubtc/cashu.me
+    - https://github.com/cashubtc/cashu.me/pull/542
+    - https://github.com/cashubtc/cashu.me/pull/563
+    - https://github.com/cashubtc/cashu.me/pull/574
+  'njump #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/fiatjaf/njump
+    - https://github.com/fiatjaf/njump/releases/tag/v0.3.1
+    - https://github.com/fiatjaf/njump/releases/tag/v0.3.2
+    - https://github.com/fiatjaf/njump/pull/179
+    - https://github.com/fiatjaf/njump/pull/181
+  'Nostru #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/i2dor/nostru
+    - https://github.com/i2dor/nostru/commit/339e0ccccb8356996cbc6d14b00656b04091f694
+    - https://github.com/i2dor/nostru/commit/28efbb9d9f6b14e8f3373e97b2e72029af19cd3e
+    - https://github.com/i2dor/nostru/commit/7c100fc8f05d0d7d53036f754c46dab6fc9523b2
+  'i2dor #55 Nostru contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/i2dor/nostru/commit/7c100fc8f05d0d7d53036f754c46dab6fc9523b2
+    - https://github.com/i2dor/nostru/commit/28efbb9d9f6b14e8f3373e97b2e72029af19cd3e
+    - https://github.com/i2dor/nostru/commit/339e0ccccb8356996cbc6d14b00656b04091f694
+    - https://github.com/i2dor/nostru
+  'Dev #55 nostr-double-ratchet contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/irislib/nostr-double-ratchet/commit/a195090d5e73c12bb5e737ff0ea243787ca7a825
+    - https://github.com/irislib/nostr-double-ratchet/commit/a4132d52154cac89b7c2df8976b3210030e5456b
+    - https://github.com/irislib/nostr-double-ratchet/commit/4e1c880b235f9aeb3cfef48410b81f9e2ee85429
+    - https://github.com/irislib/nostr-double-ratchet/commit/eedbd6a2bee4523feecc89480a929978e5654bc0
+    - https://github.com/irislib/nostr-double-ratchet
+  'Nostr Emanator #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/jooray/nostr-emanator
+    - https://github.com/jooray/nostr-emanator/commit/89206c53202cd321efd4b69e0d69caa44e2ba565
+    - https://github.com/jooray/nostr-emanator/commit/14c1597401bdf6a72fdc2434983f64ef5158659d
+    - https://github.com/jooray/nostr-emanator/commit/9eb77b31d5c9605abc97fc4a45ff1bd8abadc7fe
+  'sh1ftred #55 Kernlize web contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/kernlize/web/pull/197
+    - https://github.com/kernlize/web
+  'lontivero #55 Nostra contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/lontivero/Nostra/pull/90
+    - https://github.com/lontivero/Nostra/pull/89
+    - https://github.com/lontivero/Nostra/pull/83
+    - https://github.com/lontivero/Nostra/pull/81
+    - https://github.com/lontivero/Nostra/pull/74
+  'maxgfr #55 Agora contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/maxgfr/agora/pull/48
+    - https://github.com/maxgfr/agora/pull/47
+    - https://github.com/maxgfr/agora/commit/b1f8b1dca4d6adcf8f7848395d7e16f1f4c7df1f
+    - https://github.com/maxgfr/agora/commit/d96ab081369ef637a043cf389b3088cb245f56d9
+    - https://github.com/maxgfr/agora
+  'Dev #55 Nostr VPN contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/mmalmi/nostr-vpn/commit/5898a3cfc16ddf1799711ba3f2d13df1a6748e6d
+    - https://github.com/mmalmi/nostr-vpn
+  'dskvr #55 Nostr.watch contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/sandwichfarm/nostr-watch/pull/1095
+    - https://github.com/sandwichfarm/nostr-watch/pull/1093
+    - https://github.com/sandwichfarm/nostr-watch/pull/1091
+    - https://github.com/sandwichfarm/nostr-watch
+  'NYM #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/spl0itable/nym
+    - https://github.com/Spl0itable/NYM/releases/tag/v3.76.545%2B1188
+    - https://github.com/Spl0itable/NYM/compare/v3.76.545%2B1182...v3.76.545%2B1188
+  'awake-devel #55 Magnetar contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/awake-devel/magnetar/pull/21
+    - https://github.com/awake-devel/magnetar/commit/e1ced9e16776a0b157f547fe321200f4a6c31cc0
+    - https://github.com/awake-devel/magnetar
+    - https://github.com/awake-devel/magnetar/releases/tag/v0.4.0
+  'BitBlik #55 contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/bit-blik/bitblik
+    - https://github.com/bit-blik/bitblik/commit/60ee49e2f35f262db8cf11407dffbf906f6cef26
+    - https://github.com/bit-blik/bitblik/commit/08bc8b938eb6bf0652a4e59742a564bd8ce9f518
+    - https://github.com/bit-blik/bitblik/commit/bfe13bf54ca98f5d04a3a4b484c6dbdd812c7640
+    - https://github.com/bit-blik/bitblik/commit/16ed2a79f421c5043540d2f77c9b9efe1bb86add
+  'brow #55 Buzz contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/block/buzz/pull/10659
+    - https://github.com/block/buzz
+    - https://github.com/block/buzz/pull/10648
+    - https://github.com/block/buzz/pull/10655
+    - https://github.com/block/buzz/pull/10649
+  'cloud-on-prem #55 Buzz contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/block/buzz/pull/10630
+    - https://github.com/block/buzz
+    - https://github.com/block/buzz/pull/10648
+    - https://github.com/block/buzz/pull/10655
+    - https://github.com/block/buzz/pull/10649
+  'kalvinnchau #55 Buzz contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/block/buzz/pull/10648
+    - https://github.com/block/buzz/pull/10655
+    - https://github.com/block/buzz/pull/10649
+    - https://github.com/block/buzz
+    - https://github.com/block/buzz/pull/10659
+  'hivestr #55 Swarm contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/HiveTalk/swarm/pull/103
+    - https://github.com/HiveTalk/swarm/pull/96
+    - https://github.com/hivetalk/swarm
+  'Dev #55 Iris Chat contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/irislib/iris-chat-rs/commit/9ad219a8ba58321b612bbe9cbfecdb3926179666
+    - https://github.com/irislib/iris-chat-rs
+  'arkanoider #55 Mostro contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/MostroP2P/mostro/pull/1198
+    - https://github.com/mostrop2p/mostro
+  'abdullahtools90-hub #55 nostr-tools contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/nbd-wtf/nostr-tools/pull/623
+    - https://github.com/nbd-wtf/nostr-tools
+    - https://github.com/nbd-wtf/nostr-tools/pull/619
+    - https://github.com/nbd-wtf/nostr-tools/pull/620
+    - https://github.com/nbd-wtf/nostr-tools/pull/621
+  'antcybersec #55 nostr-tools contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/nbd-wtf/nostr-tools/pull/621
+    - https://github.com/nbd-wtf/nostr-tools/pull/620
+    - https://github.com/nbd-wtf/nostr-tools/pull/619
+    - https://github.com/nbd-wtf/nostr-tools
+    - https://github.com/nbd-wtf/nostr-tools/pull/623
+  'TheAwiteb #55 rust-nostr contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/nostrdevkit/nostr/pull/1552
+    - https://github.com/rust-nostr/nostr
+    - https://github.com/nostrdevkit/nostr/pull/1555
+    - https://github.com/nostrdevkit/nostr/pull/1554
+  'Ditto #55 project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/soapbox-pub/ditto
+    - https://github.com/soapbox-pub/ditto/commit/c4cf21179f4ba1f4edb01141b343d9433270de4b
+    - https://github.com/soapbox-pub/ditto/commit/e55283c72d1e0ae5c1f9c894e505414c2c3e8fc2
+    - https://github.com/soapbox-pub/ditto/commit/654e214eeca73e5801cc0b2f6688085310ddb42e
+    - https://github.com/soapbox-pub/ditto/commit/d6a5cbebc11d0f62f5a079b2f89c724975946783
+  'Cordn #55 protocol project account':
+    checked_at: '2026-12-29'
+    reason: A distinct project or organization key could not be established from the retained source and existing registry evidence for this repository.
+    sources:
+    - https://github.com/cordn-msg/cordn
+    - https://github.com/Cordn-msg/cordn/pull/19
+    - https://github.com/Cordn-msg/cordn/pull/24
+  'Besao21 #55 Cordn spec contributor':
+    checked_at: '2026-12-29'
+    reason: The retained source identifies this role or source actor. A personal Nostr key bound to this exact role could not be established from the evidence on hand.
+    sources:
+    - https://github.com/Cordn-msg/cordn/pull/19
+    - https://github.com/Cordn-msg/cordn/pull/24
+    - https://github.com/cordn-msg/cordn
+  'NAAN #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/dergigi/naan/releases/tag/v0.20.0-rc.1
+    - https://github.com/dergigi/naan/releases/tag/v0.26.0
+    - https://github.com/dergigi/naan/blob/v0.26.0/README.md#customize-your-node
+  'Accanto #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/detlev-funke/accanto/releases/tag/v0.2.0.204
+    - https://github.com/detlev-funke/accanto/releases/tag/v0.2.0.190
+    - https://github.com/detlev-funke/accanto/releases/tag/v0.2.0.198
+  'detlev-funke #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies detlev-funke on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/detlev-funke/accanto/blob/main/README.md
+    - https://api.github.com/users/detlev-funke/social_accounts
+    - https://detlev-funke.github.io/.well-known/nostr.json?name=_
+  'Polaroids #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://njump.me/1aa439727d4c39d2a3dfebec03ed19f3c592f247960b11bc11b6e16190f97c5e
+  'Bookshelf #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/decent-newsroom/bookshelf-app/releases/tag/v0.3.0
+    - https://github.com/decent-newsroom/bookshelf-app/commit/84d7e0ef9f103dfc2d329d889ed3208239629f02
+    - https://github.com/decent-newsroom/bookshelf-app/commit/cd8acf52662bda977ea3f2d10873c22fe58ca247
+  'Bookshelf maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/decent-newsroom/bookshelf-app/releases/tag/v0.3.0
+    - https://github.com/decent-newsroom/bookshelf-app/commit/84d7e0ef9f103dfc2d329d889ed3208239629f02
+    - https://github.com/decent-newsroom/bookshelf-app/commit/cd8acf52662bda977ea3f2d10873c22fe58ca247
+  'Nek.uno maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://nek.uno/
+    - https://github.com/iami-earth/nekuno/releases/tag/v7.2.0
+    - https://github.com/iami-earth/nekuno/commit/c876205b92e97e576adf1f5db4313cc441aebe81
+  'Kinko-Desktop #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/gitraijin/Kinko-Desktop/releases/tag/v0.1.0
+  'Kinko-Desktop maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/gitraijin/Kinko-Desktop/releases/tag/v0.1.0
+  'Alexandria contributors #55':
+    checked_at: '2026-12-29'
+    reason: The cited forge record identifies the contributor. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/humansinstitute/alexandria-mac/releases/tag/v0.2.0-build.20
+    - https://github.com/humansinstitute/alexandria-mac/commit/f4900b1283ac0d10fe869880279d6e2ffbba1d19
+  'Alexandria #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/humansinstitute/alexandria-mac/releases/tag/v0.2.0-build.18
+    - https://github.com/humansinstitute/alexandria-mac/releases/tag/v0.2.0-build.19
+    - https://github.com/humansinstitute/alexandria-mac/releases/tag/v0.2.0-build.20
+  'Nostrocket CLI #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/hzrd149/nostrocket-cli/releases/tag/v0.1.0
+    - https://github.com/hzrd149/nostrocket-cli/commit/12c4e4f65249c5323cacc1e30fa549badfc75d2e
+    - https://github.com/nostrocket/NIPS/commit/7537c8786b749626d33a9498637bc345b2396b36
+  'Kyrn #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/LiBro-Society/kyrn-android/releases/tag/v1.2.0
+  'LiBro-Society #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies LiBro-Society on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/LiBro-Society/kyrn-android/blob/main/README.md
+    - https://github.com/LiBro-Society/kyrn-android/releases/tag/v1.2.0
+  'akebono #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/lkjsxc/akebono/releases/tag/v0.5
+    - https://github.com/lkjsxc/akebono/releases/tag/v0.6.8
+    - https://github.com/lkjsxc/akebono/releases/tag/ios-v0.6.10
+  'dumb-relay #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/nogringo/dumb-relay/releases/tag/v0.1.0
+    - https://github.com/nogringo/dumb-relay/releases/tag/v0.4.0
+    - https://github.com/nogringo/dumb-relay/commit/8228f2ad6505f1136768f5b00369b60490d576c8
+  'cryptogram-android #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/nullnullseven/cryptogram-android/releases/tag/v13.4.6-1
+    - https://github.com/nullnullseven/cryptogram-android/releases/tag/v13.4.6-2
+  'nullnullseven #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies nullnullseven on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/nullnullseven/cryptogram-android/releases/tag/v13.4.6-1
+    - https://github.com/nullnullseven/cryptogram-android/releases/tag/v13.4.6-2
+  'S7NC #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies S7NC on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/S7NC/Nostr-Boutique-Client
+    - https://github.com/S7NC/Nostr-Boutique-Client/releases/tag/v0.3.0-beta.1
+    - https://github.com/S7NC/Nostr-Boutique-Client/releases/tag/v0.2.0-beta.1
+  'Nostr2Telegram #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/weskerty/Nostr2Telegram/releases/tag/v0.3.0
+  'weskerty #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies weskerty on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/weskerty/Nostr2Telegram
+    - https://github.com/weskerty/Nostr2Telegram/releases/tag/v0.3.0
+    - https://github.com/weskerty/Nostr2Telegram/releases/tag/v0.1.0
+  'Satori Desktop #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Letdown2491/satori-desktop/releases/tag/v0.22.0
+  'Satori Desktop maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/Letdown2491/satori-desktop/releases/tag/v0.22.0
+  'NostrFace #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/nostrface/nostrface/releases/tag/v0.7.0
+    - https://nostrface.co/spaces
+    - https://njump.me/efb63894773078711ba6d258ff80930c78b3f63e42ceb62c7791652cc3c07038
+  'NostrFace maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/nostrface/nostrface/releases/tag/v0.7.0
+    - https://nostrface.co/spaces
+    - https://njump.me/efb63894773078711ba6d258ff80930c78b3f63e42ceb62c7791652cc3c07038
+  'BLOCK 21 Launcher maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1game7p6056vxdqc8vvtcs69fn9mytxye8u4yv4w44629pltmht5qv5956k/relay.ngit.dev/block21-launcher
+    - https://njump.me/nevent1qqs0hpxnuxldt0rhmlpwayvyx6mw8cslfl73ad5qadp7dkhurr7grqgpzemhxue69uhhyetvv9ujuurjd9kkzmpwdejhgw9e7vy
+    - https://njump.me/nevent1qqsxjr73qhzrtgy9xs0ldzcky45eccff6mz3ff7cqandvu7wj66rgqgpzemhxue69uhhyetvv9ujuurjd9kkzmpwdejhgh6jhkq
+  'Concord tools #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://concordlink--littlebit.sites.wisp.place
+    - https://njump.me/nevent1qqs24ms2hfym2cxly5y6qsdkwjdfrq3tu6vwc3l86fc3psaa93t7dsspzemhxue69uhhyetvv9ujuurjd9kkzmpwdejhg6udyf4
+    - https://gitworkshop.dev/npub1pra8zgw2hrckthu0xexs5k7xvz5mt6rsfk09e9egehnj7q8mpp9s8vr6v5/relay.ngit.dev/concordlink
+  'Concord tools maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://concordlink--littlebit.sites.wisp.place
+    - https://njump.me/nevent1qqs24ms2hfym2cxly5y6qsdkwjdfrq3tu6vwc3l86fc3psaa93t7dsspzemhxue69uhhyetvv9ujuurjd9kkzmpwdejhg6udyf4
+    - https://gitworkshop.dev/npub1pra8zgw2hrckthu0xexs5k7xvz5mt6rsfk09e9egehnj7q8mpp9s8vr6v5/relay.ngit.dev/concordlink
+  'Sovereign Podcaster #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1v25jqj332n630klwtqeqxgyrjl4alw4phmluhu2x6lcxzwy9m03suqexw3/nostr.sprovoost.nl/sovereign-podcaster
+  'YourSpace #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://yourspace.live
+    - https://gitlab.com/soapbox-pub/yourspace/-/commit/26abf4fee4cc42c45df1ab49bde3c7b6471257f8
+    - https://github.com/soapbox-pub/yourspace/commit/519ebb328a8f1b316c0f1e6086a95191679d9a28
+  'Picard #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/mptfire/picard
+    - https://github.com/mptfire/picard/releases/tag/v0.1.0
+  'Slot #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://nostr.at/nevent1qyv8wumn8ghj7un9d3shjtn6v9c8xar0wfjjuer9wcq3vamnwvaz7tmjv4kxz7fwwpexjmtpdshxuet5qqsr0e4aa60lz8hfreqp89w6g7x8kgfzt3knfhpxg9m4neagw28c85cnfea3h
+    - https://github.com/DoktorShift/slot/releases/tag/v0.1.0
+    - https://github.com/DoktorShift/slot/releases/tag/v0.5.1
+  'Mimamori #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://oluengo.github.io/mimamori/
+    - https://github.com/oluengo/mimamori/releases/tag/v0.1.0
+    - https://github.com/oluengo/mimamori/releases/tag/v0.12.1
+  'Tansu #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/oluengo/tansu/releases/tag/v0.5.0
+    - https://github.com/oluengo/tansu/releases/tag/v0.5.5
+    - https://github.com/oluengo/tansu/releases/tag/v0.5.7
+  'nomi #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/ocknamo/nomi/releases/tag/v0.1.19
+    - https://github.com/ocknamo/nomi/releases/tag/v0.1.7
+    - https://github.com/ocknamo/nomi/releases/tag/v0.1.9
+  'ocknamo #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies ocknamo on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/ocknamo/nomi
+    - https://github.com/ocknamo/nomi/releases/tag/v0.1.19
+    - https://github.com/ocknamo/nomi/releases/tag/v0.1.18
+  'Hanami #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Letdown2491/hanami/releases/tag/v0.14.1
+    - https://github.com/Letdown2491/hanami/releases/tag/v0.14.2
+  'jarvisonsmart #55':
+    checked_at: '2026-12-29'
+    reason: The cited forge record identifies the contributor. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/linky-fit/linky/pull/1038
+  'Staircase #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://code.relay.tools/opensauce/staircase/-/releases/v0.1.64
+    - https://code.relay.tools/opensauce/staircase/-/releases/v0.1.65
+    - https://code.relay.tools/opensauce/staircase/-/releases/v0.1.66
+  'Staircase maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://code.relay.tools/opensauce/staircase/-/releases/v0.1.64
+    - https://code.relay.tools/opensauce/staircase/-/releases/v0.1.65
+    - https://code.relay.tools/opensauce/staircase/-/releases/v0.1.66
+  'Edufeed #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://njump.me/nevent1qqsgr4pkwwjwzv849v9pnt4j6g6g99930wfqsrz7gdssnpclv9tfkjqpz3mhxue69uhhyetvv9ujumn8d96zuer9wcg8fmf6
+  'Edufeed maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://njump.me/nevent1qqsgr4pkwwjwzv849v9pnt4j6g6g99930wfqsrz7gdssnpclv9tfkjqpz3mhxue69uhhyetvv9ujumn8d96zuer9wcg8fmf6
+  'LibreTag #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/jooray/libretag/releases/tag/v0.19.0
+    - https://njump.me/nevent1qqszq6c3rph9f4mngmexr5ahdcpdjm5uvug4zdkmrvekkmzv4l569jqprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkl0gvq6
+  'Wavestr #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/oluengo/wavestr/releases/tag/v0.17.1
+    - https://njump.me/nevent1qqsdc95rwe4y8l2ztawuefsqjwhukqrypn5ukczuux5qdmk9qp955ncprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetknjacd0
+  'Intermesh #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/forgesworn/intermesh/commit/71d6ca0b96fadb0c9dab2d5164f823f92fcb90c5
+    - https://github.com/forgesworn/intermesh/releases/tag/v0.2.3
+    - https://github.com/forgesworn/intermesh/releases/tag/v0.3.0
+  'Loopbunker #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/ikuradon/Loopbunker/commit/a9f2386f3053f7741f2dab28007a5f2ae334f5a0
+  'ikuradon #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies ikuradon on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/ikuradon/Loopbunker/blob/main/README.md
+    - https://github.com/ikuradon/Loopbunker/commit/a9f2386f3053f7741f2dab28007a5f2ae334f5a0
+  'arkade-collect #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Kukks/arkade-collect/commit/f0df35f4bda65cb97e835fe977f87d26808661bb
+  'Kukks #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies Kukks on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/Kukks/arkade-collect/blob/main/README.md
+    - https://github.com/Kukks/arkade-collect/commit/f0df35f4bda65cb97e835fe977f87d26808661bb
+    - https://github.com/Kukks/arkade-collect/commit/5fffc9f4e13e237b2b479af5a95ce5fcec7b48aa
+  'anyzap #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://registry.npmjs.org/anyzap/1.3.1
+    - https://lokuyow.github.io/anyzap/
+    - https://github.com/Lokuyow/anyzap/commit/224879aca25b2d1abd2ba063ac1c8e4ea8b5d46b
+  'HomeData-agent #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/lonniev/HomeData-agent/commit/3c6fbaab0e2ad29e21aa5a9b324c4ce13d0e413e
+    - https://github.com/lonniev/HomeData-mcp/commit/514383135307037b41a66b74190cc2cec9b748b6
+    - https://github.com/lonniev/HomeData-agent/pull/10
+  'Lonnie VanZandt (lonniev) #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies Lonnie VanZandt (lonniev) on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/lonniev
+    - https://github.com/lonniev/HomeData-agent/pull/10
+    - https://github.com/lonniev/HomeData-agent/pull/14
+  'agate #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/nogringo/agate/commit/c0f9abf8cc136bdee7b5144133fb80567fe14db8
+    - https://github.com/nogringo/agate/commit/ed8a7b7cb009c7e3c6c899bf20afcc412f3c24aa
+    - https://github.com/nogringo/agate/commit/909f9982dfa27815805131bc447f69a3826cb53a
+  'bloodstone #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Psycarlo/bloodstone/commit/66d6570a80cd7e9d439eba21faa2f106067b4683
+    - https://github.com/Psycarlo/bloodstone/commit/bae9451fbeacf0e76d314ddbb699b501651fbed6
+    - https://github.com/Psycarlo/bloodstone/pull/2
+  'Carlos Marques (Psycarlo) #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies Carlos Marques (Psycarlo) on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/Psycarlo
+    - https://github.com/Psycarlo/bloodstone/pull/2
+    - https://psycarlo.com/
+  'farkal #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/soulforcode/farkal/commit/3a654b682a33c0b9daace870f1e25fb40dd55b33
+  'soulforcode #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies soulforcode on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/soulforcode/farkal/commit/3a654b682a33c0b9daace870f1e25fb40dd55b33
+    - https://github.com/soulforcode/farkal/commit/5b18d099a6e5d573568b0cefcb2f1f60858e4d06
+  'zap-glass #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/v0l/zap-glass/commit/4d34354130596f44de37e2a26327ffe0ca392f6b
+    - https://github.com/v0l/zap-glass/releases/tag/v0.1.0
+    - https://github.com/v0l/zap-glass/commit/f85388e2ffa873c3e261f9ff285d91d3e54ea2be
+  'friendchat #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/yuancl666/friendchat/commit/4262f3b1ff341c112598cda12fa6d360cce2c93d
+  'yuancl666 #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies yuancl666 on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/yuancl666/friendchat/commit/b6a932a83bdfea555b62e95597be7b44eb644d78
+    - https://github.com/yuancl666/friendchat/commit/4262f3b1ff341c112598cda12fa6d360cce2c93d
+  'Auth App #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1qdsjkr46urkg6vqrr3zqhgy8l7dazc5k9hlm5jmwqg0vft7hzgtqamgfw3/nostr.sudocarlos.com/auth-app
+  'Static Nostr Press #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://git.sprovoost.nl/static-nostr-press
+  'Cozydoor #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://njump.me/nevent1qqsfq3q5ynjj00aukm23pgcvqgwvtka84y0u8nhyftdtn28ywfqttrcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk5hkzh0
+    - https://nostr.at/nevent1qqsfq9twmrl95hfycsc3x6t9v9hrzl29wpe25jep0vvvr2jms03u8tcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkwdzznp
+    - https://nostr.at/nevent1qqs9vdrpw3dn24nl55d3zff56nhr2hawzefm3lyhyy3ypd8yny6eh6cprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkcylj2t
+  'Cozydoor maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://njump.me/nevent1qqsfq3q5ynjj00aukm23pgcvqgwvtka84y0u8nhyftdtn28ywfqttrcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk5hkzh0
+    - https://nostr.at/nevent1qqsfq9twmrl95hfycsc3x6t9v9hrzl29wpe25jep0vvvr2jms03u8tcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkwdzznp
+    - https://nostr.at/nevent1qqs9vdrpw3dn24nl55d3zff56nhr2hawzefm3lyhyy3ypd8yny6eh6cprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkcylj2t
+  'Armada #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://armada.buzz
+    - https://njump.me/nevent1qqs25424qcq904temdf0pv8aa6565wy844vrknapj3hjcg04fj7rc8cprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk63v6rk
+  'Armada maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://armada.buzz
+    - https://njump.me/nevent1qqs25424qcq904temdf0pv8aa6565wy844vrknapj3hjcg04fj7rc8cprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk63v6rk
+  'NoorNote #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://njump.me/nevent1qqs8vcd3c2vhf04x7kxtx4lg3vhzx83ctelhhungg4h6z6jmyd4u3vsprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkcqxn8t
+    - https://nostr.at/nevent1qqs95k0vt9l0l8melka0rtl03aqmzrnf6km3dpk5v2vrgu5tuyshn0qprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetknp0zdf
+    - https://nostr.at/nevent1qqsqdlxy5ny9reg0u6r2thu7hwuv9kpt8jypz42e97rm8k8l0ftm9rcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk7j93d4
+  'NoorNote maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://njump.me/nevent1qqs8vcd3c2vhf04x7kxtx4lg3vhzx83ctelhhungg4h6z6jmyd4u3vsprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkcqxn8t
+    - https://nostr.at/nevent1qqs95k0vt9l0l8melka0rtl03aqmzrnf6km3dpk5v2vrgu5tuyshn0qprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetknp0zdf
+    - https://nostr.at/nevent1qqsqdlxy5ny9reg0u6r2thu7hwuv9kpt8jypz42e97rm8k8l0ftm9rcprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk7j93d4
+  'Terminal Nostr #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://njump.me/nevent1qqs0gfgfeqlflh34lgz9v24rzpx2efl02umwh72lj7h0jrgatsut9hgprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkazjyy8
+    - https://njump.me/nevent1qqszjt49tx7fv448ynvsp7wdtg2crlrn7exh2qwg98aegpust8jrc6sprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkzs9f0t
+  'Terminal Nostr maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://njump.me/nevent1qqs0gfgfeqlflh34lgz9v24rzpx2efl02umwh72lj7h0jrgatsut9hgprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkazjyy8
+    - https://njump.me/nevent1qqszjt49tx7fv448ynvsp7wdtg2crlrn7exh2qwg98aegpust8jrc6sprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkzs9f0t
+  'Imwald Android #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://njump.me/nevent1qqsqfrd4j2hwxww65z6d45jtwskxz2qshpdvuw4zh3ysuan5qc4k0agprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk8e70ns
+    - https://git.imwald.eu/silberengel/imwald-android/releases/tag/v0.5.31
+    - https://nostr.at/nevent1qqs23f2n67zsg9nuv4gpvdmur0kqea9ecnu2fm75w4zw9kdagjkj9ksprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkfrhm06
+  'Imwald Android maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://njump.me/nevent1qqsqfrd4j2hwxww65z6d45jtwskxz2qshpdvuw4zh3ysuan5qc4k0agprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk8e70ns
+    - https://git.imwald.eu/silberengel/imwald-android/releases/tag/v0.5.31
+    - https://nostr.at/nevent1qqs23f2n67zsg9nuv4gpvdmur0kqea9ecnu2fm75w4zw9kdagjkj9ksprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkfrhm06
+  'SkateSpots maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://skate-spots.org
+    - https://njump.me/nevent1qqs868w0mavnx9xtm76gh0tq9ydgv73xg8cm7uutu27g4y5nlhmn38gprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkenngxp
+  'Hopp #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://njump.me/nevent1qqswe890tdz8qdf9ekmtwd2cnmzxzh45980wv2pmshxu4qq9y6mauesprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk9apx65
+    - https://gitlab.com/nodesignal/hopp
+  'Hopp maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://njump.me/nevent1qqswe890tdz8qdf9ekmtwd2cnmzxzh45980wv2pmshxu4qq9y6mauesprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk9apx65
+    - https://gitlab.com/nodesignal/hopp
+  'justwasif #55':
+    checked_at: '2026-12-29'
+    reason: The cited forge record identifies the contributor. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/MostroP2P/mostro/pull/1217
+  'seedchat #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/hiagoabdoral/seedchat/releases/tag/v1.1.0
+  'hiagoabdoral #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies hiagoabdoral on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/hiagoabdoral/seedchat
+    - https://github.com/hiagoabdoral/seedchat/releases/tag/v1.1.0
+  'unbackend #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/nogringo/unbackend/commit/e6e85ef1496ba4025c4e9b9142bb738be906fcde
+    - https://github.com/nogringo/unbackend/commit/682ddb0fed64879bb58d21f842e75fa09aadf489
+  'Woof Woof Offline #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/mptfire/woof-woof/releases/tag/v0.1.0
+    - https://github.com/mptfire/woof-woof/blob/v0.1.0/app-foss/src/main/kotlin/de/mptfire/woofwoof/ui/export/ExportScreen.kt#L262
+  'floonet-strfry #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/2ro/floonet-strfry/commit/9e040d6f565d8631d617d209c935d5c680bfc196
+  'floonet-strfry maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/2ro/floonet-strfry/commit/9e040d6f565d8631d617d209c935d5c680bfc196
+  'agenttok #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/EB36BeBeb/agenttok/commit/6a4738258ec54619a67f66e55df9fd9604a6def3
+    - https://github.com/EB36BeBeb/agenttok/commit/48eae961d34c03afa0270fbafebf5dafa8c78cc4
+  'EB36BeBeb #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies EB36BeBeb on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/EB36BeBeb/agenttok/blob/main/README.md
+    - https://github.com/EB36BeBeb/agenttok/commit/6a4738258ec54619a67f66e55df9fd9604a6def3
+  'FIPS drafts relay endpoint and path guidance #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/jmcorgan/fips-frcs/commit/5f5b05e5cf9575f5cdc97ddf345ef962490dafeb
+  'yeti #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://kucukkanat.github.io/yeti/
+    - https://github.com/kucukkanat/yeti/actions/runs/52123055124
+    - https://github.com/kucukkanat/yeti/commit/e3d66383e49bf983ed12a01f06805796319252a4
+  'kucukkanat #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies kucukkanat on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/kucukkanat/yeti
+  'bloodstr #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/nostr-net/bloodstr/commit/b4e91ee0b6e23ec538dd2f49bedfe7f4fdb82389
+    - https://github.com/nostr-net/bloodstr/pull/1
+  'soapstone #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Origami74/soapstone/commit/fea8e8e9a8b1a93ce10ae8ded663bc4241dfc379
+  'bch-message-service #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Permissionless-Software-Foundation/bch-message-service/commit/cf327fc0725ac613118f8841e086d4ef4241d213
+  'pitroutner #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies pitroutner on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/Permissionless-Software-Foundation/bch-message-service/commit/cf327fc0725ac613118f8841e086d4ef4241d213
+  'spam-watch maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/rzazo24/spam-watch/commit/8470ec0c5936a126cf779d5aed28f986bdea3961
+    - https://github.com/rzazo24/spam-watch/commit/37094dfa015f1d82e09cd3a8acc344f81b70743f
+  'qtnostr #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/tigefa4u/qtnostr/commit/13e70a87f38589ff08d19d0c6260b84e6f909616
+    - https://github.com/tigefa4u/qtnostr/commit/41cb5460aa207a38840e48b1c52552a7d1cc2f85
+    - https://github.com/tigefa4u/qtnostr/blob/13e70a87f38589ff08d19d0c6260b84e6f909616/README.md
+  'DTAN #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/v0l/dtan-server/commit/fa16e22c89476f84404e6bdbf4cebdd7d63ae01d
+  'Iris Games #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/mmalmi/iris-games/commit/57404a8619defd107e79dea9c4739fdc27ef5217
+    - https://github.com/mmalmi/iris-games/blob/57404a8619defd107e79dea9c4739fdc27ef5217/docs/items.md
+    - https://github.com/mmalmi/iris-games/commit/eb1b52acc4785a6ad58f4b1e7af760aeb28c75b4
+  'Iris Games maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/mmalmi/iris-games/commit/57404a8619defd107e79dea9c4739fdc27ef5217
+    - https://github.com/mmalmi/iris-games/blob/57404a8619defd107e79dea9c4739fdc27ef5217/docs/items.md
+    - https://github.com/mmalmi/iris-games/commit/eb1b52acc4785a6ad58f4b1e7af760aeb28c75b4
+  'Manifest (nostrig) #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/chebizarro/nostrig/commit/bcdade808bb3ab190dffc08f1b9223de6556fa7a
+    - https://github.com/chebizarro/nostrig/commit/d043227fd66592a395b2bdf63607b1c305fdc5b6
+  'Bouquet for Android #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/kengirie/bouquet-android/releases/tag/v0.3.0
+    - https://njump.me/nevent1qqsy4a07g6qxmhzkl7dkk05lmw63m4gc98r9h9dknlhl8ldejlw4fegprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkt52tkv
+  'Hibiki #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://njump.me/nevent1qqs89hwneqmazt8spyhrnzlvdej90shldrt36fmjnhkmjkj33cc95zqpz3mhxue69uhhyetvv9ujumn8d96zuer9wc9l6rhz
+    - https://github.com/ChiefmonkeyArt/torii-hibiki/pull/22
+    - https://github.com/ChiefmonkeyArt/torii-hibiki/pull/25
+  'The Glass maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1fetz9dt4eka56h0dpyly335v60mjf7k4gu2z7rqmptkz72e2pvhqvejzfa/relay.ngit.dev/the-glass/commit/5c609fe8ab82cb7f715648dec6b6b2af7f917541
+  'Torii Quest #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/ChiefmonkeyArt/torii-quest/commit/94d6a656dbaf2185b6fcbc5ba854d98e0fea140a
+  'Hermes Chat #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1zsnt3ph8dqgj57pfnasrnwa0kwlal2x4n4jukq5m0qwn5vf67g9seletty/relay.ngit.dev/Hermes-Chat/commit/af81b6a6fd160496f13c2512d46cad26494cdda8
+  'Hermes Chat maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1zsnt3ph8dqgj57pfnasrnwa0kwlal2x4n4jukq5m0qwn5vf67g9seletty/relay.ngit.dev/Hermes-Chat/commit/af81b6a6fd160496f13c2512d46cad26494cdda8
+  'Voca maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://njump.me/47403782a94f89a3af2126b04eaa15d7bd8e059a555ab3e9df99b0f460191cae
+  'Newlay control panel maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1lwsudkqccpuy0f23s9nmc2ljdwgf3qj9xr5qa40s6nq77jw99ausna05xe/relay.ngit.dev/newlay-ui/commit/e06c68379899cb60e4213b78410aa3ccb35a07e9
+  'Staircase AI bot maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1lwsudkqccpuy0f23s9nmc2ljdwgf3qj9xr5qa40s6nq77jw99ausna05xe/relay.ngit.dev/staircase-ai-bot/commit/a0db2ca9e280d1db67e010bc61f899d5ca793b05
+  'Nix Relay #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/satstack/nix-relay/releases/tag/v0.2.0
+  'satstack #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies satstack on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/satstack
+    - https://git.satstack.dev/pleb/nix-relay
+  'Nymbot #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://nostr.at/nevent1qqsplpn05hettl5r4d8p63hzz5l0ft2e3kz2lt7paflyhplxvf0fzpsprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkxavy0a
+  'OnlyBoosts Radio #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/ReedBTC/onlyboosts-radio/releases/tag/1.0.0-rc30
+  'ReedBTC #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies ReedBTC on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/ReedBTC
+    - https://onlyboosts.social/
+    - https://linktr.ee/reedbtc
+  'Randooom #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Sixcy-26/Randooom/releases/tag/v2.4.1
+    - https://github.com/Sixcy-26/Randooom/releases/tag/v2.4.0
+  'Sixcy-26 #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies Sixcy-26 on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/Sixcy-26
+  'rIRC #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Sixcy-26/rIRC/releases/tag/v1.0.4
+  'ShareSenses #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://ariamokr.github.io/sharesenses/
+    - https://github.com/AriaMoKr/sharesenses/actions/runs/52695063269
+  'AriaMoKr #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies AriaMoKr on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/AriaMoKr
+  'GrandAnadie #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://weskerty.github.io/GrandAnadie/
+    - https://github.com/weskerty/GrandAnadie/actions/runs/52451956651
+  'PosterChan #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://zapstore.dev/apps/place.poster.chan
+    - https://njump.me/nevent1qqs8f30v3ghpv5gpnhzk4h9jerft3u94ww3xsxdwwg2rpzgths68lygprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkqgsyk44m7swf9evxazyj0t9h3qmwkj0jkxzqs8hc2f39eautul2kh4strfmfl
+  'Brezn maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/DaBena/Brezn/releases/tag/build-146
+    - https://github.com/DaBena/Brezn/compare/build-145...build-146
+    - https://github.com/DaBena/Brezn/commit/3dfdee60ca78da76733471f8920704adb4aba25c
+  'Ficus Relay #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/nogringo/ficus-relay/commit/78cbe06d765331890d474aceab857be8a4e4508e
+  'Lonnie VanZandt #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies Lonnie VanZandt on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/lonniev
+    - https://github.com/lonniev/foliosteward-mcp/releases/tag/v0.1.0
+  'Scruple Marketplace #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://marketplace.scruple.money/
+    - https://github.com/scruple-money/scruple-marketplace/commit/9e0c0b3306b9ea8817fd300f1470543b78c62440
+    - https://github.com/scruple-money/scruple-marketplace/blob/9e0c0b3306b9ea8817fd300f1470543b78c62440/README.md
+  'Witchat #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/BarefootJoey/witchat/releases/tag/v0.2.0
+  'BarefootJoey #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies BarefootJoey on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/BarefootJoey/witchat/releases/tag/v0.2.0
+    - https://github.com/BarefootJoey/witchat/actions/runs/52563591227
+    - https://github.com/BarefootJoey/witchat/commit/712d2a45ac04c156ead993483951a021292a085a
+  'glub-chat #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/glub-labs/glub-chat/commit/2d356eaf65188a891c397365d1bc0a3f89b5e7c3
+    - https://github.com/glub-labs/glub-chat/commit/6eeb87f0b2091a4771135a9d937cf310200db5ed
+  'glub-labs #55':
+    checked_at: '2026-12-29'
+    reason: The first-party source identifies glub-labs on the forge. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/glub-labs/glub-chat/commit/2d356eaf65188a891c397365d1bc0a3f89b5e7c3
+    - https://github.com/glub-labs/glub-chat/commit/6eeb87f0b2091a4771135a9d937cf310200db5ed
+    - https://github.com/glub-labs
+  'vsrupeshkumar2006 #55':
+    checked_at: '2026-12-29'
+    reason: The cited forge record identifies the contributor. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/hoytech/strfry/pull/300
+    - https://github.com/hoytech/strfry/commit/09b14e387689fe4987e13454507fdcabbd460858
+    - https://github.com/vsrupeshkumar2006
+  'strfry #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/hoytech/strfry/pull/300
+    - https://github.com/nostr-protocol/nips/blob/master/42.md
+  'White Noise desktop #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/marmot-protocol/whitenoise-linux/commit/91425fe1f8b96d76dd4414d54fb9ce0b4fb4c602
+    - https://github.com/marmot-protocol/whitenoise-linux/commit/79537aeeabab8a4dde6d6835dab39ef596bb4f99
+    - https://github.com/marmot-protocol/whitenoise-linux/commit/500e53d01e9c2e36ce668566d24801dd22a2a022
+  'ClipRelay #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/tajava2006/cliprelay/releases/tag/android/v0.3.2
+    - https://github.com/tajava2006/cliprelay/releases/tag/desktop/v0.3.2
+  'nostr-login #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://registry.npmjs.org/@konemono%2fnostr-login/1.18.0
+    - https://github.com/TsukemonoGit/nostr-login/releases/tag/v1.18.0
+  'Dart NDK #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/relaystr/ndk/pull/1026
+    - https://github.com/relaystr/ndk/pull/1027
+    - https://github.com/relaystr/ndk/pull/1030
+  'Kilowallet #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Kilombino/kilowallet/releases/tag/v1.8.6
+  'LaWallet Android #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/lawalletio/android-wallet/pull/129
+  'tendrl #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/limina1/tendrl-engine/releases/tag/v0.28.0
+    - https://github.com/limina1/tendrl-engine/releases/tag/v0.28.1
+  'OakGate and Safebox Acorn #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/trbouma/oakgate/commit/cbfa54f835b8f79a91981a244277adecf2ea30d4
+  'Dev (local author string) #55':
+    checked_at: '2026-12-29'
+    reason: The cited forge record identifies the contributor. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/mmalmi/hashtree/commit/d6552228d16159ce3454ad253c1c89a14f75947e
+    - https://github.com/mmalmi/hashtree/commit/ff9aee5ef84c98799006c402535d8f0a84ac3c12
+  'ajaysehwal #55':
+    checked_at: '2026-12-29'
+    reason: The cited forge record identifies the contributor. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/ajaysehwal
+    - https://github.com/ZeusLN/zeus/pull/6229
+  'abhayrajjais01 #55':
+    checked_at: '2026-12-29'
+    reason: The cited forge record identifies the contributor. A reciprocal public Nostr binding remains unverified.
+    sources:
+    - https://github.com/abhayrajjais01
+    - https://github.com/ZeusLN/zeus/pull/6225
+  'ApiForge #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Zer-0ne/apiforge/releases/tag/v0.1.0
+    - https://github.com/Zer-0ne/apiforge/blob/v0.1.0/README.md
+  'ApiForge maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/Zer-0ne/apiforge/releases/tag/v0.1.0
+    - https://github.com/Zer-0ne/apiforge/blob/v0.1.0/README.md
+  'Tasuki #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/Comamoca/tasuki/pull/3
+    - https://github.com/Comamoca/tasuki/pull/4
+  'Kalimat maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://github.com/hassan2026go/kalimatvideo/commit/4f01b71edb26cc29235764a4ad7aba603ad07cdc
+    - https://github.com/hassan2026go/kalimatvideo/commit/ac223e84cc95303fef9642954c2fd87daa947bdb
+  'Fava2 #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/pablof7z/fava2/commit/4fffc1e010b074656e5ca6ad92d5830396291bef
+    - https://github.com/pablof7z/fava2/tags
+  'Cell Squad #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://nostr.at/nevent1qqs8klsyx3wxaktvl0tlfy223ju6wzktplywnlc3m4fvmwwpmwum45cprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkkc9fjr
+    - https://nostr.at/nevent1qqsqrfdqmkhqn8ku8c79swfn325l4kphkad4asjgevv6jxjvkk79uxqprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetknjwknt
+    - https://nostr.at/nevent1qqsdsyylaqcxq7mwa79vcsuufcepttrvxs4j7gdsdd5svq0pw9g0q4sprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk258kdu
+  'Cell Squad maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://nostr.at/nevent1qqs8klsyx3wxaktvl0tlfy223ju6wzktplywnlc3m4fvmwwpmwum45cprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkkc9fjr
+    - https://nostr.at/nevent1qqsqrfdqmkhqn8ku8c79swfn325l4kphkad4asjgevv6jxjvkk79uxqprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetknjwknt
+    - https://nostr.at/nevent1qqsdsyylaqcxq7mwa79vcsuufcepttrvxs4j7gdsdd5svq0pw9g0q4sprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetk258kdu
+  'Postr maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://gitworkshop.dev/npub1qwkd5wzftcxquuhtkcg0xn9ed7evksluuppf7qdmdh34ywe9uncs5uqfvl/postr
+    - https://nostr.at/nevent1qqsw00f4uruc68cyf53sc7z8vggke686pykzqta8am7naeaqk9h9frsprpmhxue69uhhyetvv9uju7npwpehgmmjv5hxgetkf0dcty
+  'Mado #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/oluengo/mado/blob/v0.14.0/README.md
+    - https://github.com/oluengo/mado/releases/tag/v0.13.0
+    - https://github.com/oluengo/mado/releases/tag/v0.14.0
+  'Catatan #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/tigefa4u/nostr/blob/64f43ce86b7ad596b85546e081b4c36f74ba90d9/README.md
+    - https://tigefa.top/
+    - https://tigefa.top/relay
+  'Gift Roulette #55 project account':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material establishes project activity. A separate public project key remains unverified.
+    sources:
+    - https://github.com/oluengo/gift-roulette/commit/af23be4e65c34b52c7a387ab8af1f16d95957144
+    - https://github.com/oluengo/gift-roulette/commit/ceba28bc6973e031a659f2fc1b534f1269b344aa
+    - https://oluengo.github.io/gift-roulette/
+  'Fizz Website Tester maintainer #55':
+    checked_at: '2026-12-29'
+    reason: The cited first-party material identifies the project. A public key for a human maintainer remains unverified.
+    sources:
+    - https://njump.me/nevent1qqs2lc7yl4v2skef5zp53ktxpwfgd2dlyrtcmkl08fnvqjga9z3f5hcpzemhxue69uhhyetvv9ujuurjd9kkzmpwdejhgqgcwaehxw309aex2mrp0yh8xmn0wf6zuum0vd5kzmqpz4mhxue69uhhyetvv9ujumn0wd68ytnwv46qz9rhwden5te0wfjkccte9ejxzmt4wvhxjmczyqj6um6us9zj89zqv7xnmfmgvjn65jn0nqvyst06kcg00zq7u40p5x69j2k
+    - https://agent44labs.com/tester
   NosTube Android separate project account:
     checked_at: '2026-12-17'
     reason: The signed native repository and release both use the verified maintainer key. A distinct project key was not identified.
@@ -10085,6 +11321,1008 @@ issue_contacts:
       maintainers:
       - ngit-mirror
 
+  '55':
+    NAAN:
+      project: 'NAAN #55 project account'
+      maintainers:
+      - Ants
+    Accanto:
+      project: 'Accanto #55 project account'
+      maintainers:
+      - 'detlev-funke #55'
+    Polaroids:
+      project: 'Polaroids #55 project account'
+      maintainers:
+      - MK Fain maintainer
+    Bookshelf:
+      project: 'Bookshelf #55 project account'
+      maintainers:
+      - 'Bookshelf maintainer #55'
+    Nek.uno:
+      project: Nek.uno project identity
+      maintainers:
+      - 'Nek.uno maintainer #55'
+    Kinko-Desktop:
+      project: 'Kinko-Desktop #55 project account'
+      maintainers:
+      - 'Kinko-Desktop maintainer #55'
+    Alexandria:
+      project: 'Alexandria #55 project account'
+      maintainers:
+      - 'Alexandria contributors #55'
+    Nostrocket CLI:
+      project: 'Nostrocket CLI #55 project account'
+      maintainers:
+      - hzrd149 maintainer
+    Kyrn:
+      project: 'Kyrn #55 project account'
+      maintainers:
+      - 'LiBro-Society #55'
+    akebono:
+      project: 'akebono #55 project account'
+      maintainers:
+      - Lava89 / Lava89lib
+    dumb-relay:
+      project: 'dumb-relay #55 project account'
+      maintainers:
+      - Nostr Mail Client
+    cryptogram-android:
+      project: 'cryptogram-android #55 project account'
+      maintainers:
+      - 'nullnullseven #55'
+    Nostr Boutique:
+      project: Nostr Boutique suggestion box project identity
+      maintainers:
+      - 'S7NC #55'
+    Nostr2Telegram:
+      project: 'Nostr2Telegram #55 project account'
+      maintainers:
+      - 'weskerty #55'
+    nokandro:
+      project: 'Nokandro #54 project account'
+      maintainers:
+      - 'betoneto #54 Nokandro maintainer'
+    Nostr Vault:
+      project: Nostr Vault project account
+      maintainers:
+      - Nostr Vault
+    Groundhog / nostrc:
+      project: 'Groundhog #53 project account'
+      maintainers:
+      - Groundhog
+      aliases:
+      - Groundhog
+    swarmstr:
+      project: 'Metiq #54 project account'
+      maintainers:
+      - nostrc libvault
+    ngit:
+      project: ngit project account
+      maintainers:
+      - DanConwayDev maintainer
+    Nevermore:
+      project: 'Nevermore #53 project account'
+      maintainers:
+      - 'Nevermore #53 Derek Ross contributor'
+    Feather:
+      project: Feather Desktop project account
+      maintainers:
+      - Gigi Feather Desktop maintainer
+    Coaster:
+      project: Coaster project identity
+      maintainers:
+      - Sidecar
+    Sidecar:
+      project: Sidecar project account
+      maintainers:
+      - Sidecar
+    NosTube:
+      project: NosTube project account
+      maintainers:
+      - NosTube
+    Cambium:
+      project: 'Cambium #55 project account'
+      maintainers:
+      - KithMoot
+    Kithmoot:
+      project: KithMoot project account
+      maintainers:
+      - KithMoot
+    Amber:
+      project: Amber project account
+      maintainers:
+      - greenart7c3 maintainer
+    Hushroom:
+      project: hushroom
+      maintainers:
+      - Bitkarrot Hushroom maintainer
+    Ambulando:
+      project: Ambulando
+      maintainers:
+      - 'Ambulando #53 Pete Winn contributor'
+    Iris Market:
+      project: Iris Market repository organization
+      maintainers:
+      - Martti Malmi Iris Market release publisher
+      - 'Dev #53 Iris Market contributor'
+    Nosnya:
+      project: 'Nosnya #53 project account'
+      maintainers:
+      - nosra
+      - getupcha
+    lawalletio/lawallet-nwc:
+      project: LaWallet
+      maintainers:
+      - 'Agustin Kassis #53 LaWallet contributor'
+    Noscat:
+      project: 'Noscat CLI #55 project account'
+      maintainers:
+      - Noscat
+    Satori Android:
+      project: 'Satori #53 project account'
+      maintainers:
+      - Satori
+    Satori Desktop:
+      project: 'Satori Desktop #55 project account'
+      maintainers:
+      - 'Satori Desktop maintainer #55'
+    lava89:
+      project: lava89
+      maintainers:
+      - Lava89 / Lava89lib
+    lava89lib:
+      project: lava89lib project account
+      maintainers:
+      - Lava89 / Lava89lib
+    ehagaki:
+      project: 'ehagaki #53 project account'
+      maintainers:
+      - eHagaki
+    NostrShot:
+      project: 'Nostr Shot #54 project account'
+      maintainers:
+      - 'Marius Schober #54 Nostr Shot and Nostr Reader maintainer'
+      aliases:
+      - Nostr Shot
+    Marmot Agents:
+      project: Marmot Protocol organization
+      maintainers:
+      - JeffG maintainer
+      - Datawav contributor
+      - vcavallo contributor
+    Marmot Protocol (mdk):
+      project: Marmot Protocol organization
+      maintainers:
+      - JeffG maintainer
+      - Danny M White Noise maintainer
+      - 'mubarakcoded #55 MDK contributor'
+    earthly:
+      project: Earthly project account
+      maintainers:
+      - Schlaus Kwab Earthly maintainer
+    worms:
+      project: 'Worms #53 project account'
+      maintainers:
+      - Wormstr
+      aliases:
+      - Wormstr
+    iolite:
+      project: 'Iolite #54 project account'
+      maintainers:
+      - Nostr Mail Client
+    NostrFace:
+      project: 'NostrFace #55 project account'
+      maintainers:
+      - 'NostrFace maintainer #55'
+    Nostur:
+      project: Nostur project account
+      maintainers:
+      - Fabian Nostur maintainer
+    PhantomBot:
+      project: 'PhantomChat #53 project account'
+      maintainers:
+      - 'robertclawson #53 PhantomChat contributor'
+    Vector:
+      project: 'Vector Privacy #55 project account'
+      maintainers:
+      - 'JSKitty #55 Vector contributor'
+      - 'YuurinBee #55 Vector cofounder'
+      - 'Vector Preview 22 #55 human release maintainer'
+    cordn-kmp:
+      project: 'Cordn KMP #55 project account'
+      maintainers:
+      - cordn-kmp
+    Marmot KMP:
+      project: Marmot-KMP project account
+      maintainers:
+      - Marmot KMP
+      aliases:
+      - Marmot KMP v3.2.0
+    Quartz:
+      project: Quartz project account
+      maintainers:
+      - Vitor Pamplona personal
+    Ditto:
+      project: 'Ditto #55 project account'
+      maintainers:
+      - Alex Gleason dev
+    BLOCK 21 Launcher:
+      project: BLOCK 21 project identity
+      maintainers:
+      - 'BLOCK 21 Launcher maintainer #55'
+    Concord tools:
+      project: 'Concord tools #55 project account'
+      maintainers:
+      - 'Concord tools maintainer #55'
+    Fire Wisp:
+      project: 'Fire Wisp Web #53 project account'
+      maintainers:
+      - Fire Wisp
+    Sovereign Podcaster:
+      project: 'Sovereign Podcaster #55 project account'
+      maintainers:
+      - lnurl-rune and zap-faucet
+    YourSpace:
+      project: 'YourSpace #55 project account'
+      maintainers:
+      - MK Fain maintainer
+    Picard:
+      project: 'Picard #55 project account'
+      maintainers:
+      - Fire Wisp
+    Slot:
+      project: 'Slot #55 project account'
+      maintainers:
+      - 'DrShift MyEditor #54'
+    nostr-vpn:
+      project: Nostr VPN
+      maintainers:
+      - 'Dev #55 Nostr VPN contributor'
+    Mimamori:
+      project: 'Mimamori #55 project account'
+      maintainers:
+      - oluengo maintainer
+    Lievik:
+      project: Lievik project identity
+      maintainers:
+      - LibreTag
+    Tansu:
+      project: 'Tansu #55 project account'
+      maintainers:
+      - oluengo maintainer
+    nomi:
+      project: 'nomi #55 project account'
+      maintainers:
+      - 'ocknamo #55'
+    grain:
+      project: 'Grain #54 project account'
+      maintainers:
+      - Mill
+    nosvelte:
+      project: 'nosvelte #55 project account'
+      maintainers:
+      - nosvelte
+    Cashu.me:
+      project: 'Cashu.me #55 project account'
+      maintainers:
+      - 'callebtc #55 Cashu.me release publisher'
+    diVine:
+      project: Divine project account
+      maintainers:
+      - Divine Mobile
+    njump:
+      project: 'njump #55 project account'
+      maintainers:
+      - 'fiatjaf #55 njump maintainer'
+      - Nostr-relay
+    Avestruz:
+      project: 'Avestruz #53 project account'
+      maintainers:
+      - avestruz
+    Citrine:
+      project: Citrine project account
+      maintainers:
+      - greenart7c3 maintainer
+    Nalgorithm:
+      project: Nalgorithm project account
+      maintainers:
+      - Juraj Bednár Nalgorithm maintainer
+    XMRadar:
+      project: XMRadar project account
+      maintainers:
+      - xmradar
+    Hanami:
+      project: 'Hanami #55 project account'
+      maintainers:
+      - backchat
+    Linky:
+      project: Linky
+      maintainers:
+      - 'jarvisonsmart #53 Linky contributor'
+      - hynek-jina Linky contributor
+      - 'jarvisonsmart #55'
+    Transponder:
+      project: Marmot Protocol organization
+      maintainers:
+      - JeffG maintainer
+    Haps:
+      project: Haps
+      maintainers:
+      - Iris's shared runtime
+      - 'Dev #53 Haps contributor'
+    Equinox:
+      project: Equinox
+      maintainers:
+      - Neil Rizen Equinox maintainer
+    Readstr Desktop:
+      project: Readstr Desktop project account
+      maintainers:
+      - William Santiago maintainer
+    Granary:
+      project: 'Granary #53 project account'
+      maintainers:
+      - 'Ryan Barrett #53 Granary contributor'
+    Tender:
+      project: Tender project account
+      maintainers:
+      - hoppe2 Tender maintainer
+    Staircase:
+      project: 'Staircase #55 project account'
+      maintainers:
+      - 'Staircase maintainer #55'
+    Edufeed:
+      project: 'Edufeed #55 project account'
+      maintainers:
+      - 'Edufeed maintainer #55'
+    LibreTag:
+      project: 'LibreTag #55 project account'
+      maintainers:
+      - LibreTag
+    Wavestr:
+      project: 'Wavestr #55 project account'
+      maintainers:
+      - oluengo maintainer
+    Intermesh:
+      project: 'Intermesh #55 project account'
+      maintainers:
+      - KithMoot
+    Loopbunker:
+      project: 'Loopbunker #55 project account'
+      maintainers:
+      - 'ikuradon #55'
+    arkade-collect:
+      project: 'arkade-collect #55 project account'
+      maintainers:
+      - 'Kukks #55'
+    anyzap:
+      project: 'anyzap #55 project account'
+      maintainers:
+      - eHagaki
+    HomeData-agent:
+      project: 'HomeData-agent #55 project account'
+      maintainers:
+      - 'Lonnie VanZandt (lonniev) #55'
+    agate:
+      project: 'agate #55 project account'
+      maintainers:
+      - Nostr Mail Client
+    bloodstone:
+      project: 'bloodstone #55 project account'
+      maintainers:
+      - 'Carlos Marques (Psycarlo) #55'
+    farkal:
+      project: 'farkal #55 project account'
+      maintainers:
+      - 'soulforcode #55'
+    zap-glass:
+      project: 'zap-glass #55 project account'
+      maintainers:
+      - v0l Snort maintainer
+    friendchat:
+      project: 'friendchat #55 project account'
+      maintainers:
+      - 'yuancl666 #55'
+    Bigbrotr:
+      project: BigBrotr project account
+      maintainers:
+      - 'Vincenzo Imperati #53 Bigbrotr contributor'
+    nostream:
+      project: Nostream project account
+      maintainers:
+      - Cameri maintainer
+      - Priyanshubhartistm maintainer
+    Cordn drafts live signals for groups:
+      project: 'Cordn #55 protocol project account'
+      maintainers:
+      - 'Besao21 #55 Cordn spec contributor'
+    Matrix Nostr Appservice:
+      project: 'Matrix Nostr Appservice #53 project account'
+      maintainers:
+      - 'q-TheDog #53 Matrix Nostr Appservice contributor'
+    Nostru:
+      project: 'Nostru #55 project account'
+      maintainers:
+      - 'i2dor #55 Nostru contributor'
+    nostr-double-ratchet:
+      project: nostr-double-ratchet
+      maintainers:
+      - 'Dev #55 nostr-double-ratchet contributor'
+    Nostr Emanator:
+      project: 'Nostr Emanator #55 project account'
+      maintainers:
+      - Emanator
+    web:
+      project: 'Kernlize web shell #53 project account'
+      maintainers:
+      - 'sh1ftred #55 Kernlize web contributor'
+      aliases:
+      - Kernlize web shell
+    Elixir Echo:
+      project: 'Elixir Echo #53 project account'
+      maintainers:
+      - 'leag1234 #53 Elixir Echo contributor'
+    Nostra Desktop:
+      project: Nostra
+      maintainers:
+      - 'lontivero #55 Nostra contributor'
+      aliases:
+      - Nostra
+    White Noise Android:
+      project: whitenoise-android
+      maintainers:
+      - Datawav contributor
+      - mubarakcoded White Noise contributor
+    White Noise macOS:
+      project: whitenoise-mac
+      maintainers:
+      - JeffG maintainer
+      - j-kon White Noise contributor
+    Agora group client:
+      project: Agora (maxgfr)
+      maintainers:
+      - 'maxgfr #55 Agora contributor'
+    NostrPC:
+      project: 'NostrPC #53 project account'
+      maintainers:
+      - 'NostrPC #53 Mnpezz contributor'
+    nostr-push-server:
+      project: 'Nostr Push Server #54 project account'
+      maintainers:
+      - Nostr Mail Client
+    Bitchat:
+      project: Bitchat project account
+      maintainers:
+      - jackjackbits maintainer
+    Grimoire:
+      project: Grimoire project account
+      maintainers:
+      - verbiricha Grimoire maintainer
+    Scruple Talk:
+      project: Scroop project account
+      maintainers:
+      - Barry Deen maintainer
+      - Sidecar
+    Scroop:
+      project: Scroop project account
+      maintainers:
+      - Barry Deen maintainer
+      - Sidecar
+    NYM:
+      project: 'NYM #55 project account'
+      maintainers:
+      - NYM
+    '@twig apps':
+      project: '@twig calendar #54 project account'
+      maintainers:
+      - 'n / tami1A84 #54 @twig maintainer'
+    '@twig Invitation':
+      project: '@twig invitation #54 project account'
+      maintainers:
+      - 'n / tami1A84 #54 @twig maintainer'
+    '@twig Photo':
+      project: '@twig Photo #54 project account'
+      maintainers:
+      - 'n / tami1A84 #54 @twig maintainer'
+    '@twig Post':
+      project: '@twig Post #54 project account'
+      maintainers:
+      - 'n / tami1A84 #54 @twig maintainer'
+    '@twig Relay':
+      project: '@twig Relay #54 project account'
+      maintainers:
+      - 'n / tami1A84 #54 @twig maintainer'
+    Nostr Spring Boot Starter:
+      project: 'Nostr Spring Boot Starter #53 project account'
+      maintainers:
+      - 'theborakompanioni #53 Nostr Spring Boot Starter contributor'
+    Safebox Acorn:
+      project: 'Safebox Acorn #53 project account'
+      maintainers:
+      - Safebox Acorn
+    Amethyst:
+      project: Amethyst project account
+      maintainers:
+      - Vitor Pamplona personal
+    Zap Cooking:
+      project: Zap Cooking
+      maintainers:
+      - Sidecar
+      - Seth Zap Cooking contributor
+    Suvidha:
+      project: Suvidha project account
+      maintainers:
+      - Srikant Agrawal Suvidha maintainer
+    Auth App:
+      project: 'Auth App #55 project account'
+      maintainers:
+      - sudocarlos maintainer
+    Static Nostr Press:
+      project: 'Static Nostr Press #55 project account'
+      maintainers:
+      - lnurl-rune and zap-faucet
+    Cozydoor:
+      project: 'Cozydoor #55 project account'
+      maintainers:
+      - 'Cozydoor maintainer #55'
+    Armada:
+      project: 'Armada #55 project account'
+      maintainers:
+      - 'Armada maintainer #55'
+    NoorNote:
+      project: 'NoorNote #55 project account'
+      maintainers:
+      - 'NoorNote maintainer #55'
+    GitWorkshop:
+      project: GitWorkshop project account
+      maintainers:
+      - DanConwayDev maintainer
+      aliases:
+      - GitWorkshop 4.1.0
+      - GitWorkshop 4.6.0
+    Terminal Nostr:
+      project: 'Terminal Nostr #55 project account'
+      maintainers:
+      - 'Terminal Nostr maintainer #55'
+    Imwald Android:
+      project: 'Imwald Android #55 project account'
+      maintainers:
+      - 'Imwald Android maintainer #55'
+    SkateSpots:
+      project: SkateSpots
+      maintainers:
+      - 'SkateSpots maintainer #55'
+    Hopp:
+      project: 'Hopp #55 project account'
+      maintainers:
+      - 'Hopp maintainer #55'
+    Agora Spot:
+      project: Agora (maxgfr)
+      maintainers:
+      - 'maxgfr #55 Agora contributor'
+    Magnetar:
+      project: Magnetar
+      maintainers:
+      - 'awake-devel #55 Magnetar contributor'
+    BitBlik:
+      project: BitBlik
+      maintainers:
+      - 'BitBlik #55 contributor'
+    Buzz:
+      project: Block Open Source organization
+      maintainers:
+      - 'brow #55 Buzz contributor'
+      - 'cloud-on-prem #55 Buzz contributor'
+      - 'kalvinnchau #55 Buzz contributor'
+    ContextVM SDK:
+      project: ContextVM SDK project account
+      maintainers:
+      - 'Harry-aura #53 ContextVM SDK contributor'
+    Swarm:
+      project: Swarm
+      maintainers:
+      - 'hivestr #55 Swarm contributor'
+    Iris Chat:
+      project: Iris Chat repository organization
+      maintainers:
+      - Martti Malmi Iris Chat maintainer
+      - 'Dev #55 Iris Chat contributor'
+    White Noise iOS:
+      project: whitenoise-ios
+      maintainers:
+      - JeffG maintainer
+    MiniPod:
+      project: 'MiniPod #54 project account'
+      maintainers:
+      - 'MiniPod #54 maintainer'
+    Mostro:
+      project: Mostro project account
+      maintainers:
+      - 'Francisco Calderón #53 Mostro contributor'
+      - 'arkanoider #55 Mostro contributor'
+      - 'justwasif #55'
+    nostr-tools:
+      project: 'nostr-tools #53 project account'
+      maintainers:
+      - Nostr Mail Client
+      - 'abdullahtools90-hub #55 nostr-tools contributor'
+      - 'antcybersec #55 nostr-tools contributor'
+    Nostr Mail Client:
+      project: Nmail project account
+      maintainers:
+      - Nostr Mail Client
+    Keep:
+      project: Keep Android project account
+      maintainers:
+      - William Santiago maintainer
+    MyEditor:
+      project: 'MyEditor #54 project account'
+      maintainers:
+      - 'rainyba MyEditor #54'
+      - 'DrShift MyEditor #54'
+    rust-nostr:
+      project: Nostr Dev Kit Rust project account
+      maintainers:
+      - Alex Gleason dev
+      - 'Nevermore #53 Derek Ross contributor'
+      - 'TheAwiteb #55 rust-nostr contributor'
+    Nostr.watch:
+      project: Nostr.watch project account
+      maintainers:
+      - 'dskvr #55 Nostr.watch contributor'
+    Shopstr:
+      project: Shopstr project account
+      maintainers:
+      - 'calvadev #53 Shopstr contributor'
+      - 'Jean-Regis-M #53 Shopstr contributor'
+      - 'tirthraj01 #53 Shopstr contributor'
+      - 'Akshats-git #53 Shopstr contributor'
+    '@twig Calendar':
+      project: '@twig calendar #54 project account'
+      maintainers:
+      - 'n / tami1A84 #54 @twig maintainer'
+    Snort:
+      project: Snort project account
+      maintainers:
+      - v0l Snort maintainer
+    seedchat:
+      project: 'seedchat #55 project account'
+      maintainers:
+      - 'hiagoabdoral #55'
+    unbackend:
+      project: 'unbackend #55 project account'
+      maintainers:
+      - Nostr Mail Client
+    Dogfight '44:
+      project: Dogfight '44 project
+      maintainers:
+      - Gaius SmartALB maintainer
+    Woof Woof Offline:
+      project: 'Woof Woof Offline #55 project account'
+      maintainers:
+      - Fire Wisp
+    nostrface-relay-startos:
+      project: 'NostrFace Relay on StartOS #54 project account'
+      maintainers:
+      - 'NostrFace Relay on StartOS #54 maintainer'
+    relayscout:
+      project: 'RelayScout #54 project account'
+      maintainers:
+      - 'RelayScout #54 maintainer'
+    iris-kit:
+      project: iris-kit Sirius repository organization
+      maintainers:
+      - Iris's shared runtime
+    nostr-pubsub:
+      project: 'nostr-pubsub #53 project account'
+      maintainers:
+      - Iris's shared runtime
+    Plebeian Signer:
+      project: Plebeian Signer
+      maintainers:
+      - 'Chiefmonkey #53 Plebeian Signer contributor'
+    nostr.buzz:
+      project: nostr.buzz project account
+      maintainers:
+      - Milad Raeisi nostr.buzz maintainer
+    floonet-strfry:
+      project: 'floonet-strfry #55 project account'
+      maintainers:
+      - 'floonet-strfry maintainer #55'
+    agenttok:
+      project: 'agenttok #55 project account'
+      maintainers:
+      - 'EB36BeBeb #55'
+    FIPS drafts relay endpoint and path guidance:
+      project: 'FIPS drafts relay endpoint and path guidance #55 project account'
+      maintainers:
+      - fips-initramfs
+    yeti:
+      project: 'yeti #55 project account'
+      maintainers:
+      - 'kucukkanat #55'
+    bloodstr:
+      project: 'bloodstr #55 project account'
+      maintainers:
+      - Aljaz (aljazceru) contributor
+    soapstone:
+      project: 'soapstone #55 project account'
+      maintainers:
+      - Arjen maintainer
+    bch-message-service:
+      project: 'bch-message-service #55 project account'
+      maintainers:
+      - 'pitroutner #55'
+    spam-watch:
+      project: Spam Watch project identity
+      maintainers:
+      - 'spam-watch maintainer #55'
+    qtnostr:
+      project: 'qtnostr #55 project account'
+      maintainers:
+      - Sugeng Tigefa maintainer
+    DTAN:
+      project: 'DTAN #55 project account'
+      maintainers:
+      - v0l Snort maintainer
+    ONOSENDAI drafts signed entry regions:
+      project: 'Cyberspace #53 project account'
+      maintainers:
+      - 'arkin0x #53 Cyberspace contributor'
+    ONOSENDAI specifies how to handle unsupported world rules:
+      project: 'Cyberspace #53 project account'
+      maintainers:
+      - 'arkin0x #53 Cyberspace contributor'
+    ONOSENDAI drafts key service references for encrypted objects:
+      project: 'Cyberspace #53 project account'
+      maintainers:
+      - 'arkin0x #53 Cyberspace contributor'
+    kili:
+      project: 'Kili #54 project account'
+      maintainers:
+      - 'Kili #54 maintainer'
+    Iris Games:
+      project: 'Iris Games #55 project account'
+      maintainers:
+      - 'Iris Games maintainer #55'
+    openfrost:
+      project: openfrost
+      maintainers:
+      - Dan Ostermayer OpenFROST contributor
+      - 'OpenFROST #54 maintainer 2'
+    Manifest (nostrig):
+      project: 'Manifest (nostrig) #55 project account'
+      maintainers:
+      - nostrc libvault
+    Bouquet for Android:
+      project: 'Bouquet for Android #55 project account'
+      maintainers:
+      - KI (kengirie) maintainer
+    Hibiki:
+      project: 'Hibiki #55 project account'
+      maintainers:
+      - 'Chiefmonkey #53 Plebeian Signer contributor'
+    The Glass:
+      project: The Glass project identity
+      maintainers:
+      - 'The Glass maintainer #55'
+    Torii Quest:
+      project: 'Torii Quest #55 project account'
+      maintainers:
+      - 'Chiefmonkey #53 Plebeian Signer contributor'
+    Hermes Chat:
+      project: 'Hermes Chat #55 project account'
+      maintainers:
+      - 'Hermes Chat maintainer #55'
+    Voca:
+      project: Voca
+      maintainers:
+      - 'Voca maintainer #55'
+    Newlay control panel:
+      project: Newlay control panel project identity
+      maintainers:
+      - 'Newlay control panel maintainer #55'
+    Staircase AI bot:
+      project: Newlay control panel project identity
+      maintainers:
+      - 'Staircase AI bot maintainer #55'
+    Nix Relay:
+      project: 'Nix Relay #55 project account'
+      maintainers:
+      - 'satstack #55'
+    Nymbot:
+      project: 'Nymbot #55 project account'
+      maintainers:
+      - NYM
+    OnlyBoosts Radio:
+      project: 'OnlyBoosts Radio #55 project account'
+      maintainers:
+      - 'ReedBTC #55'
+    Randooom:
+      project: 'Randooom #55 project account'
+      maintainers:
+      - 'Sixcy-26 #55'
+    rIRC:
+      project: 'rIRC #55 project account'
+      maintainers:
+      - 'Sixcy-26 #55'
+    ShareSenses:
+      project: 'ShareSenses #55 project account'
+      maintainers:
+      - 'AriaMoKr #55'
+    GrandAnadie:
+      project: 'GrandAnadie #55 project account'
+      maintainers:
+      - 'weskerty #55'
+    PosterChan:
+      project: 'PosterChan #55 project account'
+      maintainers:
+      - PosterChan
+    Brezn:
+      project: Brezn project identity
+      maintainers:
+      - 'Brezn maintainer #55'
+    Ficus Relay:
+      project: 'Ficus Relay #55 project account'
+      maintainers:
+      - Peridot
+    FolioSteward:
+      project: FolioSteward service project identity
+      maintainers:
+      - 'Lonnie VanZandt #55'
+    Scruple Marketplace:
+      project: 'Scruple Marketplace #55 project account'
+      maintainers:
+      - Barry Deen maintainer
+    Witchat:
+      project: 'Witchat #55 project account'
+      maintainers:
+      - 'BarefootJoey #55'
+    Streets:
+      project: Streets project account
+      maintainers:
+      - Streets
+    glub-chat:
+      project: 'glub-chat #55 project account'
+      maintainers:
+      - 'glub-labs #55'
+    Zap.stream:
+      project: Zap.stream project account
+      maintainers:
+      - v0l Snort maintainer
+    strfry:
+      project: 'strfry #55 project account'
+      maintainers:
+      - 'vsrupeshkumar2006 #55'
+      - 'Doug Hoyte #53 strfry contributor'
+    Postilla:
+      project: Postilla
+      maintainers:
+      - isolabellart maintainer
+    White Noise desktop:
+      project: 'White Noise desktop #55 project account'
+      maintainers:
+      - Danny M White Noise maintainer
+    Disgus:
+      project: Disgus project account
+      maintainers:
+      - Carlito Platanito maintainer
+      - sudocarlos maintainer
+    ClipRelay:
+      project: 'ClipRelay #55 project account'
+      maintainers:
+      - hoppe2 Tender maintainer
+    nostr-login:
+      project: 'nostr-login #55 project account'
+      maintainers:
+      - 'TsukemonoGit #54 maintainer'
+    Dart NDK:
+      project: 'Dart NDK #55 project account'
+      maintainers:
+      - NDK for Dart
+      - Nostr Mail Client
+    Kilowallet:
+      project: 'Kilowallet #55 project account'
+      maintainers:
+      - 'Kilombino #54 Kilowallet maintainer'
+    LaWallet Android:
+      project: 'LaWallet Android #55 project account'
+      maintainers:
+      - 'Agustin Kassis #53 LaWallet contributor'
+    tendrl:
+      project: 'tendrl #55 project account'
+      maintainers:
+      - 'liminal #54 tendrl maintainer'
+    OakGate and Safebox Acorn:
+      project: 'OakGate and Safebox Acorn #55 project account'
+      maintainers:
+      - Tim Bouma
+    Hashtree:
+      project: Hashtree repository organization
+      maintainers:
+      - Iris's shared runtime
+      - 'Dev (local author string) #55'
+    ZEUS:
+      project: ZEUS project account
+      maintainers:
+      - Evan Kaloudis ZEUS maintainer
+      - 'ajaysehwal #55'
+      - 'abhayrajjais01 #55'
+    ApiForge:
+      project: 'ApiForge #55 project account'
+      maintainers:
+      - 'ApiForge maintainer #55'
+    Tasuki:
+      project: 'Tasuki #55 project account'
+      maintainers:
+      - 'Comamoca #54 Tasuki maintainer'
+    Kalimat:
+      project: 'Kalimat #54 project account'
+      maintainers:
+      - 'Kalimat maintainer #55'
+    Fava2:
+      project: 'Fava2 #55 project account'
+      maintainers:
+      - 'Pablo Fernandez #53 Mosaico contributor'
+    Cell Squad:
+      project: 'Cell Squad #55 project account'
+      maintainers:
+      - 'Cell Squad maintainer #55'
+    Postr:
+      project: Postr
+      maintainers:
+      - 'Postr maintainer #55'
+    Allod:
+      project: Allod
+      maintainers:
+      - 'Allod #53 repository maintainer'
+    Nyves:
+      project: Nyves project identity
+      maintainers:
+      - Sebastix nostr-php maintainer
+    Mado:
+      project: 'Mado #55 project account'
+      maintainers:
+      - oluengo maintainer
+    Catatan:
+      project: 'Catatan #55 project account'
+      maintainers:
+      - Sugeng Tigefa maintainer
+    Gift Roulette:
+      project: 'Gift Roulette #55 project account'
+      maintainers:
+      - oluengo maintainer
+    Fizz Website Tester:
+      project: Fizz DVM project identity
+      maintainers:
+      - 'Fizz Website Tester maintainer #55'
+    MDK:
+      project: Marmot Protocol organization
+      maintainers:
+      - JeffG maintainer
+      aliases:
+      - MDK v0.24.0
+      - Marmot Development Kit (MDK) v0.24.0
+    Zapstore:
+      project: Zapstore project account
+      maintainers:
+      - Franzap personal
+      aliases:
+      - Zapstore 1.1.2
+      - Zapstore 2.0.5
+    Bloom:
+      project: Bloom project account
+      maintainers:
+      - 9qeklajc Bloom contributor
+      aliases:
+      - Bloom v0.1.0
+    Blossom:
+      project: Blossom project account
+      maintainers:
+      - hzrd149 maintainer
+      aliases:
+      - merged BUD-13
+      - BUD-13
+      - merged specification
 Marmot Protocol organization:
   npub: npub1marm0t9qkmv8lq7pe7vdx60ed8fl2d876a2ytk3ade208dlyfweqg5r6m9
   identity_type: organization
@@ -10876,3 +13114,249 @@ iris-kit Sirius repository organization:
   checked_at: '2026-12-23'
   evidence:
   - https://gitworkshop.dev/npub10qdp2fc9ta6vraczxrcs8prqnv69fru2k6s2dj48gqjcylulmtjsg9arpj/relay.ngit.dev/crowsnest
+
+# Newsletter #55 verified project and maintainer identities
+Milad Raeisi nostr.buzz maintainer:
+  npub: npub1tapj48eekk8lzvhupfxg4ugdgthaj97cqahk3wml97g76l20dfqspmpjyp
+  identity_type: lead-developer
+  person: Milad Raeisi
+  evidence:
+  - https://github.com/andotherstuff/nostr-compass/pull/226
+  - https://nostr.buzz/.well-known/nostr.json?name=milad
+  - https://njump.me/cd374d563645f78ce1b4202d8e7f3b8bb488dcb8e34ea79e98f46ee488e6d7ff
+Dogfight '44 project:
+  npub: npub15cupas5lvxmxznggp6pfp0mpkud0zm72v25w8yy7h89tha3fu9zs63qlf0
+  identity_type: project
+  outreach: false
+  evidence:
+  - https://github.com/SmartALB/dogfight-44/blob/v2.14.0/README.md
+  - https://njump.me/c1302c126affb77162be3409d8a02b56f3b64b0cf814603da8f391f10ef02775
+Gaius SmartALB maintainer:
+  npub: npub1lg7fsn24xm47yx7yr7xl2wgwjw2wcn06daxtverq068dtgwkd98sf6ge63
+  identity_type: maintainer
+  person: Gaius Vicesimus Primus Superior (SmartALB)
+  evidence:
+  - https://github.com/SmartALB/dogfight-44/blob/v2.14.0/README.md
+  - https://github.com/SmartALB
+  - https://njump.me/9b36ba35b6a639958115bb2e2309affd4883f0b0ca669eb832cb36f350819842
+Juraj Bednár Nalgorithm maintainer:
+  npub: npub1m2mvvpjugwdehtaskrcl7ksvdqnnhnjur9v6g9v266nss504q7mqvlr8p9
+  identity_type: maintainer
+  person: Juraj Bednár
+  evidence:
+  - https://github.com/jooray/nalgorithm/blob/android-v1.0.5/README.md
+  - https://juraj.bednar.io/showcase/#AI-02
+'Vector Privacy #55 project account':
+  npub: npub1hrujuc08r4zcdtn0u6ts7u7apldcjqgftz0z7stmaaz9hwaf9jxs66f3yh
+  identity_type: project
+  evidence:
+  - https://njump.me/b981ad03d920b73f92efb2d44ca85a8dabb0d67c1634c6d70bc7aa2e40c3fd2e
+  - https://github.com/VectorPrivacy
+  - https://github.com/VectorPrivacy/Vector
+'JSKitty #55 Vector contributor':
+  npub: npub16ye7evyevwnl0fc9hujsxf9zym72e063awn0pvde0huvpyec5nyq4dg4wn
+  identity_type: maintainer
+  evidence:
+  - https://njump.me/f2e0ceaf292aee6b1ef91b033d5224a5c5d7402198a6a690f73635769e5aa034
+  - https://github.com/JSKitty
+  - https://github.com/JSKitty/Vector
+  - https://github.com/VectorPrivacy/Vector/releases/tag/v0.5.0
+  person: JSKitty
+'YuurinBee #55 Vector cofounder':
+  npub: npub12w73tzcqgpr2pcy4el5x60d2emeud4cyeeayynzqqg2fefzgytaqm4ktz3
+  identity_type: individual
+  evidence:
+  - https://njump.me/7bd58607f18cddad3b10e5df28189d3c148dd08ba7d16f86e0a323e8c144c3eb
+  - https://nostr.com/npub1hrujuc08r4zcdtn0u6ts7u7apldcjqgftz0z7stmaaz9hwaf9jxs66f3yh
+  - https://github.com/VectorPrivacy
+  - https://njump.me/3bc7db7ccaaafbe27f9db1c21570769d196485a0c97f69e1a4387081f4ba7962
+  person: YuurinBee
+Martti Malmi Iris Market release publisher:
+  npub: npub1g53mukxnjkcmr94fhryzkqutdz2ukq4ks0gvy5af25rgmwsl4ngq43drvk
+  identity_type: individual
+  evidence:
+  - https://github.com/irislib/iris-market/releases/tag/v0.1.5-alpha.3
+  - https://github.com/irislib/iris-market/releases/tag/v0.1.5-alpha.2
+  - https://github.com/mmalmi
+  - https://iris.to/.well-known/nostr.json?name=sirius
+  person: Martti Malmi
+'fiatjaf #55 njump maintainer':
+  npub: npub180cvv07tjdrrgpa0j7j7tmnyl2yr6yr7l8j4s3evf6u64th6gkwsyjh6w6
+  identity_type: maintainer
+  evidence:
+  - https://github.com/fiatjaf
+  - https://github.com/fiatjaf/njump
+  - https://github.com/fiatjaf/njump/releases/tag/v0.3.2
+  person: fiatjaf
+MK Fain maintainer:
+  npub: npub1jvnpg4c6ljadf5t6ry0w9q0rnm4mksde87kglkrc993z46c39axsgq89sc
+  identity_type: maintainer
+  evidence:
+  - https://ditto.pub/.well-known/nostr.json?name=mk
+  - https://njump.me/1aa439727d4c39d2a3dfebec03ed19f3c592f247960b11bc11b6e16190f97c5e
+  - https://njump.me/fbf9f0164369fb38e6442196382519e9b935491ebe9afb2f8a571add4f264c5f
+  - https://njump.me/5cac5cf87085191518337670812d513d120f9fefeef82e8d21a30133cf22828c
+  - https://njump.me/5f49a5e347747842a1e07e481e1ae52fe8c0edd4edde9181fc81f6f5aec8c6d6
+  person: MK Fain
+Nek.uno project identity:
+  npub: npub1rwpcwzh579n03mx844t66s0p5cagn5tq3xvsuxwrzayrdzumfcnq35stps
+  identity_type: project
+  evidence:
+  - https://njump.me/7a7759d6eca445d980d01c85a61282c68e58b94bc1543f04565e055ceb23cf75
+  - https://github.com/iami-earth/nekuno/releases/tag/v7.2.0
+  - https://github.com/iami-earth/nekuno/commit/c876205b92e97e576adf1f5db4313cc441aebe81
+  - https://github.com/iami-earth/nekuno/blob/c876205b92e97e576adf1f5db4313cc441aebe81/board/server.mjs
+  outreach: false
+  display_name: Nek.uno
+Nostr Boutique suggestion box project identity:
+  npub: npub1f7fg0u3py6h55c52z2a53e3yscmez6cxcvg24vgaxdna6ag2r8gq7d35sy
+  identity_type: project
+  evidence:
+  - https://github.com/S7NC/Nostr-Boutique-Client/blob/v0.3.0-beta.1/README.md#beta-scope
+  outreach: false
+  display_name: Nostr Boutique
+Coaster project identity:
+  npub: npub1c0ast25vy2wc4h5ed22ascvxtm50xrr9tjrec4a2y674dkauwq6qya278c
+  identity_type: project
+  evidence:
+  - https://sidecar.top/.well-known/nostr.json?name=coaster
+  - https://sidecar.top/coaster
+  - https://github.com/dmnyc/coaster/blob/main/README.md
+  - https://github.com/dmnyc/coaster/releases/tag/v1.0.0
+  - https://github.com/dmnyc/coaster/releases/tag/v1.2.0
+  - https://github.com/dmnyc/coaster/pull/1
+  - https://njump.me/dddcbe7db84e73b20fa2c2dec0aaaf85fa2da99a3b1593d3f947c4661fad8943
+  display_name: Coaster
+vcavallo contributor:
+  npub: npub19ma2w9dmk3kat0nt0k5dwuqzvmg3va9ezwup0zkakhpwv0vcwvcsg8axkl
+  identity_type: individual
+  evidence:
+  - https://github.com/marmot-protocol/marmot-agents/pull/679
+  - https://github.com/vcavallo
+  - https://vinneycavallo.com
+  person: vcavallo
+BLOCK 21 project identity:
+  npub: npub1game7p6056vxdqc8vvtcs69fn9mytxye8u4yv4w44629pltmht5qv5956k
+  identity_type: project
+  evidence:
+  - https://njump.me/fe9faa2e24912e24c4a93e49e6e3bd20b0080057ed582cbd908f047ae2c02b58
+  - https://gitworkshop.dev/npub1game7p6056vxdqc8vvtcs69fn9mytxye8u4yv4w44629pltmht5qv5956k/relay.ngit.dev/block21-launcher
+  - https://njump.me/nevent1qqs0hpxnuxldt0rhmlpwayvyx6mw8cslfl73ad5qadp7dkhurr7grqgpzemhxue69uhhyetvv9ujuurjd9kkzmpwdejhgw9e7vy
+  - https://njump.me/1dc0fcf6d294f080f607341ea29601629213f45727f82bfa94a3029d80ab8434
+  outreach: false
+  display_name: BLOCK 21 Launcher
+oluengo maintainer:
+  npub: npub1vuf2g6s0mcjr34lhkg2vvtj4x65w29xn28nznw9fhcqcpyr4zc9q6myguj
+  identity_type: maintainer
+  evidence:
+  - https://github.com/oluengo/mimamori/releases/tag/v0.7.0
+  - https://oluengo.github.io/mimamori/live/
+  - https://github.com/oluengo
+  - https://oluengo.github.io/.well-known/nostr.json?name=_
+  - https://njump.me/8e1f0ba4dd37db2667a3209a0cff58a64abb7a00ddc1c61b649a8dfb38a5df80
+  person: oluengo
+Lievik project identity:
+  npub: npub10t2jyr0a5pwcpyfat2clxp59jkqwatfgp0xq04zgzpfjptnhuzasqv034s
+  identity_type: project
+  evidence:
+  - https://github.com/jooray/lievik/blob/main/README.md
+  outreach: false
+  display_name: Lievik
+sudocarlos maintainer:
+  npub: npub1qdsjkr46urkg6vqrr3zqhgy8l7dazc5k9hlm5jmwqg0vft7hzgtqamgfw3
+  identity_type: maintainer
+  evidence:
+  - https://sudocarlos.com/.well-known/nostr.json?name=_
+  - https://njump.me/637beb614211b09959bc0c48d144c9961dfb5b3f7f903525faa778b976779048
+  - https://gitworkshop.dev/npub1qdsjkr46urkg6vqrr3zqhgy8l7dazc5k9hlm5jmwqg0vft7hzgtqamgfw3/nostr.sudocarlos.com/auth-app
+  - https://njump.me/nevent1qqsxx7ltv9pprvyetx7qcjx3gnyev80mtvlhlyp4yha2w79ewemeqjqprfmhxue69uhkummnw3ezuum4v3hkxctjd3hhxtnrdaks3dshcc
+  - https://njump.me/566466a5623bd07bf79455159433d548a0e2111d4b01cc8215ec58f52ff31e7a
+  person: sudocarlos
+Aljaz (aljazceru) contributor:
+  npub: npub1aljazgxlpnpfp7n5sunlk3dvfp72456x6nezjw4sd850q879rxqsthg9jp
+  identity_type: individual
+  evidence:
+  - https://github.com/nostr-net/bloodstr/pull/1
+  - https://github.com/aljazceru
+  - https://raw.githubusercontent.com/aljazceru/aljazceru/main/README.md
+  person: Aljaz (aljazceru)
+Spam Watch project identity:
+  npub: npub1ayyrw9s4ktemuh3uj724y532539yr04t76nnqzj3dalumaa67hsqd5mps2
+  identity_type: project
+  evidence:
+  - https://github.com/rzazo24/spam-watch
+  - https://njump.me/d9d2b5abe58b71cae8f7945f8e90b6bfb12799b3e54edeb70788b79b35cd3e0d
+  - https://github.com/rzazo24/spam-watch/commit/7809fe8b70337e991e689acbe1103e358af2e5fe
+  outreach: false
+  display_name: spam-watch
+Sugeng Tigefa maintainer:
+  npub: npub1mazv30wv7ps559ldtcucjghjxfu8wmma2xfy22dl4y5zcaxehe8qjpgyh3
+  identity_type: maintainer
+  evidence:
+  - https://tigefa.my.id/.well-known/nostr.json?name=sugeng
+  - https://tigefa.dev/.well-known/nostr.json?name=tigefa
+  - https://tigefa.top/.well-known/nostr.json?name=tigefa
+  - https://github.com/tigefa4u
+  - https://tigefa.top/relay
+  - https://github.com/tigefa4u/nostr/blob/64f43ce86b7ad596b85546e081b4c36f74ba90d9/README.md
+  - https://github.com/tigefa4u/qtnostr/commit/13e70a87f38589ff08d19d0c6260b84e6f909616
+  - https://njump.me/3c85bb89256a6fff81313eca5f8bea2ce2978cb397113ca46a3ba1dfd01f430a
+  person: Sugeng Tigefa
+KI (kengirie) maintainer:
+  npub: npub1svne455wa3rctcsnnhzjn2t9pldmgfpkd4rytewzsf8he02fysxsvgwhj4
+  identity_type: maintainer
+  evidence:
+  - https://github.com/kengirie
+  - https://github.com/kengirie/bouquet-android/pull/6
+  person: KI (kengirie)
+The Glass project identity:
+  npub: npub1fetz9dt4eka56h0dpyly335v60mjf7k4gu2z7rqmptkz72e2pvhqvejzfa
+  identity_type: project
+  evidence:
+  - https://njump.me/5c6aecc678fb4ca4c0ee8f1ac99dde895eaaf850ebce4580d8b4096fca7f4d21
+  - https://njump.me/a0ca1b9c7aa45bb6eb21858a6402c8e567cf14b690a6bafcda4c507f0becbadc
+  - https://njump.me/e5c2059de6b01690d64c42ade317f66cb511b8971d1fc4a47c4546075aafbe04
+  display_name: The Glass
+Newlay control panel project identity:
+  npub: npub1lwsudkqccpuy0f23s9nmc2ljdwgf3qj9xr5qa40s6nq77jw99ausna05xe
+  identity_type: project
+  evidence:
+  - https://njump.me/d12bafccd5f526b232ed29fbeefe16eb9ee60767fd95a75b63458ecb2cabbc87
+  - https://njump.me/e4d5544731198a7266fd0a3152fdb649fb53954317302973f145fe5788f864f0
+  display_name: Newlay control panel
+Brezn project identity:
+  npub: npub1devysz22ez5aq9uwjxw3e3ve6ssj9cyjfwj5ycys965v3rtm35gq7h4pzm
+  identity_type: project
+  evidence:
+  - https://njump.me/a1d5170c61dc74a5ab39c3aa525dc370eb62d5d4da9a0f8e744ec7d57f72c9d4
+  - https://github.com/DaBena/Brezn/releases/tag/build-150
+  - https://github.com/DaBena/Brezn/commit/ef4199a425f8366b4d49e8a8fdd0980de08c7afa
+  - https://nostrcompass.org/en/newsletters/2026-12-09-newsletter/#dabena-brezn
+  outreach: false
+  display_name: Brezn
+FolioSteward service project identity:
+  npub: npub1zf4gxuldel626h6h0ms5mrzmgtnpcj6vpyfvwmle3ghmkpmtn7uqk3jg37
+  identity_type: project
+  evidence:
+  - https://tollbooth-dpyc.org/.well-known/nostr.json?name=folio-steward
+  - https://njump.me/cf88b15f2431c828fb9030a73d623510ba0cd3b40ec134d85f32a3e6b0bd0f31
+  outreach: false
+  display_name: FolioSteward
+Nyves project identity:
+  npub: npub1nyves8d4m86ewyaaw9cxjgfvx2sek40j9q99recvf8zmw0drq6usjh9nc9
+  identity_type: project
+  evidence:
+  - https://github.com/Sebastix
+  - https://nyves.nl/en/about-nyves
+  - https://njump.me/9727c0b4bc33217ccdf073f639b230a4e4a92e830a89bdfe245e244be53cffcc
+  outreach: false
+  display_name: Nyves
+Fizz DVM project identity:
+  npub: npub1ykhx7hypg53egsr83576w6ry574y5mucrpyzm74kzrmcs8h9tcdqw6d64e
+  identity_type: project
+  evidence:
+  - https://agent44labs.com/.well-known/nostr.json?name=tester
+  - https://agent44labs.com/tester
+  - https://njump.me/afe3c4fd58a85b29a08348d9660b9286a9bf20d78ddbef3a66c0491d28a29a5f
+  outreach: false
+  display_name: Fizz Website Tester

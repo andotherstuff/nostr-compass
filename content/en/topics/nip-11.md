@@ -59,6 +59,8 @@ The [December 6 STUN proposal](https://github.com/nostr-protocol/nips/pull/2572)
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#ngit-newlay-ui)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#marmot-protocol-mdk)
 
 - [Newsletter #53: LNbits Multirelay](/en/newsletters/2026-12-16-newsletter/#lnbits-multirelay)

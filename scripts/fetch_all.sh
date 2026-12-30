@@ -5,7 +5,7 @@
 # Usage:
 #   ./fetch_all.sh                 # Auto-detect time range from last run
 #   ./fetch_all.sh --since-days 7  # Explicit time range
-#   ./fetch_all.sh --newsletter-date 2026-07-29  # Month-end history discovery
+#   ./fetch_all.sh --newsletter-date 2026-12-30  # Planned edition date
 #
 # Runs:
 #   1. fetch_project_updates.py       (GitHub releases, PRs, commits)
@@ -16,7 +16,7 @@
 #   6. fetch_zapstore_releases.sh     (Zapstore developer-signed app releases)
 #   7. fetch_app_discovery.py          (candidate-only GitHub + NIP-89 + Zapstore listings)
 #   8. fetch_heartbeats.sh             (OpenSats + Sovereign Engineering grantee activity)
-#   9. fetch_monthly_history.py        (history candidates; final weekly issue only)
+#   9. fetch_monthly_history.py        (legacy source for archived editions)
 #  10. fetch_spec_updates.py           (NIP, BUD, NAP, Marmot, Gamma, Concord, NWC specs)
 #
 # Prerequisites:
@@ -69,7 +69,7 @@ while [[ $# -gt 0 ]]; do
             echo ""
             echo "Options:"
             echo "  --since-days N       Number of days to look back (default: auto-detect)"
-            echo "  --newsletter-date D  Planned issue date; runs history discovery on the final weekly issue"
+            echo "  --newsletter-date D  Planned issue date (YYYY-MM-DD)"
             echo "  -v, --verbose        Show detailed progress"
             echo "  -h, --help      Show this help"
             exit 0
@@ -80,6 +80,7 @@ while [[ $# -gt 0 ]]; do
     esac
 done
 [ -n "$PASS_ID" ] || { echo "--pass-id is required; each collection pass needs a caller-owned immutable identity" >&2; exit 2; }
+EDITION_MODE="$(python3 "$SCRIPT_DIR/newsletter_edition.py" --date "$NEWSLETTER_DATE")"
 
 SINCE_ARG=""
 if [ -n "$SINCE_ABSOLUTE" ] || [ -n "$UNTIL_ABSOLUTE" ]; then
@@ -284,14 +285,14 @@ else
 fi
 echo ""
 
-# 9. Same-calendar-month history candidates (final weekly issue only)
-ISSUE_MONTH="$(date -d "$NEWSLETTER_DATE" +%m)"
-ISSUE_YEAR="$(date -d "$NEWSLETTER_DATE" +%Y)"
-NEXT_WEEK_MONTH="$(date -d "$NEWSLETTER_DATE +7 days" +%m)"
-echo "[9/10] Month-end history candidates..."
+# 9. Legacy manifest slot. The annual review uses the year's published source
+# archive and the final issue's verified weekly evidence, outside this window.
+echo "[9/10] Legacy monthly history candidates..."
 if source_done monthly-history; then
     :
-elif [ "$ISSUE_MONTH" != "$NEXT_WEEK_MONTH" ]; then
+elif [ "$EDITION_MODE" = monthly-history ]; then
+    ISSUE_MONTH="$(date -d "$NEWSLETTER_DATE" +%m)"
+    ISSUE_YEAR="$(date -d "$NEWSLETTER_DATE" +%Y)"
     if python3 "$SCRIPT_DIR/fetch_monthly_history.py" \
         --month "$((10#$ISSUE_MONTH))" \
         --through-year "$ISSUE_YEAR"; then
@@ -302,7 +303,7 @@ elif [ "$ISSUE_MONTH" != "$NEXT_WEEK_MONTH" ]; then
         FAILED=$((FAILED + 1))
     fi
 else
-    echo "  SKIPPED: $NEWSLETTER_DATE is not the final weekly issue of its month"
+    echo "  SKIPPED: monthly history does not apply to the $NEWSLETTER_DATE edition"
     SKIPPED=$((SKIPPED + 1))
 fi
 echo ""
@@ -353,7 +354,7 @@ record_source nip34 scripts/fetch_nip34_repos.sh
 record_source zapstore scripts/fetch_zapstore_releases.sh
 record_source app-discovery scripts/fetch_app_discovery.py
 record_source heartbeats scripts/fetch_heartbeats.sh
-if [ "$ISSUE_MONTH" != "$NEXT_WEEK_MONTH" ]; then record_source monthly-history scripts/fetch_monthly_history.py; else record_source monthly-history scripts/fetch_monthly_history.py not_applicable; fi
+if [ "$EDITION_MODE" = monthly-history ]; then record_source monthly-history scripts/fetch_monthly_history.py; else record_source monthly-history scripts/fetch_monthly_history.py not_applicable; fi
 record_source specs scripts/fetch_spec_updates.py
 if ! python3 "$SCRIPT_DIR/source_run_manifest.py" finalize --manifest "$MANIFEST"; then
     echo "Required source evidence is incomplete: $MANIFEST" >&2

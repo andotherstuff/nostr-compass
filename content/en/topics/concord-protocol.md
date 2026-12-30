@@ -51,6 +51,8 @@ Vector's own [v0.4.0 release notes](https://github.com/VectorPrivacy/Vector/rele
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#concord-tools)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#vitorpamplona-marmot-kmp)
 
 - [Newsletter #53: applesauce-concord](/en/newsletters/2026-12-16-newsletter/#hzrd149-applesauce-concord)

@@ -1362,6 +1362,13 @@ social_clients:
     status: active
     priority: low
 
+  - name: Bouquet for Android
+    description: Android browser for NIP-5A websites served from Blossom
+    platforms: [ android ]
+    repo: https://github.com/kengirie/bouquet-android
+    status: active
+    priority: low
+
   - name: The Resurrector
     description: A standalone feature of Plebs vs. Zombies that lets users undelete their nostr profiles if they were previously deleted.
     website: https://www.plebsvszombies.cc/resurrector
@@ -1870,6 +1877,15 @@ messaging_clients:
     status: beta
     priority: medium
     notes: Password-protected meeting-code links and delayed-reply rollback.
+
+  - name: Kithmoot Android
+    description: Native Android client for Kithmoot rooms
+    platforms:
+    - android
+    repo: https://github.com/forgesworn/kithmoot-android
+    maintainer: forgesworn
+    status: beta
+    priority: medium
 
   - name: Backchat
     description: Linux Bitchat-compatible client with Nostr geohash relay chat
@@ -7560,6 +7576,215 @@ protocols:
     notes: Submitted for the September 30 issue; Phase 1 is documented as tested while its NIP and event kinds remain drafts
 
 discovery_followups:
+- name: Tansu
+  repo: https://github.com/oluengo/usus
+  notes: Verify backup format interoperability with a later Tansu or Usus release.
+- name: Catatan
+  repo: https://github.com/tigefa4u/nostr
+  notes: Verify a tagged release or dated deployment with a material change to posting
+    or relay operation.
+- name: FolioSteward
+  repo: https://github.com/lonniev/foliosteward-mcp
+  notes: Verify a later tagged release that expands or changes the documented Nostr
+    identity or decision actions.
+- name: Scruple Marketplace
+  repo: https://github.com/scruple-money/scruple-marketplace
+  notes: Verify a released or deployed improvement to listings or private-order interoperability.
+- name: ShareSenses
+  repo: https://github.com/ariamokr/sharesenses
+  notes: Verify subsequent phone and headset compatibility and additional releases
+    of relay rendezvous.
+- name: onlyboosts-radio
+  repo: https://github.com/reedbtc/onlyboosts-radio
+  notes: Watch for the next tagged Android alpha and documented interoperability with
+    the web client.
+- name: GrandAnadie
+  repo: https://github.com/weskerty/grandanadie
+  notes: Verify a follow-up release or repeatable multiplayer room operation across
+    the supported relays.
+- name: Torii Quest
+  description: Browser game with a Nostr-backed node directory
+  repo: https://github.com/ChiefmonkeyArt/torii-quest
+  status: alpha
+  priority: low
+  notes: Check for a packaged release and further development of the Nostr node directory.
+- name: floonet-strfry
+  repo: https://github.com/2ro/floonet-strfry
+  notes: Verify a public name registration and management deployment.
+- name: nostrig
+  repo: https://github.com/chebizarro/nostrig
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Bookshelf
+  repo: https://github.com/decent-newsroom/bookshelf-app
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: naan
+  repo: https://github.com/dergigi/naan
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: accanto
+  repo: https://github.com/detlev-funke/accanto
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: coaster
+  repo: https://github.com/dmnyc/coaster
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: slot
+  repo: https://github.com/doktorshift/slot
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: agenttok
+  repo: https://github.com/eb36bebeb/agenttok
+  notes: Verify a signed release or interoperable agent-to-agent demo.
+- name: nostube-android
+  repo: https://github.com/flox1an/nostube-android
+  notes: Watch for a verifiable release, installable distribution or a documented downstream deployment.
+- name: intermesh
+  repo: https://github.com/forgesworn/intermesh
+  notes: Watch for a durable release and provenance of distributed binaries. Retain the verified pre-cutoff source milestone.
+- name: Kinko-Desktop
+  repo: https://github.com/gitraijin/kinko-desktop
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: seedchat
+  repo: https://github.com/hiagoabdoral/seedchat
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: alexandria-android
+  repo: https://github.com/humansinstitute/alexandria-android
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: alexandria-mac
+  repo: https://github.com/humansinstitute/alexandria-mac
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: nostrocket-cli
+  repo: https://github.com/hzrd149/nostrocket-cli
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Nek.uno
+  repo: https://github.com/iami-earth/nekuno
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Loopbunker
+  repo: https://github.com/ikuradon/loopbunker
+  notes: Verify TestFlight or another public build and relay-backed signer compatibility.
+- name: fips-frcs
+  repo: https://github.com/jmcorgan/fips-frcs
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: LibreTag
+  repo: https://github.com/jooray/libretag
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Lievik
+  repo: https://github.com/jooray/lievik
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: nosnya-fdroid
+  repo: https://github.com/kojira/nosnya-fdroid
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: yeti
+  repo: https://github.com/kucukkanat/yeti
+  notes: Watch for a verifiable release, installable distribution or a documented downstream deployment.
+- name: arkade-collect
+  repo: https://github.com/kukks/arkade-collect
+  notes: Verify a tagged release or production Arkade Wallet compatibility.
+- name: hanami
+  repo: https://github.com/letdown2491/hanami
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: kyrn-android
+  repo: https://github.com/libro-society/kyrn-android
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: akebono
+  repo: https://github.com/lkjsxc/akebono
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: anyzap
+  repo: https://github.com/lokuyow/anyzap
+  notes: Verify a versioned widget distribution and third-party embed.
+- name: HomeData-agent
+  repo: https://github.com/lonniev/homedata-agent
+  notes: Verify accessible signed build or independently usable publisher/reader pair.
+- name: HomeData-mcp
+  repo: https://github.com/lonniev/homedata-mcp
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: picard
+  repo: https://github.com/mptfire/picard
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Fire Wisp
+  repo: https://github.com/mptfire/wisp
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Woof Woof Offline — The App Checker
+  repo: https://github.com/mptfire/woof-woof
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: agate
+  repo: https://github.com/nogringo/agate
+  notes: Confirm independently reachable NIP-85 relay responses or a versioned operator package.
+- name: dumb-relay
+  repo: https://github.com/nogringo/dumb-relay
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: unbackend
+  repo: https://github.com/nogringo/unbackend
+  notes: The published npm update and source qualify. Watch for versioned release notes or documented downstream adoption.
+- name: nostr.buzz
+  repo: https://github.com/nostr-buzz/nostr-buzz
+  notes: 'Verify that subsequent tagged releases continue to publish desktop installers and authenticated package digests. Repository tracking is already proposed in #226.'
+- name: bloodstr
+  repo: https://github.com/nostr-net/bloodstr
+  notes: Verify a tagged package or adoption in a released relay.
+- name: NIPS
+  repo: https://github.com/nostrocket/nips
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: cryptogram-android
+  repo: https://github.com/nullnullseven/cryptogram-android
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: nomi
+  repo: https://github.com/ocknamo/nomi
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: nomi-sha256
+  repo: https://github.com/ocknamo/nomi-sha256
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: mimamori
+  repo: https://github.com/oluengo/mimamori
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Tansu
+  repo: https://github.com/oluengo/tansu
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Wavestr
+  repo: https://github.com/oluengo/wavestr
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: soapstone
+  repo: https://github.com/origami74/soapstone
+  notes: Watch for a verifiable release, installable distribution or a documented downstream deployment.
+- name: bch-message-service
+  repo: https://github.com/permissionless-software-foundation/bch-message-service
+  notes: Verify a tagged deployment or third-party client using the REST/relay surface.
+- name: bloodstone
+  repo: https://github.com/psycarlo/bloodstone
+  notes: Verify tagged release and a deployed NIP-42 relay with optional Blossom.
+- name: spam-watch
+  repo: https://github.com/rzazo24/spam-watch
+  notes: Watch for a verifiable release, installable distribution or a documented downstream deployment.
+- name: Nostr-Boutique
+  repo: https://github.com/s7nc/nostr-boutique
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Nostr-Boutique-Client
+  repo: https://github.com/s7nc/nostr-boutique-client
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: Dogfight '44
+  repo: https://github.com/smartalb/dogfight-44
+  notes: 'Verify that a subsequent tagged release expands Nostr-synced game state or makes its relay configuration portable. Repository tracking is already proposed in #227.'
+- name: yourspace
+  repo: https://github.com/soapbox-pub/yourspace
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: farkal
+  repo: https://github.com/soulforcode/farkal
+  notes: Verify maintained live deployment or named version.
+- name: Suvidha
+  repo: https://github.com/sri8397/suvidha-expenses
+  notes: Watch for a maintainer-signed release APK or a verified public store listing.
+- name: qtnostr
+  repo: https://github.com/tigefa4u/qtnostr
+  notes: Watch for a verifiable release, installable distribution or a documented downstream deployment.
+- name: dtan-server
+  repo: https://github.com/v0l/dtan-server
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: zap-glass
+  repo: https://github.com/v0l/zap-glass
+  notes: Watch for a verifiable release, installable distribution or a documented downstream deployment.
+- name: Nostr2Telegram
+  repo: https://github.com/weskerty/nostr2telegram
+  notes: Watch for the next scoped Nostr release or independently documented interoperability milestone beyond the source or release surfaced in issue 55.
+- name: friendchat
+  repo: https://github.com/yuancl666/friendchat
+  notes: Verify repeatable deployment or first tagged version.
 - name: SheChat
   repo: https://github.com/anuraaag23/SheChat
   notes: Watch for an independently verified connection between clients in a geohash room.

@@ -43,6 +43,8 @@ Kind 10096 server preference events remain useful while clients still support NI
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#dabena-brezn)
+
 - [Newsletter #53: NIP Deep Dive: NIP-B7](/en/newsletters/2026-12-16-newsletter/#nip-deep-dive-nip-b7)
 - [Newsletter #48: Route96 security fixes](/en/newsletters/2026-11-11-newsletter/#route96)
 - [Newsletter #46: eHagaki](/en/newsletters/2026-10-28-newsletter/#ehagaki)

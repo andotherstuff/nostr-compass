@@ -42,6 +42,8 @@ NIP-85 extends beyond people and posts. Kind 30385 lets providers score NIP-73 e
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#derekross-nevermore)
+
 - [Newsletter #53: ACE Conduit relay](/en/newsletters/2026-12-16-newsletter/#ace-conduit-relay)
 - [Newsletter #50: Quartz pages hourly score updates](/en/newsletters/2026-11-25-newsletter/#vitorpamplona-quartz)
 - [Newsletter #50: wot-follows shows remote and local trust scores](/en/newsletters/2026-11-25-newsletter/#wot-follows)

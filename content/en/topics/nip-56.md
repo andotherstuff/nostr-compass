@@ -38,6 +38,8 @@ Additional classification can be added with NIP-32 `l` and `L` tags, which is us
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#hassan2026go-kalimatvideo)
+
 - [Newsletter #53: iris-kit shares polls, reports, articles and a Cashu wallet bridge](/en/newsletters/2026-12-16-newsletter/#mmalmi-iris-kit)
 - [Newsletter #52: Postilla](/en/newsletters/2026-12-09-newsletter/#isolabellart-postilla-android)
 - [Newsletter #52: Cladonia: Nostr Notifications](/en/newsletters/2026-12-09-newsletter/#nogringo-cladonia-app)

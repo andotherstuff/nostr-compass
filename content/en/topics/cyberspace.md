@@ -29,6 +29,10 @@ These merges change the specification. They do not show which clients verify the
 ---
 
 **Primary sources:**
+- [Region markers draft](https://github.com/arkin0x/cyberspace/pull/159)
+- [Entry rules in signed world data](https://github.com/arkin0x/cyberspace/pull/104)
+- [Required and optional world rules](https://github.com/arkin0x/cyberspace/pull/105)
+- [Key services and encrypted object previews](https://github.com/arkin0x/cyberspace/pull/70)
 - [Cyberspace specification repository](https://github.com/arkin0x/cyberspace)
 - [Carried SNO objects in the parent payload](https://github.com/arkin0x/cyberspace/commit/9210d6dff16637079c8339a9c957c60cbd3a744e)
 - [Doors and chest looks](https://github.com/arkin0x/cyberspace/commit/bd9125eea93274ee589657f0bd23203916ead40f)
@@ -38,6 +42,8 @@ These merges change the specification. They do not show which clients verify the
 - [Portable hop-proof golden vectors](https://github.com/arkin0x/cyberspace/commit/06c287332651f99b75e609b7b098e165993750fd)
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#onosendai-signed-entry-regions)
 
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#arkin0x-cyberspace)
 

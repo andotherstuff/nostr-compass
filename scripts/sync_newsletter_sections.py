@@ -6,6 +6,10 @@ from __future__ import annotations
 import argparse
 import re
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from newsletter_edition import year_in_review_heading
 
 
 CANONICAL = (
@@ -75,7 +79,7 @@ def synchronize(markdown: str, output_dir: Path) -> list[Path]:
     write_section(legacy_protocol, protocol)
     written.append(legacy_protocol)
 
-    history_heading = next((heading for heading in sections if heading.startswith("## Six Years of Nostr ")), None)
+    history_heading = next((heading for heading in sections if year_in_review_heading(heading[3:]) or heading.startswith("## Six Years of Nostr ")), None)
     if history_heading:
         history = sections[history_heading].split("\n---\n", 1)[0].rstrip()
         path = output_dir / "history.md"

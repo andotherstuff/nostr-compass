@@ -50,6 +50,8 @@ Structured filters work well when you already know the author, kind, or tag you 
 - [NIP-50 Specification](https://github.com/nostr-protocol/nips/blob/master/50.md)
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#hivetalk-hushroom)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#cameri-nostream)
 - [Newsletter #46: Wisp identifier search](/en/newsletters/2026-10-28-newsletter/#wisp-identifier-search)
 - [Newsletter #44](/en/newsletters/2026-10-14-newsletter/#ants)

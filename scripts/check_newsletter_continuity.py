@@ -7,6 +7,7 @@ source in its own section. Reusing the same primary-source URL anywhere in
 the issue is also a blocking duplicate, including protocol items under generic
 family headings. Reuse is allowed only when the paragraph explicitly states a
 material status transition, such as an open proposal that has now merged.
+The separately checked annual review may cite the original sources again.
 """
 
 from __future__ import annotations
@@ -19,6 +20,7 @@ from html import unescape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from newsletter_edition import weekly_copy
 from project_story_anchors import PROJECT_STORY_ANCHOR
 
 Finding = namedtuple("Finding", "project reason")
@@ -29,7 +31,7 @@ PRIMARY_URL_RE = re.compile(
     r"(?:https?://[^\s)]+/(?:releases(?:/tag)?|pulls?|commit|merge_requests|-/commit)(?:/[^\s)]*)?"
     r"|https?://gitworkshop\.dev/[^\s)?]+\?commit=[0-9a-f]{40}(?=[&#\s)]|$)"
     r"|https?://primal\.net/e/[0-9a-f]+"
-    r"|https?://(?:www\.)?njump\.me/(?:[0-9a-f]{64}|n(?:event|addr)1[0-9a-z]+))"
+    r"|https?://(?:www\.)?(?:njump\.me|nostr\.at)/(?:[0-9a-f]{64}|n(?:event|addr)1[0-9a-z]+))"
 )
 STATUS_TRANSITION_RE = re.compile(
     r"\b(?:covered|reported|described|introduced|proposed)\b.{0,100}"
@@ -91,7 +93,7 @@ def review(current: str, previous: str) -> list[Finding]:
         if (project := heading_project(heading)) is not None
     }
     findings = []
-    for heading, body in sections(current):
+    for heading, body in sections(weekly_copy(current)):
         project = heading_project(heading, previous_projects)
         if project and project in previous_projects and not has_new_primary_source(body):
             findings.append(Finding(project, "no new primary source"))
@@ -130,6 +132,7 @@ def repeated_sources(current: str, previous_sources: set[str]) -> list[Finding]:
 
 def review_history(current: str, previous_issues: list[str]) -> list[Finding]:
     """Review against all earlier issues, not only the immediately prior one."""
+    current = weekly_copy(current)
     previous_projects: set[str] = set()
     previous_sources: set[str] = set()
     for previous in previous_issues:

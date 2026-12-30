@@ -69,6 +69,8 @@ For cross-device or mobile signing, NIP-46 and NIP-55 usually fit better.
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#betonetojp-nokandro)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#leon-wbr-better-auth-nostr)
 
 - [Newsletter #53: Sidecar](/en/newsletters/2026-12-16-newsletter/#dmnyc-sidecar)

@@ -23,10 +23,13 @@ The change is merged protocol text and does not correspond to a client release.
 ---
 
 **Primary sources:**
+- [Live group signals draft](https://github.com/Cordn-msg/cordn/pull/19)
 - [Cordn repository](https://github.com/Cordn-msg/cordn)
 - [Cordn PR #12](https://github.com/Cordn-msg/cordn/pull/12) - Coordinator claim sets that converge across devices
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#cordn-group-live-signals)
 
 - [Newsletter #53: Hushroom](/en/newsletters/2026-12-16-newsletter/#hivetalk-hushroom)
 

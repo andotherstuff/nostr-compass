@@ -60,6 +60,8 @@ NIP-94 works across storage backends. A file can be uploaded through [NIP-96: HT
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#2026-file-storage)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#napplet-naps-169)
 - [Newsletter #52: Unchain](/en/newsletters/2026-12-09-newsletter/#lwb89dev-unchain)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#lapismd-nostr-relay)

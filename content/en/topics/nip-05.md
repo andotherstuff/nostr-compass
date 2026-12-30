@@ -60,6 +60,8 @@ Most major clients support NIP-05 verification:
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#dmnyc-sidecar)
+
 - [Newsletter #53: LaWallet](/en/newsletters/2026-12-16-newsletter/#lawalletio-lawallet-nwc)
 - [Newsletter #52: Satori](/en/newsletters/2026-12-09-newsletter/#letdown2491-satori-android)
 - [Newsletter #52: CustID](/en/newsletters/2026-12-09-newsletter/#custid)

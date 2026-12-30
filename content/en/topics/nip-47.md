@@ -44,6 +44,8 @@ NIP-44 is now the preferred encryption mode. The spec still documents NIP-04 fal
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#dergigi-feather-desktop)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#org-fedimint-app)
 
 - [Newsletter #53: NWC Lab](/en/newsletters/2026-12-16-newsletter/#ajaysehwal-nwc-check)

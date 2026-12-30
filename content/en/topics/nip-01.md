@@ -69,6 +69,8 @@ Two details cause many implementation bugs. First, clients should expect differe
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#nogringo-dumb-relay)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#sandwichfarm-nostr-watch)
 
 - [Newsletter #53: Granary hashes NIP-01 event IDs over compact JSON](/en/newsletters/2026-12-16-newsletter/#snarfed-granary)

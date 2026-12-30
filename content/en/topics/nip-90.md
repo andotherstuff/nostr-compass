@@ -33,6 +33,8 @@ Provider discovery is outside the request/response loop itself. The spec points 
 - [NIP-90 Specification](https://github.com/nostr-protocol/nips/blob/master/90.md)
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#agent44labs-fizz-website-tester)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#believethehype-nostrdvm)
 - [Newsletter #46: October 2023: Events Carry Evidence and Requests for Work](/en/newsletters/2026-10-28-newsletter/#october-2023-events-carry-evidence-and-requests-for-work)
 - [Newsletter #11: NIP-AC DVM Agent Coordination](/en/newsletters/2026-02-25-newsletter/#nip-updates)

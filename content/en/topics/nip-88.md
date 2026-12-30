@@ -17,6 +17,8 @@ Primary source: the [NIP-88 text](https://github.com/nostr-protocol/nips/blob/ma
 
 ## Mentioned in
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#lkjsxc-lava89)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#kojira-nosnya)
 
 - [Newsletter #53: iris-kit shares polls, reports, articles and a Cashu wallet bridge](/en/newsletters/2026-12-16-newsletter/#mmalmi-iris-kit)

@@ -66,6 +66,8 @@ That flexibility also explains why current marketplace projects favor it. The sp
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#yourspace)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#shopstr-eng-shopstr)
 
 - [Newsletter #53: Iris Market](/en/newsletters/2026-12-16-newsletter/#irislib-iris-market)

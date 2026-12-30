@@ -15,4 +15,6 @@ The open NIP-AD proposal defines web addresses for Nostr resources. GitWorkshop 
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#2026-git-over-nostr)
+
 - [Newsletter #53](/en/newsletters/2026-12-16-newsletter/#gitworkshop)

@@ -41,6 +41,8 @@ Expiration is a retention hint, not a revocation system. It helps align relay be
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#greenart7c3-amber)
+
 - [Newsletter #53: Getupcha lists public audio and video rooms](/en/newsletters/2026-12-16-newsletter/#kojira-getupcha)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#nbd-wtf-nostr-tools)
 - [Newsletter #48: NoorNote expiring notes](/en/newsletters/2026-11-11-newsletter/#noornote)

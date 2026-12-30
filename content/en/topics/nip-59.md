@@ -48,6 +48,8 @@ Relays may choose not to store wrapped events for long because they are not publ
 
 **Mentioned in:**
 
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#lonniev-homedata-agent)
+
 - [Newsletter #54](/en/newsletters/2026-12-23-newsletter/#fiatjaf-relayer)
 
 - [Newsletter #52: Marmot Draft Defines Post-Quantum Welcome Envelopes](/en/newsletters/2026-12-09-newsletter/#marmot-protocol-marmot-553)

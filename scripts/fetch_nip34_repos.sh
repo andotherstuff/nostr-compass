@@ -300,6 +300,17 @@ fetch_tracked_activity_slice() {
         "${slice_since}:${slice_until}" "$raw_count" 200 true
 }
 
+# Read the canonical author and identifier for each tracked address.
+tracked_repo_addresses() {
+    awk '
+        /^[[:space:]]*-[[:space:]]*name:/ { name=$0; sub(/.*name:[[:space:]]*/, "", name); gsub(/["\047]/, "", name); d=""; pk=""; next }
+        /^[[:space:]]*d_tag:/ { v=$0; sub(/.*d_tag:[[:space:]]*/, "", v); gsub(/["\047]/, "", v); d=v; next }
+        /^[[:space:]]*pubkey:/ { v=$0; sub(/.*pubkey:[[:space:]]*/, "", v); gsub(/["\047]/, "", v); pk=v;
+            if (d != "" && pk != "") { print pk "|" d "|" name; d=""; pk=""; name="" }
+            next }
+    ' "$TRACKED_FILE"
+}
+
 fetch_tracked_repos() {
     echo "=== Tracking known NIP-34 repos ===" >&2
 
@@ -308,19 +319,8 @@ fetch_tracked_repos() {
         return
     fi
 
-    # Extract tracked (pubkey, d_tag) pairs from YAML.
-    # Strategy: walk the file and pair each `name:` block's d_tag with the
-    # nearest following `pubkey:` line. This honors the canonical pubkey from
-    # nip34_tracked.yml so we don't get fooled by orchestrator forks publishing
-    # later 30617 events under the same d_tag.
     local pairs
-    pairs=$(awk '
-        /^[[:space:]]*-[[:space:]]*name:/ { name=$0; sub(/.*name:[[:space:]]*/, "", name); gsub(/["\047]/, "", name); d=""; pk=""; next }
-        /^[[:space:]]*d_tag:/ { v=$0; sub(/.*d_tag:[[:space:]]*/, "", v); gsub(/["\047]/, "", v); d=v; next }
-        /^[[:space:]]*pubkey:/ { v=$0; sub(/.*pubkey:[[:space:]]*/, "", v); gsub(/["\047]/, "", v); pk=v;
-            if (d != "" && pk != "") { print pk "|" d "|" name; d=""; pk=""; name="" }
-            next }
-    ' "$TRACKED_FILE")
+    pairs=$(tracked_repo_addresses)
 
     if [ -z "$pairs" ]; then
         echo "  No tracked repos found in $TRACKED_FILE" >&2
@@ -499,17 +499,19 @@ fetch_discovered_repos() {
     filtered_count=$(jq 'length' "$filtered_file")
     echo "  After noise filter: $filtered_count (removed $((deduped_count - filtered_count)) noise events)" >&2
 
-    # Remove repos that are already tracked (by d_tag)
+    # An address includes the author. A different author can use the same name.
     local source_file="$filtered_file"
     if [ -f "$TRACKED_FILE" ]; then
-        local tracked_d_tags
-        tracked_d_tags=$(grep '^[[:space:]]*d_tag:' "$TRACKED_FILE" | sed 's/.*d_tag:[[:space:]]*//' | tr -d '"' | tr -d "'" | jq -R -s 'split("\n") | map(select(. != "") | gsub("^\\s+|\\s+$"; ""))')
+        local tracked_addresses
+        tracked_addresses=$(tracked_repo_addresses | jq -R -s '
+            split("\n") | map(select(length > 0) | split("|") | [.[0], .[1]])
+        ')
 
         local new_only_file="$NOSTR_TEMP_DIR/repos_new.json"
-        jq --argjson tracked "$tracked_d_tags" '
+        jq --argjson tracked "$tracked_addresses" '
             map(select(
-                ([.tags[] | select(.[0]=="d")][0][1] // "") as $d |
-                ($tracked | index($d)) == null
+                [.pubkey, ([.tags[] | select(.[0]=="d")][0][1] // "")] as $address |
+                all($tracked[]; . != $address)
             ))
         ' "$filtered_file" > "$new_only_file"
         local new_count
@@ -518,12 +520,11 @@ fetch_discovered_repos() {
         source_file="$new_only_file"
     fi
 
-    # Deduplicate by d_tag (keep most recent event per repo)
-    # This always runs, regardless of whether tracked file exists
+    # Keep the newest announcement for each address.
     local final_file="$NOSTR_TEMP_DIR/repos_final.json"
     jq '
-        group_by([.tags[] | select(.[0]=="d")][0][1]) |
-        map(sort_by(-.created_at) | .[0])
+        group_by([.pubkey, ([.tags[] | select(.[0]=="d")][0][1] // "")]) |
+        map(sort_by(-.created_at, .id) | .[0])
     ' "$source_file" > "$final_file"
 
     # Extract structured data
@@ -636,13 +637,14 @@ main() {
         jq -n --arg since "$COMPASS_WINDOW_SINCE" --arg until "$COMPASS_WINDOW_UNTIL" \
           --arg started "$QUERY_STARTED_AT" --arg finished "$finished" --arg mode "$MODE" \
           --slurpfile pages "$PAGES_FILE" --rawfile repos "$REPOS_RAW" --slurpfile output "$OUTPUT_FILE" '
-          ([$repos|split("\n")[]|select(length>0)|fromjson.id] +
-           [$output[0].tracked[]?.activity.patches[]?.id,$output[0].tracked[]?.activity.issues[]?.id] | map(select(.!=null)) | unique) as $ids |
-          ([$output[0].discovered[]?.id,$output[0].tracked[]?.activity.patches[]?.id,$output[0].tracked[]?.activity.issues[]?.id] | map(select(.!=null)) | unique) as $included |
+          ([$output[0].discovered[]?.event_id,
+            $output[0].tracked[]?.activity.patches[]?.event_id,
+            $output[0].tracked[]?.activity.issues[]?.event_id] | unique) as $included |
+          ([$repos|split("\n")[]|select(length>0)|fromjson.id] + $included | unique) as $ids |
           {effective_since:$since,effective_until:$until,query_started_at:$started,query_finished_at:$finished,
            canonical_query:{family:"nip34",since:$since,until:$until,mode:$mode,kinds:[30617,1617,1621]},
            pages:($pages|flatten),failures:[],candidate_ids:$ids,
-           dispositions:($ids|map(. as $id|{key:$id,value:(if ($included|index($id)) then {decision:"include",reason:"retained NIP-34 activity"} else {decision:"skip",reason:"repository announcement rejected by discovery filters"} end)})|from_entries)}' > "$evidence"
+           dispositions:($ids|map(. as $id|{key:$id,value:(if ($included|index($id)) then {decision:"include",reason:"retained NIP-34 activity"} else {decision:"skip",reason:"announcement filtered, superseded or already tracked"} end)})|from_entries)}' > "$evidence"
         python3 "$SCRIPT_DIR/source_collector_receipt.py" --family nip34 --artifact "$OUTPUT_FILE" --collector "$0" --evidence "$evidence"
     fi
 }

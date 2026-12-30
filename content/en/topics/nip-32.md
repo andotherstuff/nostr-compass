@@ -49,6 +49,8 @@ Clients differ in how they consume labels. Some treat labels from followed users
 - [NIP-32 Specification](https://github.com/nostr-protocol/nips/blob/master/32.md) - Labeling standard
 
 **Mentioned in:**
+
+- [Newsletter #55](/en/newsletters/2026-12-30-newsletter/#moogmodular-earthly)
 - [Newsletter #49](/en/newsletters/2026-11-18-newsletter/#nostr-protocol-nips-2548)
 
 - [Newsletter #46 (2026-10-28): bray](/en/newsletters/2026-10-28-newsletter/#bray)
