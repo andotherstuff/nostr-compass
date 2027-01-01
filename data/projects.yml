@@ -2710,6 +2710,12 @@ shops:
     notes: NIP-05 verified (bot@giftcardshop.org), single-view reveal-link delivery; DM /menu to start
 
 devtools:
+  - name: Reply X-ray
+    repo: https://github.com/SShogoki/reply-xray
+    description: Lists the replies to a Nostr post and flags the ones that look like scam bait; single HTML file, browser only, and no keys.
+    status: active
+    priority: low
+
   - name: aqstr
     repo: https://github.com/aqstr-com/aqstr-mobile-app
     status: active
